@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-11-29",
-  "lastUpdated": "2026-11-29 14:29:40",
+  "lastUpdated": "2026-11-29 14:33:55",
   "transactions": {
     "incoming": [
       {
@@ -28,6 +28,11 @@
         "amount": 30000.0,
         "description": "جمعه محمد حسن",
         "type": "ب مصر"
+      },
+      {
+        "amount": 50000.0,
+        "description": "عيد احمد عبدالفتاح",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -57,16 +62,16 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 246150.0,
+    "totalIncoming": 296150.0,
     "totalOutgoing": 532550.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 1671.0,
-      "incoming": 46150.0,
+      "incoming": 96150.0,
       "outgoing": 7010.0,
-      "current": 44411.0
+      "current": 94411.0
     },
     {
       "name": "اتصالات كاش",
@@ -162,9 +167,9 @@
     {
       "name": "إجمالي",
       "opening": 3506966.47,
-      "incoming": 246150.0,
+      "incoming": 296150.0,
       "outgoing": 532550.0,
-      "current": 3220666.47
+      "current": 3270666.47
     }
   ],
   "transfers": [
