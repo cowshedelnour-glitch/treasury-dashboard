@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-11-30",
-  "lastUpdated": "2026-11-30 18:07:19",
+  "lastUpdated": "2026-11-30 18:40:04",
   "transactions": {
     "incoming": [
       {
@@ -185,18 +185,33 @@
         "amount": 80.0,
         "description": "عمال عملاء",
         "type": "كاش"
+      },
+      {
+        "amount": 12500.0,
+        "description": "رواتب مستحقه",
+        "type": "كاش"
+      },
+      {
+        "amount": 3000.0,
+        "description": "م انتقالات",
+        "type": "كاش"
+      },
+      {
+        "amount": 3000.0,
+        "description": "مزرعة النور نقديه",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 989315.0,
-    "totalOutgoing": 924635.5
+    "totalOutgoing": 943135.5
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 9366.0,
       "incoming": 171965.0,
-      "outgoing": 17260.0,
-      "current": 164071.0
+      "outgoing": 35760.0,
+      "current": 145571.0
     },
     {
       "name": "اتصالات كاش",
@@ -293,8 +308,8 @@
       "name": "إجمالي",
       "opening": 3164321.47,
       "incoming": 989315.0,
-      "outgoing": 924635.5,
-      "current": 3229000.9700000007
+      "outgoing": 943135.5,
+      "current": 3210500.9700000007
     }
   ],
   "transfers": [
