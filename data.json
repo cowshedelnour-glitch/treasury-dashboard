@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-11-30",
-  "lastUpdated": "2026-11-30 14:55:14",
+  "lastUpdated": "2026-11-30 16:53:49",
   "transactions": {
     "incoming": [
       {
@@ -28,6 +28,11 @@
         "amount": 785000.0,
         "description": "مجدي محمد عبد العال",
         "type": "ب مصر"
+      },
+      {
+        "amount": 95.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -82,16 +87,16 @@
         "type": "اتصالات كاش"
       }
     ],
-    "totalIncoming": 830500.0,
+    "totalIncoming": 830595.0,
     "totalOutgoing": 22345.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 9366.0,
-      "incoming": 21850.0,
+      "incoming": 21945.0,
       "outgoing": 7345.0,
-      "current": 23871.0
+      "current": 23966.0
     },
     {
       "name": "اتصالات كاش",
@@ -187,9 +192,9 @@
     {
       "name": "إجمالي",
       "opening": 3164321.47,
-      "incoming": 830500.0,
+      "incoming": 830595.0,
       "outgoing": 22345.0,
-      "current": 3972476.47
+      "current": 3972571.47
     }
   ],
   "transfers": [],
