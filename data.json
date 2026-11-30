@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-11-30",
-  "lastUpdated": "2026-11-30 13:46:20",
+  "lastUpdated": "2026-11-30 13:55:05",
   "transactions": {
     "incoming": [
       {
@@ -17,6 +17,11 @@
       {
         "amount": 20000.0,
         "description": "مصطفي محمد حسن",
+        "type": "كاش"
+      },
+      {
+        "amount": 1000.0,
+        "description": "نقدي",
         "type": "كاش"
       }
     ],
@@ -72,16 +77,16 @@
         "type": "اتصالات كاش"
       }
     ],
-    "totalIncoming": 44500.0,
+    "totalIncoming": 45500.0,
     "totalOutgoing": 22345.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 9366.0,
-      "incoming": 20850.0,
+      "incoming": 21850.0,
       "outgoing": 7345.0,
-      "current": 22871.0
+      "current": 23871.0
     },
     {
       "name": "اتصالات كاش",
@@ -177,9 +182,9 @@
     {
       "name": "إجمالي",
       "opening": 3164321.47,
-      "incoming": 44500.0,
+      "incoming": 45500.0,
       "outgoing": 22345.0,
-      "current": 3186476.47
+      "current": 3187476.47
     }
   ],
   "transfers": [],
