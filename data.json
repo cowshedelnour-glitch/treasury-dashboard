@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-11-30",
-  "lastUpdated": "2026-11-30 19:23:39",
+  "lastUpdated": "2026-11-30 19:28:04",
   "transactions": {
     "incoming": [
       {
@@ -63,6 +63,11 @@
         "amount": 8000.0,
         "description": "عاطف راغب",
         "type": "كاش"
+      },
+      {
+        "amount": 150000.0,
+        "description": "الخيرات",
+        "type": "م علي منير"
       }
     ],
     "outgoing": [
@@ -207,7 +212,7 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 989315.0,
+    "totalIncoming": 1139315.0,
     "totalOutgoing": 940835.5
   },
   "accounts": [
@@ -256,9 +261,9 @@
     {
       "name": "عهدة م على منير",
       "opening": 50000.0,
-      "incoming": 0.0,
+      "incoming": 150000.0,
       "outgoing": 0.0,
-      "current": 0.0
+      "current": 150000.0
     },
     {
       "name": "بنك مصر",
@@ -312,9 +317,9 @@
     {
       "name": "إجمالي",
       "opening": 3164321.47,
-      "incoming": 989315.0,
+      "incoming": 1139315.0,
       "outgoing": 940835.5,
-      "current": 3212800.9700000007
+      "current": 3362800.9700000007
     }
   ],
   "transfers": [
