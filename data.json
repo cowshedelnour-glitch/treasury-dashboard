@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-11-30",
-  "lastUpdated": "2026-11-30 17:05:18",
+  "lastUpdated": "2026-11-30 17:14:02",
   "transactions": {
     "incoming": [
       {
@@ -130,10 +130,20 @@
         "amount": 210.0,
         "description": "بوفيه",
         "type": "كاش"
+      },
+      {
+        "amount": 400000.0,
+        "description": "نيو جرين",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 192375.5,
+        "description": "الشيماء",
+        "type": "ب مصر"
       }
     ],
     "totalIncoming": 979515.0,
-    "totalOutgoing": 226055.0
+    "totalOutgoing": 818430.5
   },
   "accounts": [
     {
@@ -189,8 +199,8 @@
       "name": "بنك مصر",
       "opening": 1112836.04,
       "incoming": 815550.0,
-      "outgoing": 0.0,
-      "current": 1928386.04
+      "outgoing": 592375.5,
+      "current": 1336010.54
     },
     {
       "name": "بنك مصر ( النور )",
@@ -238,8 +248,8 @@
       "name": "إجمالي",
       "opening": 3164321.47,
       "incoming": 979515.0,
-      "outgoing": 226055.0,
-      "current": 3917781.47
+      "outgoing": 818430.5,
+      "current": 3325405.9700000007
     }
   ],
   "transfers": [],
