@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-11-30",
-  "lastUpdated": "2026-11-30 17:19:36",
+  "lastUpdated": "2026-11-30 17:42:41",
   "transactions": {
     "incoming": [
       {
@@ -52,6 +52,16 @@
       {
         "amount": 870.0,
         "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 1800.0,
+        "description": "راضي منصور",
+        "type": "أ احمد"
+      },
+      {
+        "amount": 8000.0,
+        "description": "عاطف راغب",
         "type": "كاش"
       }
     ],
@@ -140,18 +150,33 @@
         "amount": 192375.5,
         "description": "الشيماء",
         "type": "ب مصر"
+      },
+      {
+        "amount": 170.0,
+        "description": "وجبات",
+        "type": "كاش"
+      },
+      {
+        "amount": 2580.0,
+        "description": "عمال عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 375.0,
+        "description": "عمال مشتريات",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 979515.0,
-    "totalOutgoing": 818430.5
+    "totalIncoming": 989315.0,
+    "totalOutgoing": 821555.5
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 9366.0,
-      "incoming": 163965.0,
-      "outgoing": 11055.0,
-      "current": 162276.0
+      "incoming": 171965.0,
+      "outgoing": 14180.0,
+      "current": 167151.0
     },
     {
       "name": "اتصالات كاش",
@@ -240,16 +265,16 @@
     {
       "name": "محفظة ا احمد مصطفى",
       "opening": 1633.6500000000015,
-      "incoming": 0.0,
+      "incoming": 1800.0,
       "outgoing": 0.0,
-      "current": 1633.6500000000015
+      "current": 3433.6500000000015
     },
     {
       "name": "إجمالي",
       "opening": 3164321.47,
-      "incoming": 979515.0,
-      "outgoing": 818430.5,
-      "current": 3325405.9700000007
+      "incoming": 989315.0,
+      "outgoing": 821555.5,
+      "current": 3332080.9700000007
     }
   ],
   "transfers": [
