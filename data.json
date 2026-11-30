@@ -1,168 +1,68 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
-  "reportDate": "2026-11-29",
-  "lastUpdated": "2026-11-29 18:42:22",
+  "reportDate": "2026-11-30",
+  "lastUpdated": "2026-11-30 11:17:42",
   "transactions": {
     "incoming": [
       {
-        "amount": 40000.0,
-        "description": "احمد شعبان",
-        "type": "كاش"
-      },
-      {
-        "amount": 170000.0,
-        "description": "عارف صلاح",
-        "type": "م علي منير"
-      },
-      {
-        "amount": 4450.0,
+        "amount": 850.0,
         "description": "نقدي",
         "type": "كاش"
       },
       {
-        "amount": 1700.0,
-        "description": "نقدي",
-        "type": "كاش"
-      },
-      {
-        "amount": 30000.0,
-        "description": "جمعه محمد حسن",
-        "type": "ب مصر"
-      },
-      {
-        "amount": 50000.0,
-        "description": "عيد احمد عبدالفتاح",
-        "type": "كاش"
-      },
-      {
-        "amount": 680.0,
-        "description": "نقدي",
-        "type": "كاش"
-      },
-      {
-        "amount": 29000.0,
+        "amount": 23650.0,
         "description": "الحمد للاعلاف",
         "type": "ب مصر"
-      },
-      {
-        "amount": 7000.0,
-        "description": "نقدي",
-        "type": "كاش"
       }
     ],
     "outgoing": [
       {
-        "amount": 11400.0,
-        "description": "وجبات",
-        "type": "م علي منير"
-      },
-      {
-        "amount": 500000.0,
-        "description": "نيوجرين",
-        "type": "ب مصر"
-      },
-      {
-        "amount": 14140.0,
-        "description": "نولونات",
-        "type": "اتصالات كاش"
-      },
-      {
-        "amount": 80.0,
-        "description": "اكرميات",
+        "amount": 3425.0,
+        "description": "عمال عملاء",
         "type": "كاش"
       },
       {
-        "amount": 6930.0,
-        "description": "مورد نقدي",
-        "type": "كاش"
-      },
-      {
-        "amount": 220.0,
-        "description": "نقل عملاء",
-        "type": "كاش"
-      },
-      {
-        "amount": 250.0,
+        "amount": 750.0,
         "description": "عمال مشتريات",
         "type": "كاش"
       },
       {
-        "amount": 600.0,
-        "description": "نقل عملاء",
+        "amount": 1000.0,
+        "description": "1/2 نقل",
         "type": "كاش"
       },
       {
         "amount": 120.0,
-        "description": "بوفيه",
+        "description": "اكراميات",
         "type": "كاش"
       },
       {
-        "amount": 300.0,
-        "description": "نقل عملاء",
-        "type": "كاش"
+        "amount": 4500.0,
+        "description": "م تحليل عينات",
+        "type": "زراعي"
       },
       {
-        "amount": 585.0,
-        "description": "صيانه",
-        "type": "كاش"
-      },
-      {
-        "amount": 80000.0,
-        "description": "أ احمد مصطفي",
-        "type": "ب مصر"
-      },
-      {
-        "amount": 10000.0,
-        "description": "أ احمد مصطفي",
-        "type": "م علي منير"
-      },
-      {
-        "amount": 150.0,
-        "description": "عمولات",
-        "type": "ب مصر"
-      },
-      {
-        "amount": 500.0,
-        "description": "نصف نقل",
-        "type": "كاش"
-      },
-      {
-        "amount": 125.0,
-        "description": "اكرميات",
-        "type": "كاش"
-      },
-      {
-        "amount": 25.0,
-        "description": "ادوات مكتبيه",
-        "type": "كاش"
-      },
-      {
-        "amount": 150.0,
-        "description": "عمولات",
-        "type": "ب مصر"
-      },
-      {
-        "amount": 50000.0,
-        "description": "اعباء تجاريه",
-        "type": "ب مصر"
+        "amount": 1000.0,
+        "description": "عمولة مبيعات",
+        "type": "زراعي"
       }
     ],
-    "totalIncoming": 332830.0,
-    "totalOutgoing": 675575.0
+    "totalIncoming": 24500.0,
+    "totalOutgoing": 10795.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
-      "opening": 1671.0,
-      "incoming": 103830.0,
-      "outgoing": 9735.0,
-      "current": 9366.0
+      "opening": 9366.0,
+      "incoming": 850.0,
+      "outgoing": 5295.0,
+      "current": 4921.0
     },
     {
       "name": "اتصالات كاش",
-      "opening": 97445.65,
+      "opening": 83305.65,
       "incoming": 0.0,
-      "outgoing": 14140.0,
+      "outgoing": 0.0,
       "current": 83305.65
     },
     {
@@ -195,17 +95,17 @@
     },
     {
       "name": "عهدة م على منير",
-      "opening": 1065000.0,
-      "incoming": 170000.0,
-      "outgoing": 21400.0,
+      "opening": 50000.0,
+      "incoming": 0.0,
+      "outgoing": 0.0,
       "current": 50000.0
     },
     {
       "name": "بنك مصر",
-      "opening": 1684136.04,
-      "incoming": 59000.0,
-      "outgoing": 630300.0,
-      "current": 1112836.04
+      "opening": 1112836.04,
+      "incoming": 23650.0,
+      "outgoing": 0.0,
+      "current": 1136486.04
     },
     {
       "name": "بنك مصر ( النور )",
@@ -216,7 +116,7 @@
     },
     {
       "name": "بنك الاهلي",
-      "opening": 23886.22999999998,
+      "opening": 1273886.23,
       "incoming": 0.0,
       "outgoing": 0.0,
       "current": 1273886.23
@@ -225,8 +125,8 @@
       "name": "الزراعي",
       "opening": 155901.6300000003,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 155901.6300000003
+      "outgoing": 5500.0,
+      "current": 150401.6300000003
     },
     {
       "name": "بنك الاسكندريه",
@@ -251,32 +151,13 @@
     },
     {
       "name": "إجمالي",
-      "opening": 3506966.47,
-      "incoming": 332830.0,
-      "outgoing": 675575.0,
-      "current": 3164321.47
+      "opening": 3164321.47,
+      "incoming": 24500.0,
+      "outgoing": 10795.0,
+      "current": 3178026.47
     }
   ],
-  "transfers": [
-    {
-      "amount": 3600.0,
-      "from": "م علي منير",
-      "to": "كاش",
-      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
-    },
-    {
-      "amount": 90000.0,
-      "from": "كاش",
-      "to": "م علي منير",
-      "notes": ""
-    },
-    {
-      "amount": 1250000.0,
-      "from": "م علي منير",
-      "to": "الاهلي",
-      "notes": ""
-    }
-  ],
+  "transfers": [],
   "balanceHistory": [
     {
       "date": "7/25/2026",
