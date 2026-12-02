@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-02",
-  "lastUpdated": "2026-12-02 16:43:10",
+  "lastUpdated": "2026-12-02 17:34:24",
   "transactions": {
     "incoming": [
       {
@@ -47,6 +47,11 @@
       {
         "amount": 9650.0,
         "description": "احمد سلامه حلوان",
+        "type": "كاش"
+      },
+      {
+        "amount": 2900.0,
+        "description": "عمر مدحت",
         "type": "كاش"
       }
     ],
@@ -125,18 +130,28 @@
         "amount": 400.0,
         "description": "خلاط ومدشه",
         "type": "كاش"
+      },
+      {
+        "amount": 654.15,
+        "description": "نت واتصالات",
+        "type": "فودا"
+      },
+      {
+        "amount": 1975.0,
+        "description": "عمال عملاء",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 321595.0,
-    "totalOutgoing": 1013170.0
+    "totalIncoming": 324495.0,
+    "totalOutgoing": 1015799.15
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 70321.0,
-      "incoming": 88820.0,
-      "outgoing": 10770.0,
-      "current": 128371.0
+      "incoming": 91720.0,
+      "outgoing": 12745.0,
+      "current": 129296.0
     },
     {
       "name": "اتصالات كاش",
@@ -170,8 +185,8 @@
       "name": "فودافون كاش",
       "opening": 119531.27000000008,
       "incoming": 0.0,
-      "outgoing": 7000.0,
-      "current": 112531.27000000008
+      "outgoing": 7654.15,
+      "current": 111877.12000000008
     },
     {
       "name": "عهدة م على منير",
@@ -232,9 +247,9 @@
     {
       "name": "إجمالي",
       "opening": 5245750.97,
-      "incoming": 321595.0,
-      "outgoing": 1013170.0,
-      "current": 4554175.97
+      "incoming": 324495.0,
+      "outgoing": 1015799.15,
+      "current": 4554446.82
     }
   ],
   "transfers": [
