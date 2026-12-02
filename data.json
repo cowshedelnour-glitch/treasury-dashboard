@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-02",
-  "lastUpdated": "2026-12-02 13:13:12",
+  "lastUpdated": "2026-12-02 13:59:38",
   "transactions": {
     "incoming": [
       {
@@ -22,7 +22,7 @@
       {
         "amount": 14000.0,
         "description": "جمال مختار",
-        "type": "الحاج منير"
+        "type": "اتصالات كاش"
       },
       {
         "amount": 150000.0,
@@ -116,9 +116,9 @@
     {
       "name": "اتصالات كاش",
       "opening": 73805.65,
-      "incoming": 0.0,
+      "incoming": 14000.0,
       "outgoing": 0.0,
-      "current": 73805.65
+      "current": 87805.65
     },
     {
       "name": "عهدة موظف",
@@ -130,9 +130,9 @@
     {
       "name": "محفظة الحاج منير ( اتصالات )",
       "opening": 1606.0,
-      "incoming": 14000.0,
+      "incoming": 0.0,
       "outgoing": 0.0,
-      "current": 15606.0
+      "current": 1606.0
     },
     {
       "name": "محفظة الحاج منير ( فودافون )",
