@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-02",
-  "lastUpdated": "2026-12-02 12:45:12",
+  "lastUpdated": "2026-12-02 12:58:58",
   "transactions": {
     "incoming": [
       {
@@ -28,6 +28,11 @@
         "amount": 150000.0,
         "description": "باديه فارم",
         "type": "الاهلي"
+      },
+      {
+        "amount": 850.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -97,16 +102,16 @@
         "type": "ب مصر"
       }
     ],
-    "totalIncoming": 279595.0,
+    "totalIncoming": 280445.0,
     "totalOutgoing": 1012700.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 70321.0,
-      "incoming": 66320.0,
+      "incoming": 67170.0,
       "outgoing": 10300.0,
-      "current": 126341.0
+      "current": 127191.0
     },
     {
       "name": "اتصالات كاش",
@@ -202,9 +207,9 @@
     {
       "name": "إجمالي",
       "opening": 5245750.97,
-      "incoming": 279595.0,
+      "incoming": 280445.0,
       "outgoing": 1012700.0,
-      "current": 4512645.97
+      "current": 4513495.97
     }
   ],
   "transfers": [],
