@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-02",
-  "lastUpdated": "2026-12-02 16:35:56",
+  "lastUpdated": "2026-12-02 16:43:10",
   "transactions": {
     "incoming": [
       {
@@ -36,7 +36,7 @@
       },
       {
         "amount": 19500.0,
-        "description": "محمد مصطفي",
+        "description": "احمد سلامه حلوان",
         "type": "ب مصر"
       },
       {
