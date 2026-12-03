@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-03",
-  "lastUpdated": "2026-12-03 17:14:59",
+  "lastUpdated": "2026-12-03 17:17:53",
   "transactions": {
     "incoming": [
       {
@@ -200,15 +200,10 @@
         "amount": 2000.0,
         "description": "جاري الحاج منير",
         "type": "كاش"
-      },
-      {
-        "amount": 17500.0,
-        "description": "اصول",
-        "type": "فودا"
       }
     ],
     "totalIncoming": 786050.0,
-    "totalOutgoing": 1134665.0
+    "totalOutgoing": 1117165.0
   },
   "accounts": [
     {
