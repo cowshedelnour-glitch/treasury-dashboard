@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-03",
-  "lastUpdated": "2026-12-03 11:37:27",
+  "lastUpdated": "2026-12-03 11:53:32",
   "transactions": {
     "incoming": [
       {
@@ -23,6 +23,11 @@
         "amount": 200000.0,
         "description": "محمد يونس",
         "type": "ب مصر"
+      },
+      {
+        "amount": 1400.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -47,16 +52,16 @@
         "type": "ب مصر"
       }
     ],
-    "totalIncoming": 202440.0,
+    "totalIncoming": 203840.0,
     "totalOutgoing": 469050.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 12271.0,
-      "incoming": 2440.0,
+      "incoming": 3840.0,
       "outgoing": 50.0,
-      "current": 4661.0
+      "current": 6061.0
     },
     {
       "name": "اتصالات كاش",
@@ -152,9 +157,9 @@
     {
       "name": "إجمالي",
       "opening": 4547421.82,
-      "incoming": 202440.0,
+      "incoming": 203840.0,
       "outgoing": 469050.0,
-      "current": 4280811.82
+      "current": 4282211.82
     }
   ],
   "transfers": [
