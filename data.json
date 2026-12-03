@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-03",
-  "lastUpdated": "2026-12-03 16:34:43",
+  "lastUpdated": "2026-12-03 16:40:07",
   "transactions": {
     "incoming": [
       {
@@ -157,21 +157,26 @@
         "type": "تنمية"
       },
       {
-        "amount": 17500.0,
-        "description": "اصول",
-        "type": "فودا"
+        "amount": 3000.0,
+        "description": "نصف نقل",
+        "type": "كاش"
+      },
+      {
+        "amount": 140.0,
+        "description": "اكراميات",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 766050.0,
-    "totalOutgoing": 1058690.0
+    "totalOutgoing": 1044330.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 12271.0,
       "incoming": 222050.0,
-      "outgoing": 7890.0,
-      "current": 396431.0
+      "outgoing": 11030.0,
+      "current": 393291.0
     },
     {
       "name": "اتصالات كاش",
@@ -268,8 +273,8 @@
       "name": "إجمالي",
       "opening": 4547421.82,
       "incoming": 766050.0,
-      "outgoing": 1058690.0,
-      "current": 4254781.82
+      "outgoing": 1061830.0,
+      "current": 4251641.82
     }
   ],
   "transfers": [
