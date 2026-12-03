@@ -1,11 +1,16 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-03",
-  "lastUpdated": "2026-12-03 17:24:10",
+  "lastUpdated": "2026-12-03 17:46:59",
   "transactions": {
     "incoming": [
       {
-        "amount": 940.0,
+        "amount": 2250.0,
+        "description": "خميس محمد",
+        "type": "كاش"
+      },
+      {
+        "amount": 620.0,
         "description": "نقدي",
         "type": "كاش"
       },
@@ -15,24 +20,29 @@
         "type": "كاش"
       },
       {
-        "amount": 620.0,
+        "amount": 940.0,
         "description": "نقدي",
         "type": "كاش"
       },
       {
-        "amount": 2250.0,
-        "description": "خميس محمد",
-        "type": "كاش"
-      },
-      {
         "amount": 250000.0,
-        "description": "عبد الفتاح ربيع",
+        "description": "عبدالفتاح ربيع",
         "type": "ب مصر"
       },
       {
         "amount": 50000.0,
         "description": "هاني مبروك",
         "type": "ب مصر"
+      },
+      {
+        "amount": 54300.0,
+        "description": "عيد احمد عبدالفتاح",
+        "type": "فودا"
+      },
+      {
+        "amount": 45000.0,
+        "description": "عيد احمد عبدالفتاح",
+        "type": "اتصالات كاش"
       }
     ],
     "outgoing": [
@@ -50,6 +60,11 @@
         "amount": 40.0,
         "description": "اكراميات",
         "type": "كاش"
+      },
+      {
+        "amount": 276000.0,
+        "description": "نجوم ابو يحي",
+        "type": "ب مصر"
       },
       {
         "amount": 40000.0,
@@ -70,14 +85,9 @@
         "amount": 5100.0,
         "description": "جاري الحاج منير",
         "type": "الحاج منير ف"
-      },
-      {
-        "amount": 276000.0,
-        "description": "مجوم ابو يحي",
-        "type": "ب مصر"
       }
     ],
-    "totalIncoming": 304810.0,
+    "totalIncoming": 404110.0,
     "totalOutgoing": 373540.0
   },
   "accounts": [
@@ -91,9 +101,9 @@
     {
       "name": "اتصالات كاش",
       "opening": 37805.649999999994,
-      "incoming": 0.0,
+      "incoming": 45000.0,
       "outgoing": 0.0,
-      "current": 37805.649999999994
+      "current": 82805.65
     },
     {
       "name": "عهدة موظف",
@@ -111,17 +121,17 @@
     },
     {
       "name": "محفظة الحاج منير ( فودافون )",
-      "opening": 32046.0,
+      "opening": 13046.0,
       "incoming": 0.0,
       "outgoing": 5100.0,
-      "current": 26946.0
+      "current": 7946.0
     },
     {
       "name": "فودافون كاش",
-      "opening": 72877.12000000008,
-      "incoming": 0.0,
+      "opening": 91877.12000000008,
+      "incoming": 54300.0,
       "outgoing": 0.0,
-      "current": 72877.12000000008
+      "current": 146177.12000000008
     },
     {
       "name": "عهدة م على منير",
@@ -182,9 +192,9 @@
     {
       "name": "إجمالي",
       "opening": 4198806.82,
-      "incoming": 304810.0,
+      "incoming": 404110.0,
       "outgoing": 373540.0,
-      "current": 4130076.8200000003
+      "current": 4229376.82
     }
   ],
   "transfers": [],
