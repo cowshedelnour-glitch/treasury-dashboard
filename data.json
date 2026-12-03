@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-03",
-  "lastUpdated": "2026-12-03 13:37:34",
+  "lastUpdated": "2026-12-03 14:52:29",
   "transactions": {
     "incoming": [
       {
@@ -58,6 +58,16 @@
         "amount": 5000.0,
         "description": "طارق ايوب",
         "type": "كاش"
+      },
+      {
+        "amount": 22000.0,
+        "description": "الحاج عبدالغفور",
+        "type": "كاش"
+      },
+      {
+        "amount": 2390.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -90,18 +100,38 @@
         "amount": 4140.0,
         "description": "أ احمد مصطفي",
         "type": "كاش"
+      },
+      {
+        "amount": 2500.0,
+        "description": "رواتب مستحقه",
+        "type": "فودا"
+      },
+      {
+        "amount": 3080.0,
+        "description": "1/4 نقل",
+        "type": "كاش"
+      },
+      {
+        "amount": 70.0,
+        "description": "جاري الحاج منير",
+        "type": "كاش"
+      },
+      {
+        "amount": 550.0,
+        "description": "أ احمد مصطفي",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 581840.0,
-    "totalOutgoing": 473590.0
+    "totalIncoming": 606230.0,
+    "totalOutgoing": 479790.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 12271.0,
-      "incoming": 56840.0,
-      "outgoing": 4190.0,
-      "current": 234921.0
+      "incoming": 81230.0,
+      "outgoing": 7890.0,
+      "current": 255611.0
     },
     {
       "name": "اتصالات كاش",
@@ -135,8 +165,8 @@
       "name": "فودافون كاش",
       "opening": 111877.12000000008,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 111877.12000000008
+      "outgoing": 20000.0,
+      "current": 91877.12000000008
     },
     {
       "name": "عهدة م على منير",
@@ -197,9 +227,9 @@
     {
       "name": "إجمالي",
       "opening": 4547421.82,
-      "incoming": 581840.0,
-      "outgoing": 473590.0,
-      "current": 4655671.82
+      "incoming": 606230.0,
+      "outgoing": 497290.0,
+      "current": 4656361.82
     }
   ],
   "transfers": [
