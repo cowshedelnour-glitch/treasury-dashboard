@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-03",
-  "lastUpdated": "2026-12-03 15:43:39",
+  "lastUpdated": "2026-12-03 15:44:34",
   "transactions": {
     "incoming": [
       {
@@ -72,7 +72,7 @@
       {
         "amount": 19000.0,
         "description": "احمد سلامه",
-        "type": "كاش"
+        "type": "ب مصر"
       }
     ],
     "outgoing": [
@@ -134,9 +134,9 @@
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 12271.0,
-      "incoming": 100230.0,
+      "incoming": 81230.0,
       "outgoing": 7890.0,
-      "current": 274611.0
+      "current": 255611.0
     },
     {
       "name": "اتصالات كاش",
@@ -183,9 +183,9 @@
     {
       "name": "بنك مصر",
       "opening": 2314785.54,
-      "incoming": 275000.0,
+      "incoming": 294000.0,
       "outgoing": 439000.0,
-      "current": 2172485.54
+      "current": 2191485.54
     },
     {
       "name": "بنك مصر ( النور )",
