@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-03",
-  "lastUpdated": "2026-12-03 15:44:34",
+  "lastUpdated": "2026-12-03 16:34:13",
   "transactions": {
     "incoming": [
       {
@@ -125,10 +125,30 @@
         "amount": 550.0,
         "description": "أ احمد مصطفي",
         "type": "كاش"
+      },
+      {
+        "amount": 110400.0,
+        "description": "نجوم ابو يحي",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 100000.0,
+        "description": "المصريه",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 350795.0,
+        "description": "مؤسسة النجوم",
+        "type": "تنمية"
+      },
+      {
+        "amount": 205.0,
+        "description": "عمولات",
+        "type": "تنمية"
       }
     ],
     "totalIncoming": 625230.0,
-    "totalOutgoing": 479790.0
+    "totalOutgoing": 1041190.0
   },
   "accounts": [
     {
@@ -184,8 +204,8 @@
       "name": "بنك مصر",
       "opening": 2314785.54,
       "incoming": 294000.0,
-      "outgoing": 439000.0,
-      "current": 2191485.54
+      "outgoing": 649400.0,
+      "current": 1981085.54
     },
     {
       "name": "بنك مصر ( النور )",
@@ -219,8 +239,8 @@
       "name": "بنك تنمية الصادرات",
       "opening": 251400.0,
       "incoming": 100000.0,
-      "outgoing": 400.0,
-      "current": 351000.0
+      "outgoing": 351400.0,
+      "current": 0.0
     },
     {
       "name": "محفظة ا احمد مصطفى",
@@ -233,8 +253,8 @@
       "name": "إجمالي",
       "opening": 4547421.82,
       "incoming": 625230.0,
-      "outgoing": 497290.0,
-      "current": 4675361.82
+      "outgoing": 1058690.0,
+      "current": 4113961.8200000003
     }
   ],
   "transfers": [
