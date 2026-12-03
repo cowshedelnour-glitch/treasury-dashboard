@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-03",
-  "lastUpdated": "2026-12-03 16:42:41",
+  "lastUpdated": "2026-12-03 16:47:55",
   "transactions": {
     "incoming": [
       {
@@ -181,7 +181,7 @@
       "opening": 12271.0,
       "incoming": 242050.0,
       "outgoing": 11030.0,
-      "current": 413291.0
+      "current": 233291.0
     },
     {
       "name": "اتصالات كاش",
@@ -223,7 +223,7 @@
       "opening": 260000.0,
       "incoming": 0.0,
       "outgoing": 30000.0,
-      "current": 50000.0
+      "current": 230000.0
     },
     {
       "name": "بنك مصر",
@@ -293,12 +293,6 @@
       "amount": 10000.0,
       "from": "كاش",
       "to": "ب مصر",
-      "notes": ""
-    },
-    {
-      "amount": 180000.0,
-      "from": "م علي منير",
-      "to": "كاش",
       "notes": ""
     }
   ],
