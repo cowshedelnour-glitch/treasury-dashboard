@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-05",
-  "lastUpdated": "2026-12-05 13:47:48",
+  "lastUpdated": "2026-12-05 14:10:00",
   "transactions": {
     "incoming": [
       {
@@ -63,6 +63,16 @@
         "amount": 50000.0,
         "description": "احمد سيد جبالي",
         "type": "كاش"
+      },
+      {
+        "amount": 850.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 50000.0,
+        "description": "هاني مبروك",
+        "type": "ب مصر"
       }
     ],
     "outgoing": [
@@ -127,16 +137,16 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 513280.0,
+    "totalIncoming": 564130.0,
     "totalOutgoing": 377850.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 9456.0,
-      "incoming": 105430.0,
+      "incoming": 106280.0,
       "outgoing": 3750.0,
-      "current": 111536.0
+      "current": 112386.0
     },
     {
       "name": "اتصالات كاش",
@@ -183,9 +193,9 @@
     {
       "name": "بنك مصر",
       "opening": 1981085.54,
-      "incoming": 300000.0,
+      "incoming": 350000.0,
       "outgoing": 316000.0,
-      "current": 1965085.54
+      "current": 2015085.54
     },
     {
       "name": "بنك مصر ( النور )",
@@ -232,9 +242,9 @@
     {
       "name": "إجمالي",
       "opening": 4198806.82,
-      "incoming": 513280.0,
+      "incoming": 564130.0,
       "outgoing": 377850.0,
-      "current": 4334236.82
+      "current": 4385086.82
     }
   ],
   "transfers": [
