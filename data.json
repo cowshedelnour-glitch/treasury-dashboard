@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-05",
-  "lastUpdated": "2026-12-05 12:38:20",
+  "lastUpdated": "2026-12-05 12:38:43",
   "transactions": {
     "incoming": [
       {
@@ -48,6 +48,11 @@
         "amount": 50000.0,
         "description": "عيد احمد عبدالفتاح",
         "type": "كاش"
+      },
+      {
+        "amount": 8550.0,
+        "description": "احمد عيد",
+        "type": "الاهلي"
       }
     ],
     "outgoing": [
@@ -90,18 +95,23 @@
         "amount": 5100.0,
         "description": "جاري الحاج منير",
         "type": "الحاج منير ف"
+      },
+      {
+        "amount": 30.0,
+        "description": "ادوات مكتبيه",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 454110.0,
-    "totalOutgoing": 373540.0
+    "totalIncoming": 462660.0,
+    "totalOutgoing": 373570.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 9456.0,
       "incoming": 54810.0,
-      "outgoing": 2440.0,
-      "current": 61826.0
+      "outgoing": 2470.0,
+      "current": 61796.0
     },
     {
       "name": "اتصالات كاش",
@@ -162,9 +172,9 @@
     {
       "name": "بنك الاهلي",
       "opening": 1423886.23,
-      "incoming": 0.0,
+      "incoming": 8550.0,
       "outgoing": 0.0,
-      "current": 1423886.23
+      "current": 1432436.23
     },
     {
       "name": "الزراعي",
@@ -197,9 +207,9 @@
     {
       "name": "إجمالي",
       "opening": 4198806.82,
-      "incoming": 454110.0,
-      "outgoing": 373540.0,
-      "current": 4279376.82
+      "incoming": 462660.0,
+      "outgoing": 373570.0,
+      "current": 4287896.82
     }
   ],
   "transfers": [],
