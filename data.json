@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-05",
-  "lastUpdated": "2026-12-05 16:49:48",
+  "lastUpdated": "2026-12-05 18:06:03",
   "transactions": {
     "incoming": [
       {
@@ -77,6 +77,11 @@
       {
         "amount": 70100.0,
         "description": "بدوي حجازي",
+        "type": "كاش"
+      },
+      {
+        "amount": 600.0,
+        "description": "نقدي",
         "type": "كاش"
       }
     ],
@@ -170,25 +175,85 @@
         "amount": 500.0,
         "description": "محمد سلامه سلفه",
         "type": "كاش"
+      },
+      {
+        "amount": 3170.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 80.0,
+        "description": "م انتقالات",
+        "type": "كاش"
+      },
+      {
+        "amount": 10000.0,
+        "description": "نولونات",
+        "type": "كاش"
+      },
+      {
+        "amount": 180.0,
+        "description": "نولونات",
+        "type": "كاش"
+      },
+      {
+        "amount": 8050.0,
+        "description": "نولونات",
+        "type": "اتصالات كاش"
+      },
+      {
+        "amount": 1275.0,
+        "description": "عمال مشتريات",
+        "type": "كاش"
+      },
+      {
+        "amount": 2580.0,
+        "description": "عمال عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 300.0,
+        "description": "اكراميات",
+        "type": "كاش"
+      },
+      {
+        "amount": 10000.0,
+        "description": "مصروف مقدم محمد ابو خضره",
+        "type": "م علي منير"
+      },
+      {
+        "amount": 200.0,
+        "description": "صيانه",
+        "type": "كاش"
+      },
+      {
+        "amount": 21530.0,
+        "description": "جاري اعباء تجاريه",
+        "type": "كاش"
+      },
+      {
+        "amount": 8000.0,
+        "description": "مصروف مقدم محمد ابو خضره",
+        "type": "م علي منير"
       }
     ],
-    "totalIncoming": 634230.0,
-    "totalOutgoing": 414980.0
+    "totalIncoming": 634830.0,
+    "totalOutgoing": 480345.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 9456.0,
-      "incoming": 176380.0,
-      "outgoing": 40880.0,
-      "current": 145356.0
+      "incoming": 176980.0,
+      "outgoing": 80195.0,
+      "current": 6641.0
     },
     {
       "name": "اتصالات كاش",
       "opening": 37805.649999999994,
       "incoming": 45000.0,
-      "outgoing": 0.0,
-      "current": 82805.65
+      "outgoing": 8050.0,
+      "current": 74755.65
     },
     {
       "name": "عهدة موظف",
@@ -222,8 +287,8 @@
       "name": "عهدة م على منير",
       "opening": 450000.0,
       "incoming": 0.0,
-      "outgoing": 50000.0,
-      "current": 400000.0
+      "outgoing": 68000.0,
+      "current": 482000.0
     },
     {
       "name": "بنك مصر",
@@ -277,9 +342,9 @@
     {
       "name": "إجمالي",
       "opening": 4198806.82,
-      "incoming": 634230.0,
-      "outgoing": 414980.0,
-      "current": 4418056.82
+      "incoming": 634830.0,
+      "outgoing": 480345.0,
+      "current": 4353291.82
     }
   ],
   "transfers": [
@@ -288,6 +353,12 @@
       "from": "أ احمد",
       "to": "كاش",
       "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    },
+    {
+      "amount": 100000.0,
+      "from": "كاش",
+      "to": "م علي منير",
+      "notes": ""
     }
   ],
   "balanceHistory": [
