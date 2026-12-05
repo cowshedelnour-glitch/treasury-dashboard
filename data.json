@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-05",
-  "lastUpdated": "2026-12-05 13:06:21",
+  "lastUpdated": "2026-12-05 13:44:20",
   "transactions": {
     "incoming": [
       {
@@ -53,6 +53,16 @@
         "amount": 8550.0,
         "description": "احمد عيد",
         "type": "الاهلي"
+      },
+      {
+        "amount": 620.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 50000.0,
+        "description": "احمد سيد جبالي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -105,18 +115,28 @@
         "amount": 1200.0,
         "description": "موتوسيكل",
         "type": "كاش"
+      },
+      {
+        "amount": 3000.0,
+        "description": "ربع نقل",
+        "type": "أ احمد"
+      },
+      {
+        "amount": 80.0,
+        "description": "اكراميات",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 462660.0,
-    "totalOutgoing": 374770.0
+    "totalIncoming": 513280.0,
+    "totalOutgoing": 377850.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 9456.0,
-      "incoming": 54810.0,
-      "outgoing": 3670.0,
-      "current": 60596.0
+      "incoming": 105430.0,
+      "outgoing": 3750.0,
+      "current": 111536.0
     },
     {
       "name": "اتصالات كاش",
@@ -206,18 +226,25 @@
       "name": "محفظة ا احمد مصطفى",
       "opening": 3433.6500000000015,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 3433.6500000000015
+      "outgoing": 3000.0,
+      "current": 33.650000000001455
     },
     {
       "name": "إجمالي",
       "opening": 4198806.82,
-      "incoming": 462660.0,
-      "outgoing": 374770.0,
-      "current": 4286696.82
+      "incoming": 513280.0,
+      "outgoing": 377850.0,
+      "current": 4334236.82
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "amount": 400.0,
+      "from": "أ احمد",
+      "to": "كاش",
+      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    }
+  ],
   "balanceHistory": [
     {
       "date": "7/25/2026",
