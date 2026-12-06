@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-06",
-  "lastUpdated": "2026-12-06 11:11:52",
+  "lastUpdated": "2026-12-06 11:38:37",
   "transactions": {
     "incoming": [
       {
@@ -33,6 +33,11 @@
         "amount": 6400.0,
         "description": "جمال مختار",
         "type": "اتصالات كاش"
+      },
+      {
+        "amount": 100000.0,
+        "description": "حماده ابو خضره",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -62,16 +67,16 @@
         "type": "ب مصر"
       }
     ],
-    "totalIncoming": 29150.0,
+    "totalIncoming": 129150.0,
     "totalOutgoing": 40228.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 6641.0,
-      "incoming": 22750.0,
+      "incoming": 122750.0,
       "outgoing": 2680.0,
-      "current": 26711.0
+      "current": 126711.0
     },
     {
       "name": "اتصالات كاش",
@@ -167,9 +172,9 @@
     {
       "name": "إجمالي",
       "opening": 4370791.82,
-      "incoming": 29150.0,
+      "incoming": 129150.0,
       "outgoing": 40228.0,
-      "current": 4359713.82
+      "current": 4459713.82
     }
   ],
   "transfers": [],
