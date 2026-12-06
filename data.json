@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-06",
-  "lastUpdated": "2026-12-06 16:52:24",
+  "lastUpdated": "2026-12-06 16:58:37",
   "transactions": {
     "incoming": [
       {
@@ -170,18 +170,38 @@
         "amount": 440000.0,
         "description": "نيو جرين",
         "type": "م علي منير"
+      },
+      {
+        "amount": 105.0,
+        "description": "بوفيه",
+        "type": "كاش"
+      },
+      {
+        "amount": 41400.0,
+        "description": "نجوم ابو يحي",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 2635.0,
+        "description": "عمال عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 575.0,
+        "description": "عمال مشتريات",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 1066080.0,
-    "totalOutgoing": 886388.0
+    "totalOutgoing": 931103.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 6641.0,
       "incoming": 402080.0,
-      "outgoing": 8840.0,
-      "current": 50781.0
+      "outgoing": 12155.0,
+      "current": 47466.0
     },
     {
       "name": "اتصالات كاش",
@@ -229,8 +249,8 @@
       "name": "بنك مصر",
       "opening": 2015085.54,
       "incoming": 157600.0,
-      "outgoing": 31548.0,
-      "current": 2132637.54
+      "outgoing": 72948.0,
+      "current": 2091237.54
     },
     {
       "name": "بنك مصر ( النور )",
@@ -278,8 +298,8 @@
       "name": "إجمالي",
       "opening": 4370791.82,
       "incoming": 1066080.0,
-      "outgoing": 886388.0,
-      "current": 4550483.82
+      "outgoing": 931103.0,
+      "current": 4505768.82
     }
   ],
   "transfers": [
