@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-06",
-  "lastUpdated": "2026-12-06 14:37:24",
+  "lastUpdated": "2026-12-06 15:21:59",
   "transactions": {
     "incoming": [
       {
@@ -65,7 +65,7 @@
         "type": "كاش"
       },
       {
-        "amount": 50000.0,
+        "amount": 500000.0,
         "description": "ياسر عبدالصمد",
         "type": "زراعي"
       }
@@ -127,7 +127,7 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 425870.0,
+    "totalIncoming": 875870.0,
     "totalOutgoing": 43938.0
   },
   "accounts": [
@@ -204,9 +204,9 @@
     {
       "name": "الزراعي",
       "opening": 150401.6300000003,
-      "incoming": 50000.0,
+      "incoming": 500000.0,
       "outgoing": 0.0,
-      "current": 200401.6300000003
+      "current": 650401.6300000004
     },
     {
       "name": "بنك الاسكندريه",
@@ -232,9 +232,9 @@
     {
       "name": "إجمالي",
       "opening": 4370791.82,
-      "incoming": 425870.0,
+      "incoming": 875870.0,
       "outgoing": 43938.0,
-      "current": 4403223.82
+      "current": 4853223.82
     }
   ],
   "transfers": [
