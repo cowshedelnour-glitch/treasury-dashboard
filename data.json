@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-06",
-  "lastUpdated": "2026-12-06 16:58:37",
+  "lastUpdated": "2026-12-06 17:17:51",
   "transactions": {
     "incoming": [
       {
@@ -190,10 +190,15 @@
         "amount": 575.0,
         "description": "عمال مشتريات",
         "type": "كاش"
+      },
+      {
+        "amount": 176000.0,
+        "description": "النيل للاقطان",
+        "type": "ب مصر"
       }
     ],
     "totalIncoming": 1066080.0,
-    "totalOutgoing": 931103.0
+    "totalOutgoing": 1107103.0
   },
   "accounts": [
     {
@@ -201,7 +206,7 @@
       "opening": 6641.0,
       "incoming": 402080.0,
       "outgoing": 12155.0,
-      "current": 47466.0
+      "current": 12466.0
     },
     {
       "name": "اتصالات كاش",
@@ -243,14 +248,14 @@
       "opening": 482000.0,
       "incoming": 0.0,
       "outgoing": 840000.0,
-      "current": 0.0
+      "current": 35000.0
     },
     {
       "name": "بنك مصر",
       "opening": 2015085.54,
       "incoming": 157600.0,
-      "outgoing": 72948.0,
-      "current": 2091237.54
+      "outgoing": 248948.0,
+      "current": 1915237.54
     },
     {
       "name": "بنك مصر ( النور )",
@@ -298,8 +303,8 @@
       "name": "إجمالي",
       "opening": 4370791.82,
       "incoming": 1066080.0,
-      "outgoing": 931103.0,
-      "current": 4505768.82
+      "outgoing": 1107103.0,
+      "current": 4329768.82
     }
   ],
   "transfers": [
@@ -318,6 +323,12 @@
     {
       "amount": 8500.0,
       "from": "ب مصر",
+      "to": "م علي منير",
+      "notes": ""
+    },
+    {
+      "amount": 35000.0,
+      "from": "كاش",
       "to": "م علي منير",
       "notes": ""
     }
