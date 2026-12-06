@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-06",
-  "lastUpdated": "2026-12-06 15:29:52",
+  "lastUpdated": "2026-12-06 16:03:36",
   "transactions": {
     "incoming": [
       {
@@ -78,6 +78,11 @@
         "amount": 157600.0,
         "description": "علي العمده",
         "type": "ب مصر"
+      },
+      {
+        "amount": 30000.0,
+        "description": "هاني مبروك",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -145,18 +150,33 @@
         "amount": 450.0,
         "description": "عمال مشتريات",
         "type": "كاش"
+      },
+      {
+        "amount": 200000.0,
+        "description": "هاني مبروك",
+        "type": "م علي منير"
+      },
+      {
+        "amount": 200000.0,
+        "description": "مؤسسة النجوم",
+        "type": "م علي منير"
+      },
+      {
+        "amount": 440000.0,
+        "description": "نيو جرين",
+        "type": "م علي منير"
       }
     ],
-    "totalIncoming": 1034080.0,
-    "totalOutgoing": 46388.0
+    "totalIncoming": 1064080.0,
+    "totalOutgoing": 886388.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 6641.0,
-      "incoming": 370080.0,
+      "incoming": 400080.0,
       "outgoing": 8840.0,
-      "current": 18781.0
+      "current": 48781.0
     },
     {
       "name": "اتصالات كاش",
@@ -197,15 +217,15 @@
       "name": "عهدة م على منير",
       "opening": 482000.0,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 482000.0
+      "outgoing": 840000.0,
+      "current": 0.0
     },
     {
       "name": "بنك مصر",
       "opening": 2015085.54,
       "incoming": 157600.0,
       "outgoing": 31548.0,
-      "current": 2141137.54
+      "current": 2132637.54
     },
     {
       "name": "بنك مصر ( النور )",
@@ -252,9 +272,9 @@
     {
       "name": "إجمالي",
       "opening": 4370791.82,
-      "incoming": 1034080.0,
-      "outgoing": 46388.0,
-      "current": 5008983.82
+      "incoming": 1064080.0,
+      "outgoing": 886388.0,
+      "current": 4548483.82
     }
   ],
   "transfers": [
@@ -267,7 +287,13 @@
     {
       "amount": 349500.0,
       "from": "كاش",
-      "to": "",
+      "to": "م علي منير",
+      "notes": ""
+    },
+    {
+      "amount": 8500.0,
+      "from": "ب مصر",
+      "to": "م علي منير",
       "notes": ""
     }
   ],
