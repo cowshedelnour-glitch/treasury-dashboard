@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-06",
-  "lastUpdated": "2026-12-06 11:10:08",
+  "lastUpdated": "2026-12-06 11:11:52",
   "transactions": {
     "incoming": [
       {
@@ -55,10 +55,15 @@
         "amount": 2125.0,
         "description": "نولونات",
         "type": "كاش"
+      },
+      {
+        "amount": 31548.0,
+        "description": "جاري الحاج منير",
+        "type": "ب مصر"
       }
     ],
     "totalIncoming": 29150.0,
-    "totalOutgoing": 8680.0
+    "totalOutgoing": 40228.0
   },
   "accounts": [
     {
@@ -114,8 +119,8 @@
       "name": "بنك مصر",
       "opening": 2015085.54,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 2015085.54
+      "outgoing": 31548.0,
+      "current": 1983537.54
     },
     {
       "name": "بنك مصر ( النور )",
@@ -163,8 +168,8 @@
       "name": "إجمالي",
       "opening": 4370791.82,
       "incoming": 29150.0,
-      "outgoing": 8680.0,
-      "current": 4391261.82
+      "outgoing": 40228.0,
+      "current": 4359713.82
     }
   ],
   "transfers": [],
