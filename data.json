@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-06",
-  "lastUpdated": "2026-12-06 14:20:51",
+  "lastUpdated": "2026-12-06 14:37:24",
   "transactions": {
     "incoming": [
       {
@@ -120,18 +120,23 @@
         "amount": 140.0,
         "description": "اكراميات",
         "type": "كاش"
+      },
+      {
+        "amount": 350.0,
+        "description": "عمال عملاء",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 425870.0,
-    "totalOutgoing": 43588.0
+    "totalOutgoing": 43938.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 6641.0,
       "incoming": 369470.0,
-      "outgoing": 6040.0,
-      "current": 370471.0
+      "outgoing": 6390.0,
+      "current": 20621.0
     },
     {
       "name": "اتصالات كاش",
@@ -228,8 +233,8 @@
       "name": "إجمالي",
       "opening": 4370791.82,
       "incoming": 425870.0,
-      "outgoing": 43588.0,
-      "current": 4753073.82
+      "outgoing": 43938.0,
+      "current": 4403223.82
     }
   ],
   "transfers": [
@@ -238,6 +243,12 @@
       "from": "فودا",
       "to": "كاش",
       "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    },
+    {
+      "amount": 349500.0,
+      "from": "كاش",
+      "to": "",
+      "notes": ""
     }
   ],
   "balanceHistory": [
