@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-07",
-  "lastUpdated": "2026-12-07 15:02:35",
+  "lastUpdated": "2026-12-07 15:44:09",
   "transactions": {
     "incoming": [
       {
@@ -37,7 +37,27 @@
       {
         "amount": 38600.0,
         "description": "محمد ابو فهد",
-        "type": "ب مصر"
+        "type": "زراعي"
+      },
+      {
+        "amount": 9500.0,
+        "description": "عمران",
+        "type": "كاش"
+      },
+      {
+        "amount": 25000.0,
+        "description": "احمد سلامه",
+        "type": "كاش"
+      },
+      {
+        "amount": 28000.0,
+        "description": "محمود دبور",
+        "type": "كاش"
+      },
+      {
+        "amount": 12000.0,
+        "description": "قرني احمد محمد",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -62,16 +82,16 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 100920.0,
+    "totalIncoming": 175420.0,
     "totalOutgoing": 68550.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 12466.0,
-      "incoming": 59720.0,
+      "incoming": 134220.0,
       "outgoing": 2550.0,
-      "current": 49636.0
+      "current": 124136.0
     },
     {
       "name": "اتصالات كاش",
@@ -118,9 +138,9 @@
     {
       "name": "بنك مصر",
       "opening": 1915237.54,
-      "incoming": 38600.0,
+      "incoming": 0.0,
       "outgoing": 66000.0,
-      "current": 1887837.54
+      "current": 1849237.54
     },
     {
       "name": "بنك مصر ( النور )",
@@ -139,9 +159,9 @@
     {
       "name": "الزراعي",
       "opening": 650401.6300000004,
-      "incoming": 0.0,
+      "incoming": 38600.0,
       "outgoing": 0.0,
-      "current": 650401.6300000004
+      "current": 689001.6300000004
     },
     {
       "name": "بنك الاسكندريه",
@@ -167,9 +187,9 @@
     {
       "name": "إجمالي",
       "opening": 4329768.82,
-      "incoming": 100920.0,
+      "incoming": 175420.0,
       "outgoing": 68550.0,
-      "current": 4342138.82
+      "current": 4416638.82
     }
   ],
   "transfers": [
