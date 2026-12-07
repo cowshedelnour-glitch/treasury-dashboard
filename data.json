@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-07",
-  "lastUpdated": "2026-12-07 12:36:20",
+  "lastUpdated": "2026-12-07 12:41:36",
   "transactions": {
     "incoming": [
       {
@@ -30,18 +30,23 @@
         "amount": 50.0,
         "description": "صدقات",
         "type": "كاش"
+      },
+      {
+        "amount": 1500.0,
+        "description": "1/2 نقل",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 38850.0,
-    "totalOutgoing": 66050.0
+    "totalOutgoing": 67550.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 12466.0,
       "incoming": 38850.0,
-      "outgoing": 50.0,
-      "current": 51266.0
+      "outgoing": 1550.0,
+      "current": 49766.0
     },
     {
       "name": "اتصالات كاش",
@@ -138,8 +143,8 @@
       "name": "إجمالي",
       "opening": 4329768.82,
       "incoming": 38850.0,
-      "outgoing": 66050.0,
-      "current": 4302568.82
+      "outgoing": 67550.0,
+      "current": 4301068.82
     }
   ],
   "transfers": [],
