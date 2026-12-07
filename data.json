@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-07",
-  "lastUpdated": "2026-12-07 17:11:00",
+  "lastUpdated": "2026-12-07 17:13:24",
   "transactions": {
     "incoming": [
       {
@@ -73,6 +73,11 @@
         "amount": 825.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 200000.0,
+        "description": "ياسر عبدالصمد",
+        "type": "ب مصر"
       }
     ],
     "outgoing": [
@@ -112,7 +117,7 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 187845.0,
+    "totalIncoming": 387845.0,
     "totalOutgoing": 72820.0
   },
   "accounts": [
@@ -168,9 +173,9 @@
     {
       "name": "بنك مصر",
       "opening": 1915237.54,
-      "incoming": 0.0,
+      "incoming": 200000.0,
       "outgoing": 66000.0,
-      "current": 1849237.54
+      "current": 2049237.54
     },
     {
       "name": "بنك مصر ( النور )",
@@ -217,9 +222,9 @@
     {
       "name": "إجمالي",
       "opening": 4329768.82,
-      "incoming": 187845.0,
+      "incoming": 387845.0,
       "outgoing": 72820.0,
-      "current": 4444793.82
+      "current": 4644793.82
     }
   ],
   "transfers": [],
