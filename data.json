@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-07",
-  "lastUpdated": "2026-12-07 16:55:56",
+  "lastUpdated": "2026-12-07 17:11:00",
   "transactions": {
     "incoming": [
       {
@@ -63,6 +63,16 @@
         "amount": 10000.0,
         "description": "صدقي حسين",
         "type": "كاش"
+      },
+      {
+        "amount": 1600.0,
+        "description": "نقدي",
+        "type": "اتصالات كاش"
+      },
+      {
+        "amount": 825.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -102,23 +112,23 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 185420.0,
+    "totalIncoming": 187845.0,
     "totalOutgoing": 72820.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 12466.0,
-      "incoming": 144220.0,
+      "incoming": 145045.0,
       "outgoing": 6820.0,
-      "current": 129866.0
+      "current": 150691.0
     },
     {
       "name": "اتصالات كاش",
       "opening": 81155.65,
-      "incoming": 0.0,
+      "incoming": 1600.0,
       "outgoing": 0.0,
-      "current": 81155.65
+      "current": 82755.65
     },
     {
       "name": "عهدة موظف",
@@ -207,19 +217,12 @@
     {
       "name": "إجمالي",
       "opening": 4329768.82,
-      "incoming": 185420.0,
+      "incoming": 187845.0,
       "outgoing": 72820.0,
-      "current": 4422368.82
+      "current": 4444793.82
     }
   ],
-  "transfers": [
-    {
-      "amount": 20000.0,
-      "from": "كاش",
-      "to": "",
-      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
-    }
-  ],
+  "transfers": [],
   "balanceHistory": [
     {
       "date": "7/25/2026",
