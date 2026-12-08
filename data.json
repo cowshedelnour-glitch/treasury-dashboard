@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-08",
-  "lastUpdated": "2026-12-08 17:08:26",
+  "lastUpdated": "2026-12-08 17:13:10",
   "transactions": {
     "incoming": [
       {
@@ -106,8 +106,13 @@
       },
       {
         "amount": 42000.0,
-        "description": "",
+        "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 100000.0,
+        "description": "الخيرات",
+        "type": "م علي منير"
       }
     ],
     "outgoing": [
@@ -235,18 +240,23 @@
         "amount": 168.0,
         "description": "عمولات",
         "type": "زراعي"
+      },
+      {
+        "amount": 2000.0,
+        "description": "جاري الحاج منير",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 1205325.0,
-    "totalOutgoing": 1280778.0
+    "totalIncoming": 1305325.0,
+    "totalOutgoing": 1282778.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 10911.0,
       "incoming": 660575.0,
-      "outgoing": 614910.0,
-      "current": 166576.0
+      "outgoing": 616910.0,
+      "current": 24576.0
     },
     {
       "name": "اتصالات كاش",
@@ -286,9 +296,9 @@
     {
       "name": "عهدة م على منير",
       "opening": 150000.0,
-      "incoming": 0.0,
+      "incoming": 100000.0,
       "outgoing": 0.0,
-      "current": 0.0
+      "current": 240000.0
     },
     {
       "name": "بنك مصر",
@@ -342,9 +352,9 @@
     {
       "name": "إجمالي",
       "opening": 4220013.82,
-      "incoming": 1205325.0,
-      "outgoing": 1298278.0,
-      "current": 4127060.8200000003
+      "incoming": 1305325.0,
+      "outgoing": 1300278.0,
+      "current": 4225060.82
     }
   ],
   "transfers": [
@@ -364,6 +374,12 @@
       "amount": 40000.0,
       "from": "كاش",
       "to": "ب مصر",
+      "notes": ""
+    },
+    {
+      "amount": 140000.0,
+      "from": "كاش",
+      "to": "م علي منير",
       "notes": ""
     }
   ],
