@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-08",
-  "lastUpdated": "2026-12-08 15:19:37",
+  "lastUpdated": "2026-12-08 16:32:22",
   "transactions": {
     "incoming": [
       {
@@ -73,6 +73,31 @@
         "amount": 875.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 220.0,
+        "description": "مرسي مدشه",
+        "type": "كاش"
+      },
+      {
+        "amount": 800.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 30000.0,
+        "description": "احمد شعبان",
+        "type": "كاش"
+      },
+      {
+        "amount": 600.0,
+        "description": "شعبان محمد",
+        "type": "كاش"
+      },
+      {
+        "amount": 20000.0,
+        "description": "احمد سيد جبالي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -140,18 +165,48 @@
         "amount": 200000.0,
         "description": "هاني جمال",
         "type": "كاش"
+      },
+      {
+        "amount": 1200.0,
+        "description": "نولونات",
+        "type": "فودا"
+      },
+      {
+        "amount": 2500.0,
+        "description": "مشروعات تحت التنفيذ",
+        "type": "زراعي"
+      },
+      {
+        "amount": 200.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 1230.0,
+        "description": "عمالعملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 1050.0,
+        "description": "عمال مشتريات",
+        "type": "كاش"
+      },
+      {
+        "amount": 450.0,
+        "description": "م تصنيع",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 1110455.0,
-    "totalOutgoing": 1150340.0
+    "totalIncoming": 1162075.0,
+    "totalOutgoing": 1156970.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 10911.0,
-      "incoming": 565705.0,
-      "outgoing": 610340.0,
-      "current": 76276.0
+      "incoming": 617325.0,
+      "outgoing": 613270.0,
+      "current": 124966.0
     },
     {
       "name": "اتصالات كاش",
@@ -185,8 +240,8 @@
       "name": "فودافون كاش",
       "opening": 157277.12000000008,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 157277.12000000008
+      "outgoing": 18700.0,
+      "current": 138577.12000000008
     },
     {
       "name": "عهدة م على منير",
@@ -220,8 +275,8 @@
       "name": "الزراعي",
       "opening": 689001.6300000004,
       "incoming": 160000.0,
-      "outgoing": 40000.0,
-      "current": 814001.6300000004
+      "outgoing": 42500.0,
+      "current": 811501.6300000004
     },
     {
       "name": "بنك الاسكندريه",
@@ -247,9 +302,9 @@
     {
       "name": "إجمالي",
       "opening": 4220013.82,
-      "incoming": 1110455.0,
-      "outgoing": 1150340.0,
-      "current": 4180128.8200000003
+      "incoming": 1162075.0,
+      "outgoing": 1174470.0,
+      "current": 4207618.82
     }
   ],
   "transfers": [
