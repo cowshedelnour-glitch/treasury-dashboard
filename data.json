@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-08",
-  "lastUpdated": "2026-12-08 10:46:34",
+  "lastUpdated": "2026-12-08 11:53:10",
   "transactions": {
     "incoming": [
       {
@@ -13,6 +13,21 @@
         "amount": 50000.0,
         "description": "ياسر عبدالصمد",
         "type": "الاهلي"
+      },
+      {
+        "amount": 29000.0,
+        "description": "حمزه عبدالحميد",
+        "type": "كاش"
+      },
+      {
+        "amount": 200000.0,
+        "description": "هليل عبدالحميد",
+        "type": "الاهلي"
+      },
+      {
+        "amount": 200000.0,
+        "description": "ايمن محمود يوسف",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -20,18 +35,43 @@
         "amount": 40000.0,
         "description": "عبدالله احمد",
         "type": "زراعي"
+      },
+      {
+        "amount": 400.0,
+        "description": "اكراميات",
+        "type": "كاش"
+      },
+      {
+        "amount": 50.0,
+        "description": "صيانه وقطع غيار",
+        "type": "كاش"
+      },
+      {
+        "amount": 400.0,
+        "description": "اكراميات",
+        "type": "كاش"
+      },
+      {
+        "amount": 4500.0,
+        "description": "1/2 نقل",
+        "type": "كاش"
+      },
+      {
+        "amount": 2000.0,
+        "description": "دبابه",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 100000.0,
-    "totalOutgoing": 40000.0
+    "totalIncoming": 529000.0,
+    "totalOutgoing": 47350.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 10911.0,
-      "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 10911.0
+      "incoming": 229000.0,
+      "outgoing": 7350.0,
+      "current": 232561.0
     },
     {
       "name": "اتصالات كاش",
@@ -92,9 +132,9 @@
     {
       "name": "بنك الاهلي",
       "opening": 1432436.23,
-      "incoming": 50000.0,
+      "incoming": 250000.0,
       "outgoing": 0.0,
-      "current": 1482436.23
+      "current": 1682436.23
     },
     {
       "name": "الزراعي",
@@ -127,9 +167,9 @@
     {
       "name": "إجمالي",
       "opening": 4220013.82,
-      "incoming": 100000.0,
-      "outgoing": 40000.0,
-      "current": 4280013.82
+      "incoming": 529000.0,
+      "outgoing": 47350.0,
+      "current": 4701663.82
     }
   ],
   "transfers": [
