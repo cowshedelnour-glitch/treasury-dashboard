@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-08",
-  "lastUpdated": "2026-12-08 12:57:14",
+  "lastUpdated": "2026-12-08 13:36:39",
   "transactions": {
     "incoming": [
       {
@@ -30,7 +30,7 @@
         "type": "كاش"
       },
       {
-        "amount": 140000.0,
+        "amount": 139980.0,
         "description": "ابو حمزه",
         "type": "كاش"
       },
@@ -80,18 +80,28 @@
         "amount": 150.0,
         "description": "صدقات",
         "type": "كاش"
+      },
+      {
+        "amount": 140.0,
+        "description": "اكراميات",
+        "type": "كاش"
+      },
+      {
+        "amount": 2000.0,
+        "description": "1/2 نقل",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 856000.0,
-    "totalOutgoing": 47500.0
+    "totalIncoming": 855980.0,
+    "totalOutgoing": 49640.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 10911.0,
-      "incoming": 556000.0,
-      "outgoing": 7500.0,
-      "current": 709411.0
+      "incoming": 555980.0,
+      "outgoing": 9640.0,
+      "current": 667251.0
     },
     {
       "name": "اتصالات كاش",
@@ -140,7 +150,7 @@
       "opening": 1649237.54,
       "incoming": 50000.0,
       "outgoing": 0.0,
-      "current": 1694237.54
+      "current": 1734237.54
     },
     {
       "name": "بنك مصر ( النور )",
@@ -187,9 +197,9 @@
     {
       "name": "إجمالي",
       "opening": 4220013.82,
-      "incoming": 856000.0,
-      "outgoing": 47500.0,
-      "current": 5028513.82
+      "incoming": 855980.0,
+      "outgoing": 49640.0,
+      "current": 5026353.82
     }
   ],
   "transfers": [
@@ -203,6 +213,12 @@
       "amount": 150000.0,
       "from": "م علي منير",
       "to": "كاش",
+      "notes": ""
+    },
+    {
+      "amount": 40000.0,
+      "from": "كاش",
+      "to": "ب مصر",
       "notes": ""
     }
   ],
