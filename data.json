@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-09",
-  "lastUpdated": "2026-12-09 14:44:39",
+  "lastUpdated": "2026-12-09 15:13:55",
   "transactions": {
     "incoming": [
       {
@@ -23,6 +23,11 @@
         "amount": 27000.0,
         "description": "الحاج /شريف الديب - البحيرة",
         "type": "ب مصر"
+      },
+      {
+        "amount": 25000.0,
+        "description": "هدلي عبدالهادي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -97,16 +102,16 @@
         "type": "م علي منير"
       }
     ],
-    "totalIncoming": 365000.0,
+    "totalIncoming": 390000.0,
     "totalOutgoing": 656140.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 24576.0,
-      "incoming": 0.0,
+      "incoming": 25000.0,
       "outgoing": 3490.0,
-      "current": 21086.0
+      "current": 46086.0
     },
     {
       "name": "اتصالات كاش",
@@ -202,9 +207,9 @@
     {
       "name": "إجمالي",
       "opening": 4225060.82,
-      "incoming": 365000.0,
+      "incoming": 390000.0,
       "outgoing": 656140.0,
-      "current": 3933920.8200000003
+      "current": 3958920.8200000003
     }
   ],
   "transfers": [],
