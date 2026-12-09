@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-09",
-  "lastUpdated": "2026-12-09 16:23:44",
+  "lastUpdated": "2026-12-09 16:23:58",
   "transactions": {
     "incoming": [
       {
@@ -110,18 +110,23 @@
         "amount": 100000.0,
         "description": "النيل الحديثه",
         "type": "م علي منير"
+      },
+      {
+        "amount": 400.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 432100.0,
-    "totalOutgoing": 656140.0
+    "totalOutgoing": 656540.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 24576.0,
       "incoming": 67100.0,
-      "outgoing": 3490.0,
-      "current": 88186.0
+      "outgoing": 3890.0,
+      "current": 87786.0
     },
     {
       "name": "اتصالات كاش",
@@ -218,8 +223,8 @@
       "name": "إجمالي",
       "opening": 4225060.82,
       "incoming": 432100.0,
-      "outgoing": 656140.0,
-      "current": 4001020.8200000003
+      "outgoing": 656540.0,
+      "current": 4000620.8200000003
     }
   ],
   "transfers": [],
