@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-09",
-  "lastUpdated": "2026-12-09 13:53:52",
+  "lastUpdated": "2026-12-09 14:37:25",
   "transactions": {
     "incoming": [
       {
@@ -16,12 +16,12 @@
       },
       {
         "amount": 23000.0,
-        "description": "شريف  الديب",
+        "description": "الحاج شريف  الديب",
         "type": "اتصالات كاش"
       },
       {
         "amount": 27000.0,
-        "description": "شريف  الديب",
+        "description": "الحاج شريف  الديب",
         "type": "ب مصر"
       }
     ],
