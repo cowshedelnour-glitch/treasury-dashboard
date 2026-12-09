@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-09",
-  "lastUpdated": "2026-12-09 15:13:55",
+  "lastUpdated": "2026-12-09 15:18:10",
   "transactions": {
     "incoming": [
       {
@@ -27,6 +27,11 @@
       {
         "amount": 25000.0,
         "description": "هدلي عبدالهادي",
+        "type": "كاش"
+      },
+      {
+        "amount": 40000.0,
+        "description": "مزرعة الصفا",
         "type": "كاش"
       }
     ],
@@ -102,16 +107,16 @@
         "type": "م علي منير"
       }
     ],
-    "totalIncoming": 390000.0,
+    "totalIncoming": 430000.0,
     "totalOutgoing": 656140.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 24576.0,
-      "incoming": 25000.0,
+      "incoming": 65000.0,
       "outgoing": 3490.0,
-      "current": 46086.0
+      "current": 86086.0
     },
     {
       "name": "اتصالات كاش",
@@ -207,9 +212,9 @@
     {
       "name": "إجمالي",
       "opening": 4225060.82,
-      "incoming": 390000.0,
+      "incoming": 430000.0,
       "outgoing": 656140.0,
-      "current": 3958920.8200000003
+      "current": 3998920.8200000003
     }
   ],
   "transfers": [],
