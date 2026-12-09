@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-09",
-  "lastUpdated": "2026-12-09 17:25:21",
+  "lastUpdated": "2026-12-09 17:36:50",
   "transactions": {
     "incoming": [
       {
@@ -48,6 +48,11 @@
         "amount": 29800.0,
         "description": "نقدي",
         "type": "ب مصر"
+      },
+      {
+        "amount": 81000.0,
+        "description": "ايه بي ديري",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -165,18 +170,28 @@
         "amount": 840.0,
         "description": "بوفيه",
         "type": "كاش"
+      },
+      {
+        "amount": 500.0,
+        "description": "اكراميات",
+        "type": "كاش"
+      },
+      {
+        "amount": 220.0,
+        "description": "م حكوميه",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 463600.0,
-    "totalOutgoing": 663120.0
+    "totalIncoming": 544600.0,
+    "totalOutgoing": 663840.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 24576.0,
-      "incoming": 28800.0,
-      "outgoing": 10470.0,
-      "current": 40906.0
+      "incoming": 109800.0,
+      "outgoing": 11190.0,
+      "current": 121186.0
     },
     {
       "name": "اتصالات كاش",
@@ -272,9 +287,9 @@
     {
       "name": "إجمالي",
       "opening": 4225060.82,
-      "incoming": 463600.0,
-      "outgoing": 663120.0,
-      "current": 4023540.8200000003
+      "incoming": 544600.0,
+      "outgoing": 663840.0,
+      "current": 4103820.8200000003
     }
   ],
   "transfers": [
