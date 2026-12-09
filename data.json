@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-09",
-  "lastUpdated": "2026-12-09 13:13:27",
+  "lastUpdated": "2026-12-09 13:53:52",
   "transactions": {
     "incoming": [
       {
@@ -13,6 +13,16 @@
         "amount": 300000.0,
         "description": "محمد يونس",
         "type": "م علي منير"
+      },
+      {
+        "amount": 23000.0,
+        "description": "شريف  الديب",
+        "type": "اتصالات كاش"
+      },
+      {
+        "amount": 27000.0,
+        "description": "شريف  الديب",
+        "type": "ب مصر"
       }
     ],
     "outgoing": [
@@ -87,7 +97,7 @@
         "type": "م علي منير"
       }
     ],
-    "totalIncoming": 315000.0,
+    "totalIncoming": 365000.0,
     "totalOutgoing": 656140.0
   },
   "accounts": [
@@ -101,9 +111,9 @@
     {
       "name": "اتصالات كاش",
       "opening": 82755.65,
-      "incoming": 0.0,
+      "incoming": 23000.0,
       "outgoing": 12000.0,
-      "current": 70755.65
+      "current": 93755.65
     },
     {
       "name": "عهدة موظف",
@@ -143,9 +153,9 @@
     {
       "name": "بنك مصر",
       "opening": 1196987.54,
-      "incoming": 0.0,
+      "incoming": 27000.0,
       "outgoing": 510400.0,
-      "current": 686587.54
+      "current": 713587.54
     },
     {
       "name": "بنك مصر ( النور )",
@@ -192,9 +202,9 @@
     {
       "name": "إجمالي",
       "opening": 4225060.82,
-      "incoming": 315000.0,
+      "incoming": 365000.0,
       "outgoing": 656140.0,
-      "current": 3883920.8200000003
+      "current": 3933920.8200000003
     }
   ],
   "transfers": [],
