@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-10",
-  "lastUpdated": "2026-12-10 12:29:15",
+  "lastUpdated": "2026-12-10 12:41:39",
   "transactions": {
     "incoming": [
       {
@@ -65,18 +65,28 @@
         "amount": 500.0,
         "description": "ربع نقل",
         "type": "كاش"
+      },
+      {
+        "amount": 1000.0,
+        "description": "1/2 نقل",
+        "type": "كاش"
+      },
+      {
+        "amount": 400000.0,
+        "description": "مؤسسة النجوم",
+        "type": "م علي منير"
       }
     ],
     "totalIncoming": 271950.0,
-    "totalOutgoing": 67005.0
+    "totalOutgoing": 468005.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 7186.0,
       "incoming": 21950.0,
-      "outgoing": 1365.0,
-      "current": 27771.0
+      "outgoing": 2365.0,
+      "current": 26771.0
     },
     {
       "name": "اتصالات كاش",
@@ -117,8 +127,8 @@
       "name": "عهدة م على منير",
       "opening": 480000.0,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 480000.0
+      "outgoing": 400000.0,
+      "current": 80000.0
     },
     {
       "name": "بنك مصر",
@@ -173,8 +183,8 @@
       "name": "إجمالي",
       "opening": 4029820.8200000003,
       "incoming": 271950.0,
-      "outgoing": 67005.0,
-      "current": 4234765.82
+      "outgoing": 468005.0,
+      "current": 3833765.8200000003
     }
   ],
   "transfers": [],
