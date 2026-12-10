@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-10",
-  "lastUpdated": "2026-12-10 17:06:01",
+  "lastUpdated": "2026-12-10 17:12:05",
   "transactions": {
     "incoming": [
       {
@@ -230,10 +230,15 @@
         "amount": 70000.0,
         "description": "عبدالله أحمد",
         "type": "زراعي"
+      },
+      {
+        "amount": 30000.0,
+        "description": "أحمد رمضان لخدمات النقل",
+        "type": "فودا"
       }
     ],
     "totalIncoming": 908530.0,
-    "totalOutgoing": 698232.01
+    "totalOutgoing": 728232.01
   },
   "accounts": [
     {
@@ -275,8 +280,8 @@
       "name": "فودافون كاش",
       "opening": 120727.12000000008,
       "incoming": 20000.0,
-      "outgoing": 1240.0,
-      "current": 139487.12000000008
+      "outgoing": 31240.0,
+      "current": 109487.12000000008
     },
     {
       "name": "عهدة م على منير",
@@ -338,8 +343,8 @@
       "name": "إجمالي",
       "opening": 4029820.8200000003,
       "incoming": 908530.0,
-      "outgoing": 698232.01,
-      "current": 4240118.8100000005
+      "outgoing": 728232.01,
+      "current": 4210118.8100000005
     }
   ],
   "transfers": [
