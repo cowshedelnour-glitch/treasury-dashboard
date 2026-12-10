@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-10",
-  "lastUpdated": "2026-12-10 13:50:08",
+  "lastUpdated": "2026-12-10 14:37:35",
   "transactions": {
     "incoming": [
       {
@@ -115,18 +115,33 @@
         "amount": 1200.0,
         "description": "محمود اسماعيل",
         "type": "كاش"
+      },
+      {
+        "amount": 50.0,
+        "description": "اكراميات",
+        "type": "كاش"
+      },
+      {
+        "amount": 1440.0,
+        "description": "صيانه",
+        "type": "كاش"
+      },
+      {
+        "amount": 3000.0,
+        "description": "صيانه",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 447700.0,
-    "totalOutgoing": 480205.0
+    "totalOutgoing": 484695.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 7186.0,
       "incoming": 19500.0,
-      "outgoing": 14565.0,
-      "current": 12121.0
+      "outgoing": 19055.0,
+      "current": 7631.0
     },
     {
       "name": "اتصالات كاش",
@@ -223,8 +238,8 @@
       "name": "إجمالي",
       "opening": 4029820.8200000003,
       "incoming": 447700.0,
-      "outgoing": 480205.0,
-      "current": 3997315.8200000003
+      "outgoing": 484695.0,
+      "current": 3992825.8200000003
     }
   ],
   "transfers": [],
