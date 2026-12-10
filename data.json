@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-10",
-  "lastUpdated": "2026-12-10 12:55:15",
+  "lastUpdated": "2026-12-10 13:08:29",
   "transactions": {
     "incoming": [
       {
@@ -23,6 +23,31 @@
         "amount": 18200.0,
         "description": "مزرعة الصفا",
         "type": "ب مصر"
+      },
+      {
+        "amount": 8000.0,
+        "description": "احمد عبدالله",
+        "type": "كاش"
+      },
+      {
+        "amount": 25000.0,
+        "description": "عيد احمد عبدالفتاح",
+        "type": "أ احمد"
+      },
+      {
+        "amount": 7750.0,
+        "description": "هشام يحي",
+        "type": "كاش"
+      },
+      {
+        "amount": 25000.0,
+        "description": "عيد احمد عبدالفتاح",
+        "type": "الحاج منير ف"
+      },
+      {
+        "amount": 110000.0,
+        "description": "ايه بي ديري",
+        "type": "تنمية"
       }
     ],
     "outgoing": [
@@ -75,18 +100,28 @@
         "amount": 400000.0,
         "description": "مؤسسة النجوم",
         "type": "م علي منير"
+      },
+      {
+        "amount": 10000.0,
+        "description": "النور نقديه",
+        "type": "كاش"
+      },
+      {
+        "amount": 1000.0,
+        "description": "محمد سلامه",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 271950.0,
-    "totalOutgoing": 468005.0
+    "totalIncoming": 447700.0,
+    "totalOutgoing": 479005.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 7186.0,
-      "incoming": 3750.0,
-      "outgoing": 2365.0,
-      "current": 8571.0
+      "incoming": 19500.0,
+      "outgoing": 13365.0,
+      "current": 13321.0
     },
     {
       "name": "اتصالات كاش",
@@ -112,9 +147,9 @@
     {
       "name": "محفظة الحاج منير ( فودافون )",
       "opening": 7946.0,
-      "incoming": 0.0,
+      "incoming": 25000.0,
       "outgoing": 0.0,
-      "current": 7946.0
+      "current": 32946.0
     },
     {
       "name": "فودافون كاش",
@@ -168,23 +203,23 @@
     {
       "name": "بنك تنمية الصادرات",
       "opening": 0.0,
-      "incoming": 0.0,
+      "incoming": 110000.0,
       "outgoing": 0.0,
-      "current": 0.0
+      "current": 110000.0
     },
     {
       "name": "محفظة ا احمد مصطفى",
       "opening": 2633.6500000000015,
-      "incoming": 0.0,
+      "incoming": 25000.0,
       "outgoing": 0.0,
-      "current": 2633.6500000000015
+      "current": 27633.65
     },
     {
       "name": "إجمالي",
       "opening": 4029820.8200000003,
-      "incoming": 271950.0,
-      "outgoing": 468005.0,
-      "current": 3833765.8200000003
+      "incoming": 447700.0,
+      "outgoing": 479005.0,
+      "current": 3998515.8200000003
     }
   ],
   "transfers": [],
