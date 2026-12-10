@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-10",
-  "lastUpdated": "2026-12-10 17:04:43",
+  "lastUpdated": "2026-12-10 17:05:37",
   "transactions": {
     "incoming": [
       {
@@ -73,6 +73,21 @@
         "amount": 900.0,
         "description": "مزرعة طيبة",
         "type": "زراعي"
+      },
+      {
+        "amount": 20000.0,
+        "description": "عيد احمد عبدالفتاح",
+        "type": "فودا"
+      },
+      {
+        "amount": 10000.0,
+        "description": "عيد احمد عبدالفتاح",
+        "type": "اتصالات كاش"
+      },
+      {
+        "amount": 18560.0,
+        "description": "عميل نقدى",
+        "type": "الحاج منير"
       }
     ],
     "outgoing": [
@@ -217,7 +232,7 @@
         "type": "زراعي"
       }
     ],
-    "totalIncoming": 859970.0,
+    "totalIncoming": 908530.0,
     "totalOutgoing": 698232.01
   },
   "accounts": [
@@ -231,9 +246,9 @@
     {
       "name": "اتصالات كاش",
       "opening": 93755.65,
-      "incoming": 0.0,
+      "incoming": 10000.0,
       "outgoing": 0.0,
-      "current": 93755.65
+      "current": 103755.65
     },
     {
       "name": "عهدة موظف",
@@ -245,9 +260,9 @@
     {
       "name": "محفظة الحاج منير ( اتصالات )",
       "opening": 4206.0,
-      "incoming": 0.0,
+      "incoming": 18560.0,
       "outgoing": 0.0,
-      "current": 4206.0
+      "current": 22766.0
     },
     {
       "name": "محفظة الحاج منير ( فودافون )",
@@ -259,9 +274,9 @@
     {
       "name": "فودافون كاش",
       "opening": 120727.12000000008,
-      "incoming": 0.0,
+      "incoming": 20000.0,
       "outgoing": 1240.0,
-      "current": 119487.12000000008
+      "current": 139487.12000000008
     },
     {
       "name": "عهدة م على منير",
@@ -322,9 +337,9 @@
     {
       "name": "إجمالي",
       "opening": 4029820.8200000003,
-      "incoming": 859970.0,
+      "incoming": 908530.0,
       "outgoing": 698232.01,
-      "current": 4191558.8100000005
+      "current": 4240118.8100000005
     }
   ],
   "transfers": [
