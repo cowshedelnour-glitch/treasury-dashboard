@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-10",
-  "lastUpdated": "2026-12-10 14:37:35",
+  "lastUpdated": "2026-12-10 15:37:31",
   "transactions": {
     "incoming": [
       {
@@ -130,10 +130,35 @@
         "amount": 3000.0,
         "description": "صيانه",
         "type": "كاش"
+      },
+      {
+        "amount": 6000.0,
+        "description": "م مشتريات",
+        "type": "م علي منير"
+      },
+      {
+        "amount": 1000.0,
+        "description": "اكراميات",
+        "type": "م علي منير"
+      },
+      {
+        "amount": 6257.06,
+        "description": "جاري الحاج منير",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 378.0,
+        "description": "عمولات",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 76666.95,
+        "description": "جاري اعباء تجاريه",
+        "type": "ب مصر"
       }
     ],
     "totalIncoming": 447700.0,
-    "totalOutgoing": 484695.0
+    "totalOutgoing": 574997.01
   },
   "accounts": [
     {
@@ -141,7 +166,7 @@
       "opening": 7186.0,
       "incoming": 19500.0,
       "outgoing": 19055.0,
-      "current": 7631.0
+      "current": 80631.0
     },
     {
       "name": "اتصالات كاش",
@@ -182,15 +207,15 @@
       "name": "عهدة م على منير",
       "opening": 480000.0,
       "incoming": 0.0,
-      "outgoing": 400000.0,
-      "current": 80000.0
+      "outgoing": 407000.0,
+      "current": 0.0
     },
     {
       "name": "بنك مصر",
       "opening": 783387.54,
       "incoming": 118200.0,
-      "outgoing": 63800.0,
-      "current": 837787.54
+      "outgoing": 147102.01,
+      "current": 754485.53
     },
     {
       "name": "بنك مصر ( النور )",
@@ -238,11 +263,18 @@
       "name": "إجمالي",
       "opening": 4029820.8200000003,
       "incoming": 447700.0,
-      "outgoing": 484695.0,
-      "current": 3992825.8200000003
+      "outgoing": 574997.01,
+      "current": 3902523.8100000005
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "amount": 73000.0,
+      "from": "م علي منير",
+      "to": "كاش",
+      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    }
+  ],
   "balanceHistory": [
     {
       "date": "7/25/2026",
