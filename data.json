@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-10",
-  "lastUpdated": "2026-12-10 16:15:38",
+  "lastUpdated": "2026-12-10 16:31:53",
   "transactions": {
     "incoming": [
       {
@@ -187,21 +187,26 @@
         "type": "كاش"
       },
       {
+        "amount": 145.0,
+        "description": "بوفيه",
+        "type": "كاش"
+      },
+      {
         "amount": 2000.0,
         "description": "عهدة محمد عبدالجليل",
         "type": "كاش"
       }
     ],
     "totalIncoming": 459070.0,
-    "totalOutgoing": 588087.01
+    "totalOutgoing": 588232.01
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 7186.0,
       "incoming": 20870.0,
-      "outgoing": 32145.0,
-      "current": 68911.0
+      "outgoing": 32290.0,
+      "current": 68766.0
     },
     {
       "name": "اتصالات كاش",
@@ -298,8 +303,8 @@
       "name": "إجمالي",
       "opening": 4029820.8200000003,
       "incoming": 459070.0,
-      "outgoing": 588087.01,
-      "current": 3900803.8100000005
+      "outgoing": 588232.01,
+      "current": 3900658.8100000005
     }
   ],
   "transfers": [
