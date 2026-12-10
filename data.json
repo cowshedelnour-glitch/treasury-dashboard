@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-10",
-  "lastUpdated": "2026-12-10 11:14:10",
+  "lastUpdated": "2026-12-10 12:29:15",
   "transactions": {
     "incoming": [
       {
@@ -18,6 +18,11 @@
         "amount": 150000.0,
         "description": "الخيرات",
         "type": "زراعي"
+      },
+      {
+        "amount": 18200.0,
+        "description": "مزرعة الصفا",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -62,16 +67,16 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 253750.0,
+    "totalIncoming": 271950.0,
     "totalOutgoing": 67005.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 7186.0,
-      "incoming": 3750.0,
+      "incoming": 21950.0,
       "outgoing": 1365.0,
-      "current": 9571.0
+      "current": 27771.0
     },
     {
       "name": "اتصالات كاش",
@@ -167,9 +172,9 @@
     {
       "name": "إجمالي",
       "opening": 4029820.8200000003,
-      "incoming": 253750.0,
+      "incoming": 271950.0,
       "outgoing": 67005.0,
-      "current": 4216565.82
+      "current": 4234765.82
     }
   ],
   "transfers": [],
