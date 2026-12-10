@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-10",
-  "lastUpdated": "2026-12-10 12:41:39",
+  "lastUpdated": "2026-12-10 12:55:15",
   "transactions": {
     "incoming": [
       {
@@ -22,7 +22,7 @@
       {
         "amount": 18200.0,
         "description": "مزرعة الصفا",
-        "type": "كاش"
+        "type": "ب مصر"
       }
     ],
     "outgoing": [
@@ -84,9 +84,9 @@
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 7186.0,
-      "incoming": 21950.0,
+      "incoming": 3750.0,
       "outgoing": 2365.0,
-      "current": 26771.0
+      "current": 8571.0
     },
     {
       "name": "اتصالات كاش",
@@ -133,9 +133,9 @@
     {
       "name": "بنك مصر",
       "opening": 783387.54,
-      "incoming": 100000.0,
+      "incoming": 118200.0,
       "outgoing": 63800.0,
-      "current": 819587.54
+      "current": 837787.54
     },
     {
       "name": "بنك مصر ( النور )",
