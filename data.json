@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-10",
-  "lastUpdated": "2026-12-10 15:37:31",
+  "lastUpdated": "2026-12-10 16:03:26",
   "transactions": {
     "incoming": [
       {
@@ -48,6 +48,11 @@
         "amount": 110000.0,
         "description": "ايه بي ديري",
         "type": "تنمية"
+      },
+      {
+        "amount": 10000.0,
+        "description": "عيد احمد عبدالفتاح",
+        "type": "الحاج منير ف"
       }
     ],
     "outgoing": [
@@ -155,18 +160,33 @@
         "amount": 76666.95,
         "description": "جاري اعباء تجاريه",
         "type": "ب مصر"
+      },
+      {
+        "amount": 950.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 9240.0,
+        "description": "مورد نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 900.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 447700.0,
-    "totalOutgoing": 574997.01
+    "totalIncoming": 457700.0,
+    "totalOutgoing": 586087.01
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 7186.0,
       "incoming": 19500.0,
-      "outgoing": 19055.0,
-      "current": 80631.0
+      "outgoing": 30145.0,
+      "current": 69541.0
     },
     {
       "name": "اتصالات كاش",
@@ -192,9 +212,9 @@
     {
       "name": "محفظة الحاج منير ( فودافون )",
       "opening": 7946.0,
-      "incoming": 25000.0,
+      "incoming": 35000.0,
       "outgoing": 0.0,
-      "current": 32946.0
+      "current": 42946.0
     },
     {
       "name": "فودافون كاش",
@@ -262,9 +282,9 @@
     {
       "name": "إجمالي",
       "opening": 4029820.8200000003,
-      "incoming": 447700.0,
-      "outgoing": 574997.01,
-      "current": 3902523.8100000005
+      "incoming": 457700.0,
+      "outgoing": 586087.01,
+      "current": 3901433.8100000005
     }
   ],
   "transfers": [
