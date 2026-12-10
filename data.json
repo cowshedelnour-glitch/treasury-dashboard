@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-10",
-  "lastUpdated": "2026-12-10 16:49:30",
+  "lastUpdated": "2026-12-10 17:04:43",
   "transactions": {
     "incoming": [
       {
@@ -202,13 +202,23 @@
         "type": "كاش"
       },
       {
+        "amount": 40000.0,
+        "description": "المصريه لخدمات النقل",
+        "type": "زراعي"
+      },
+      {
         "amount": 2000.0,
         "description": "عهدة محمد عبدالجليل",
         "type": "كاش"
+      },
+      {
+        "amount": 70000.0,
+        "description": "عبدالله أحمد",
+        "type": "زراعي"
       }
     ],
     "totalIncoming": 859970.0,
-    "totalOutgoing": 588232.01
+    "totalOutgoing": 698232.01
   },
   "accounts": [
     {
@@ -285,8 +295,8 @@
       "name": "الزراعي",
       "opening": 811333.6300000004,
       "incoming": 150900.0,
-      "outgoing": 600.0,
-      "current": 961633.6300000004
+      "outgoing": 110600.0,
+      "current": 851633.6300000004
     },
     {
       "name": "بنك الاسكندريه",
@@ -313,8 +323,8 @@
       "name": "إجمالي",
       "opening": 4029820.8200000003,
       "incoming": 859970.0,
-      "outgoing": 588232.01,
-      "current": 4301558.8100000005
+      "outgoing": 698232.01,
+      "current": 4191558.8100000005
     }
   ],
   "transfers": [
