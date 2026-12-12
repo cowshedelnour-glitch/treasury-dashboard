@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-12",
-  "lastUpdated": "2026-12-12 14:36:22",
+  "lastUpdated": "2026-12-12 14:40:05",
   "transactions": {
     "incoming": [
       {
@@ -78,6 +78,11 @@
         "amount": 17800.0,
         "description": "سلطان هريدي",
         "type": "كاش"
+      },
+      {
+        "amount": 1250.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -130,18 +135,23 @@
         "amount": 300.0,
         "description": "موتوسيكل",
         "type": "كاش"
+      },
+      {
+        "amount": 16330.0,
+        "description": "",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 479455.0,
-    "totalOutgoing": 43197.64
+    "totalIncoming": 480705.0,
+    "totalOutgoing": 59527.64
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 5281.0,
-      "incoming": 196155.0,
-      "outgoing": 3660.0,
-      "current": 197776.0
+      "incoming": 197405.0,
+      "outgoing": 19990.0,
+      "current": 182696.0
     },
     {
       "name": "اتصالات كاش",
@@ -237,9 +247,9 @@
     {
       "name": "إجمالي",
       "opening": 4202633.8100000005,
-      "incoming": 479455.0,
-      "outgoing": 43197.64,
-      "current": 4638891.170000001
+      "incoming": 480705.0,
+      "outgoing": 59527.64,
+      "current": 4623811.170000001
     }
   ],
   "transfers": [
