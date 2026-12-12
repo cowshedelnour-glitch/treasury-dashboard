@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-12",
-  "lastUpdated": "2026-12-12 10:37:46",
+  "lastUpdated": "2026-12-12 10:40:39",
   "transactions": {
     "incoming": [
       {
@@ -40,9 +40,30 @@
         "type": "ب مصر"
       }
     ],
-    "outgoing": [],
+    "outgoing": [
+      {
+        "amount": 3000.0,
+        "description": "صيانه وقطع غيار",
+        "type": "م علي منير"
+      },
+      {
+        "amount": 1638.64,
+        "description": "تامينات اجتماعيه",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 30000.0,
+        "description": "أ احمد مصطفي",
+        "type": "م علي منير"
+      },
+      {
+        "amount": 4899.0,
+        "description": "وجبات",
+        "type": "م علي منير"
+      }
+    ],
     "totalIncoming": 289000.0,
-    "totalOutgoing": 0
+    "totalOutgoing": 39537.64
   },
   "accounts": [
     {
@@ -91,15 +112,15 @@
       "name": "عهدة م على منير",
       "opening": 60000.0,
       "incoming": 150000.0,
-      "outgoing": 0.0,
-      "current": 210000.0
+      "outgoing": 37899.0,
+      "current": 165101.0
     },
     {
       "name": "بنك مصر",
       "opening": 1154485.53,
       "incoming": 124000.0,
-      "outgoing": 0.0,
-      "current": 1278485.53
+      "outgoing": 1638.64,
+      "current": 1283846.8900000001
     },
     {
       "name": "بنك مصر ( النور )",
@@ -147,11 +168,18 @@
       "name": "إجمالي",
       "opening": 4202633.8100000005,
       "incoming": 289000.0,
-      "outgoing": 0.0,
-      "current": 4491633.8100000005
+      "outgoing": 39537.64,
+      "current": 4452096.170000001
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "amount": 7000.0,
+      "from": "م علي منير",
+      "to": "ب مصر",
+      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    }
+  ],
   "balanceHistory": [
     {
       "date": "7/25/2026",
