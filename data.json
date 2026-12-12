@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-12",
-  "lastUpdated": "2026-12-12 15:27:05",
+  "lastUpdated": "2026-12-12 17:33:00",
   "transactions": {
     "incoming": [
       {
@@ -88,6 +88,21 @@
         "amount": 9000.0,
         "description": "جمعه محمد عزوز",
         "type": "كاش"
+      },
+      {
+        "amount": 2550.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 2620.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 790.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -152,28 +167,93 @@
         "type": "كاش"
       },
       {
-        "amount": 16330.0,
-        "description": "",
+        "amount": 50.0,
+        "description": "اكرميات",
         "type": "كاش"
+      },
+      {
+        "amount": 130.0,
+        "description": "بوفيه",
+        "type": "كاش"
+      },
+      {
+        "amount": 272.0,
+        "description": "فاتورة المياه",
+        "type": "كاش"
+      },
+      {
+        "amount": 2800.0,
+        "description": "ربع نقل",
+        "type": "كاش"
+      },
+      {
+        "amount": 16480.0,
+        "description": "وجبات",
+        "type": "كاش"
+      },
+      {
+        "amount": 1400.0,
+        "description": "وجبات",
+        "type": "كاش"
+      },
+      {
+        "amount": 3510.0,
+        "description": "عمال عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 1160.0,
+        "description": "عمال مشتريات",
+        "type": "كاش"
+      },
+      {
+        "amount": 425.0,
+        "description": "عمال مشتريات",
+        "type": "كاش"
+      },
+      {
+        "amount": 2270.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 280.0,
+        "description": "بوفيه",
+        "type": "كاش"
+      },
+      {
+        "amount": 210800.0,
+        "description": "نجوم ابو يحي",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 5500.0,
+        "description": "نقل عملاء",
+        "type": "اتصالات كاش"
+      },
+      {
+        "amount": 6650.0,
+        "description": "نولونات",
+        "type": "اتصالات كاش"
       }
     ],
-    "totalIncoming": 489705.0,
-    "totalOutgoing": 61577.64
+    "totalIncoming": 495665.0,
+    "totalOutgoing": 296974.64
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 5281.0,
-      "incoming": 206405.0,
-      "outgoing": 22040.0,
-      "current": 189646.0
+      "incoming": 212365.0,
+      "outgoing": 34487.0,
+      "current": 183260.0
     },
     {
       "name": "اتصالات كاش",
       "opening": 103755.65,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 103755.65
+      "outgoing": 12150.0,
+      "current": 91605.65
     },
     {
       "name": "عهدة موظف",
@@ -208,14 +288,14 @@
       "opening": 60000.0,
       "incoming": 150000.0,
       "outgoing": 37899.0,
-      "current": 165101.0
+      "current": 165000.0
     },
     {
       "name": "بنك مصر",
       "opening": 1154485.53,
       "incoming": 124000.0,
-      "outgoing": 1638.64,
-      "current": 1283846.8900000001
+      "outgoing": 212438.64,
+      "current": 1073046.8900000001
     },
     {
       "name": "بنك مصر ( النور )",
@@ -262,9 +342,9 @@
     {
       "name": "إجمالي",
       "opening": 4202633.8100000005,
-      "incoming": 489705.0,
-      "outgoing": 61577.64,
-      "current": 4630761.170000001
+      "incoming": 495665.0,
+      "outgoing": 296974.64,
+      "current": 4401324.170000001
     }
   ],
   "transfers": [
@@ -273,6 +353,12 @@
       "from": "م علي منير",
       "to": "ب مصر",
       "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    },
+    {
+      "amount": 101.0,
+      "from": "م علي منير",
+      "to": "كاش",
+      "notes": ""
     }
   ],
   "balanceHistory": [
