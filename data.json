@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-12",
-  "lastUpdated": "2026-12-12 10:40:39",
+  "lastUpdated": "2026-12-12 11:12:57",
   "transactions": {
     "incoming": [
       {
@@ -22,6 +22,11 @@
       {
         "amount": 4000.0,
         "description": "محمد ابو بكر",
+        "type": "كاش"
+      },
+      {
+        "amount": 2000.0,
+        "description": "اشرف عدلي",
         "type": "كاش"
       },
       {
@@ -60,18 +65,23 @@
         "amount": 4899.0,
         "description": "وجبات",
         "type": "م علي منير"
+      },
+      {
+        "amount": 400.0,
+        "description": "اكرميات",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 289000.0,
-    "totalOutgoing": 39537.64
+    "totalIncoming": 291000.0,
+    "totalOutgoing": 39937.64
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 5281.0,
-      "incoming": 5700.0,
-      "outgoing": 0.0,
-      "current": 10981.0
+      "incoming": 7700.0,
+      "outgoing": 400.0,
+      "current": 12581.0
     },
     {
       "name": "اتصالات كاش",
@@ -167,9 +177,9 @@
     {
       "name": "إجمالي",
       "opening": 4202633.8100000005,
-      "incoming": 289000.0,
-      "outgoing": 39537.64,
-      "current": 4452096.170000001
+      "incoming": 291000.0,
+      "outgoing": 39937.64,
+      "current": 4453696.170000001
     }
   ],
   "transfers": [
