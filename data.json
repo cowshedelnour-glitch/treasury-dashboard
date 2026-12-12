@@ -1,17 +1,27 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-12",
-  "lastUpdated": "2026-12-12 10:30:08",
+  "lastUpdated": "2026-12-12 10:30:52",
   "transactions": {
     "incoming": [
       {
         "amount": 1700.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 9300.0,
+        "description": "احمد جكعه قرني",
+        "type": "أ احمد"
+      },
+      {
+        "amount": 150000.0,
+        "description": "ربيع جابر",
+        "type": "م علي منير"
       }
     ],
     "outgoing": [],
-    "totalIncoming": 1700.0,
+    "totalIncoming": 161000.0,
     "totalOutgoing": 0
   },
   "accounts": [
@@ -60,9 +70,9 @@
     {
       "name": "عهدة م على منير",
       "opening": 60000.0,
-      "incoming": 0.0,
+      "incoming": 150000.0,
       "outgoing": 0.0,
-      "current": 60000.0
+      "current": 210000.0
     },
     {
       "name": "بنك مصر",
@@ -109,16 +119,16 @@
     {
       "name": "محفظة ا احمد مصطفى",
       "opening": 27633.65,
-      "incoming": 0.0,
+      "incoming": 9300.0,
       "outgoing": 0.0,
-      "current": 27633.65
+      "current": 36933.65
     },
     {
       "name": "إجمالي",
       "opening": 4202633.8100000005,
-      "incoming": 1700.0,
+      "incoming": 161000.0,
       "outgoing": 0.0,
-      "current": 4204333.8100000005
+      "current": 4363633.8100000005
     }
   ],
   "transfers": [],
