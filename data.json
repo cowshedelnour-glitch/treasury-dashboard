@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-13",
-  "lastUpdated": "2026-12-13 11:54:40",
+  "lastUpdated": "2026-12-13 12:51:04",
   "transactions": {
     "incoming": [
       {
@@ -43,6 +43,11 @@
         "amount": 29480.0,
         "description": "محمود شعبان",
         "type": "كاش"
+      },
+      {
+        "amount": 500000.0,
+        "description": "محمد العسكري",
+        "type": "زراعي"
       }
     ],
     "outgoing": [
@@ -72,7 +77,7 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 222550.0,
+    "totalIncoming": 722550.0,
     "totalOutgoing": 15890.0
   },
   "accounts": [
@@ -149,9 +154,9 @@
     {
       "name": "الزراعي",
       "opening": 851633.6300000004,
-      "incoming": 0.0,
+      "incoming": 500000.0,
       "outgoing": 0.0,
-      "current": 851633.6300000004
+      "current": 1351633.6300000004
     },
     {
       "name": "بنك الاسكندريه",
@@ -177,9 +182,9 @@
     {
       "name": "إجمالي",
       "opening": 4381324.170000001,
-      "incoming": 222550.0,
+      "incoming": 722550.0,
       "outgoing": 15890.0,
-      "current": 4587984.170000001
+      "current": 5087984.170000001
     }
   ],
   "transfers": [],
