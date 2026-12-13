@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-13",
-  "lastUpdated": "2026-12-13 13:26:16",
+  "lastUpdated": "2026-12-13 13:34:20",
   "transactions": {
     "incoming": [
       {
@@ -106,7 +106,7 @@
       "opening": 18260.0,
       "incoming": 202810.0,
       "outgoing": 6540.0,
-      "current": 214530.0
+      "current": 14530.0
     },
     {
       "name": "اتصالات كاش",
@@ -148,7 +148,7 @@
       "opening": 330000.0,
       "incoming": 20000.0,
       "outgoing": 0.0,
-      "current": 350000.0
+      "current": 550000.0
     },
     {
       "name": "بنك مصر",
@@ -207,7 +207,14 @@
       "current": 5082614.170000001
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "amount": 200000.0,
+      "from": "كاش",
+      "to": "م علي منير",
+      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    }
+  ],
   "balanceHistory": [
     {
       "date": "7/25/2026",
