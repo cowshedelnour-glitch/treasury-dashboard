@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-14",
-  "lastUpdated": "2026-12-14 17:22:39",
+  "lastUpdated": "2026-12-14 17:36:02",
   "transactions": {
     "incoming": [
       {
@@ -205,10 +205,15 @@
         "amount": 220800.0,
         "description": "نجوم ابو يحي",
         "type": "ب مصر"
+      },
+      {
+        "amount": 40.0,
+        "description": "عمولات",
+        "type": "زراعي"
       }
     ],
     "totalIncoming": 1263330.0,
-    "totalOutgoing": 1148267.15
+    "totalOutgoing": 1148307.15
   },
   "accounts": [
     {
@@ -216,7 +221,7 @@
       "opening": 53060.0,
       "incoming": 437730.0,
       "outgoing": 16800.0,
-      "current": 473990.0
+      "current": 13990.0
     },
     {
       "name": "اتصالات كاش",
@@ -258,14 +263,14 @@
       "opening": 0.0,
       "incoming": 0.0,
       "outgoing": 0.0,
-      "current": 0.0
+      "current": 460000.0
     },
     {
       "name": "بنك مصر",
       "opening": 1000599.1399999999,
       "incoming": 404000.0,
       "outgoing": 1120800.0,
-      "current": 283799.1399999999
+      "current": 403799.1399999999
     },
     {
       "name": "بنك مصر ( النور )",
@@ -285,8 +290,8 @@
       "name": "الزراعي",
       "opening": 1105086.91,
       "incoming": 410000.0,
-      "outgoing": 10000.0,
-      "current": 1505086.91
+      "outgoing": 10040.0,
+      "current": 1385046.91
     },
     {
       "name": "بنك الاسكندريه",
@@ -313,11 +318,24 @@
       "name": "إجمالي",
       "opening": 4278304.7,
       "incoming": 1263330.0,
-      "outgoing": 1148267.15,
-      "current": 4393367.550000001
+      "outgoing": 1148307.15,
+      "current": 4393327.550000001
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "amount": 120000.0,
+      "from": "زراعي",
+      "to": "ب مصر",
+      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    },
+    {
+      "amount": 460000.0,
+      "from": "كاش",
+      "to": "م علي منير",
+      "notes": ""
+    }
+  ],
   "balanceHistory": [
     {
       "date": "7/25/2026",
