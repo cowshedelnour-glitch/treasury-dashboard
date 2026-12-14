@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-14",
-  "lastUpdated": "2026-12-14 14:37:44",
+  "lastUpdated": "2026-12-14 14:38:04",
   "transactions": {
     "incoming": [
       {
@@ -105,18 +105,23 @@
         "amount": 250.0,
         "description": "عمال مشتريات",
         "type": "كاش"
+      },
+      {
+        "amount": 500.0,
+        "description": "أ محمد شعبان",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 742450.0,
-    "totalOutgoing": 518805.0
+    "totalOutgoing": 519305.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 53060.0,
       "incoming": 16850.0,
-      "outgoing": 8805.0,
-      "current": 61105.0
+      "outgoing": 9305.0,
+      "current": 60605.0
     },
     {
       "name": "اتصالات كاش",
@@ -213,8 +218,8 @@
       "name": "إجمالي",
       "opening": 4278304.7,
       "incoming": 742450.0,
-      "outgoing": 518805.0,
-      "current": 4501949.7
+      "outgoing": 519305.0,
+      "current": 4501449.7
     }
   ],
   "transfers": [],
