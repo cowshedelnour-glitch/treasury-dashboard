@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-14",
-  "lastUpdated": "2026-12-14 13:42:51",
+  "lastUpdated": "2026-12-14 14:37:44",
   "transactions": {
     "incoming": [
       {
@@ -53,6 +53,11 @@
         "amount": 300.0,
         "description": "خلاط و مدشه",
         "type": "كاش"
+      },
+      {
+        "amount": 11000.0,
+        "description": "مجدي سيد عبدالرحمن",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -75,18 +80,43 @@
         "amount": 25.0,
         "description": "بوفيه",
         "type": "كاش"
+      },
+      {
+        "amount": 100.0,
+        "description": "اكراميات",
+        "type": "كاش"
+      },
+      {
+        "amount": 280.0,
+        "description": "بوفيه",
+        "type": "كاش"
+      },
+      {
+        "amount": 4750.0,
+        "description": "عمال مشتريات",
+        "type": "كاش"
+      },
+      {
+        "amount": 400.0,
+        "description": "اكراميات",
+        "type": "كاش"
+      },
+      {
+        "amount": 250.0,
+        "description": "عمال مشتريات",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 731450.0,
-    "totalOutgoing": 513025.0
+    "totalIncoming": 742450.0,
+    "totalOutgoing": 518805.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 53060.0,
-      "incoming": 5850.0,
-      "outgoing": 3025.0,
-      "current": 55885.0
+      "incoming": 16850.0,
+      "outgoing": 8805.0,
+      "current": 61105.0
     },
     {
       "name": "اتصالات كاش",
@@ -182,9 +212,9 @@
     {
       "name": "إجمالي",
       "opening": 4278304.7,
-      "incoming": 731450.0,
-      "outgoing": 513025.0,
-      "current": 4496729.7
+      "incoming": 742450.0,
+      "outgoing": 518805.0,
+      "current": 4501949.7
     }
   ],
   "transfers": [],
