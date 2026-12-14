@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-14",
-  "lastUpdated": "2026-12-14 14:39:59",
+  "lastUpdated": "2026-12-14 16:02:18",
   "transactions": {
     "incoming": [
       {
@@ -58,6 +58,21 @@
         "amount": 11000.0,
         "description": "مجدي سيد عبدالرحمن",
         "type": "كاش"
+      },
+      {
+        "amount": 280000.0,
+        "description": "حمدي صلاح",
+        "type": "كاش"
+      },
+      {
+        "amount": 140000.0,
+        "description": "ابو حمزة",
+        "type": "كاش"
+      },
+      {
+        "amount": 100000.0,
+        "description": "عمر صلاح الكومي",
+        "type": "ب مصر"
       }
     ],
     "outgoing": [
@@ -110,18 +125,33 @@
         "amount": 500.0,
         "description": "أ محمد شعبان",
         "type": "كاش"
+      },
+      {
+        "amount": 180.0,
+        "description": "اكراميات",
+        "type": "كاش"
+      },
+      {
+        "amount": 2000.0,
+        "description": "نصف نقل",
+        "type": "كاش"
+      },
+      {
+        "amount": 320.0,
+        "description": "وجبات",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 742450.0,
-    "totalOutgoing": 519305.0
+    "totalIncoming": 1262450.0,
+    "totalOutgoing": 521805.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 53060.0,
-      "incoming": 16850.0,
-      "outgoing": 9305.0,
-      "current": 60605.0
+      "incoming": 436850.0,
+      "outgoing": 11805.0,
+      "current": 478105.0
     },
     {
       "name": "اتصالات كاش",
@@ -168,9 +198,9 @@
     {
       "name": "بنك مصر",
       "opening": 1000599.1399999999,
-      "incoming": 304000.0,
+      "incoming": 404000.0,
       "outgoing": 500000.0,
-      "current": 804599.1399999999
+      "current": 904599.1399999999
     },
     {
       "name": "بنك مصر ( النور )",
@@ -217,9 +247,9 @@
     {
       "name": "إجمالي",
       "opening": 4278304.7,
-      "incoming": 742450.0,
-      "outgoing": 519305.0,
-      "current": 4501449.7
+      "incoming": 1262450.0,
+      "outgoing": 521805.0,
+      "current": 5018949.7
     }
   ],
   "transfers": [],
