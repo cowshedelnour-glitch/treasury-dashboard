@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-14",
-  "lastUpdated": "2026-12-14 16:05:03",
+  "lastUpdated": "2026-12-14 16:10:29",
   "transactions": {
     "incoming": [
       {
@@ -140,18 +140,33 @@
         "amount": 320.0,
         "description": "وجبات",
         "type": "كاش"
+      },
+      {
+        "amount": 660.0,
+        "description": "نت واتصالات",
+        "type": "فودا"
+      },
+      {
+        "amount": 7.15,
+        "description": "عمولات",
+        "type": "فودا"
+      },
+      {
+        "amount": 60.0,
+        "description": "ادوات مكتبيه",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 1262450.0,
-    "totalOutgoing": 521805.0
+    "totalOutgoing": 522532.15
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 53060.0,
       "incoming": 436850.0,
-      "outgoing": 11805.0,
-      "current": 478105.0
+      "outgoing": 11865.0,
+      "current": 478045.0
     },
     {
       "name": "اتصالات كاش",
@@ -185,8 +200,8 @@
       "name": "فودافون كاش",
       "opening": 85462.12000000008,
       "incoming": 11600.0,
-      "outgoing": 0.0,
-      "current": 97062.12000000008
+      "outgoing": 667.15,
+      "current": 96394.97000000009
     },
     {
       "name": "عهدة م على منير",
@@ -248,8 +263,8 @@
       "name": "إجمالي",
       "opening": 4278304.7,
       "incoming": 1262450.0,
-      "outgoing": 521805.0,
-      "current": 5018949.7
+      "outgoing": 522532.15,
+      "current": 5018222.550000001
     }
   ],
   "transfers": [],
