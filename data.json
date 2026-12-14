@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-14",
-  "lastUpdated": "2026-12-14 16:11:05",
+  "lastUpdated": "2026-12-14 16:53:38",
   "transactions": {
     "incoming": [
       {
@@ -73,6 +73,11 @@
         "amount": 100000.0,
         "description": "عمر صلاح الكومي",
         "type": "ب مصر"
+      },
+      {
+        "amount": 880.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -155,18 +160,53 @@
         "amount": 60.0,
         "description": "ادوات مكتبيه",
         "type": "كاش"
+      },
+      {
+        "amount": 165.0,
+        "description": "بوفيه",
+        "type": "كاش"
+      },
+      {
+        "amount": 100.0,
+        "description": "اكراميات",
+        "type": "كاش"
+      },
+      {
+        "amount": 400.0,
+        "description": "اكراميات",
+        "type": "كاش"
+      },
+      {
+        "amount": 2550.0,
+        "description": "عمال عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 750.0,
+        "description": "عمال مشتريات",
+        "type": "كاش"
+      },
+      {
+        "amount": 450.0,
+        "description": "م تصنيع",
+        "type": "كاش"
+      },
+      {
+        "amount": 520.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 1262450.0,
-    "totalOutgoing": 522532.15
+    "totalIncoming": 1263330.0,
+    "totalOutgoing": 527467.15
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 53060.0,
-      "incoming": 436850.0,
-      "outgoing": 11865.0,
-      "current": 478045.0
+      "incoming": 437730.0,
+      "outgoing": 16800.0,
+      "current": 473990.0
     },
     {
       "name": "اتصالات كاش",
@@ -262,9 +302,9 @@
     {
       "name": "إجمالي",
       "opening": 4278304.7,
-      "incoming": 1262450.0,
-      "outgoing": 522532.15,
-      "current": 5018222.550000001
+      "incoming": 1263330.0,
+      "outgoing": 527467.15,
+      "current": 5014167.550000001
     }
   ],
   "transfers": [],
