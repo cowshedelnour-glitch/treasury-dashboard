@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-15",
-  "lastUpdated": "2026-12-15 14:55:22",
+  "lastUpdated": "2026-12-15 15:30:46",
   "transactions": {
     "incoming": [
       {
@@ -137,6 +137,11 @@
         "type": "كاش"
       },
       {
+        "amount": 600.0,
+        "description": "خلاط ومدشه",
+        "type": "كاش"
+      },
+      {
         "amount": 300000.0,
         "description": "النجوم",
         "type": "كاش"
@@ -150,18 +155,28 @@
         "amount": 48000.0,
         "description": "الايمان",
         "type": "م علي منير"
+      },
+      {
+        "amount": 174875.0,
+        "description": "مكه",
+        "type": "زراعي"
+      },
+      {
+        "amount": 600.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 688560.0,
-    "totalOutgoing": 763630.0
+    "totalOutgoing": 939705.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 13990.0,
       "incoming": 528560.0,
-      "outgoing": 315630.0,
-      "current": 18920.0
+      "outgoing": 316830.0,
+      "current": 17720.0
     },
     {
       "name": "اتصالات كاش",
@@ -230,8 +245,8 @@
       "name": "الزراعي",
       "opening": 1385046.91,
       "incoming": 100000.0,
-      "outgoing": 0.0,
-      "current": 1485046.91
+      "outgoing": 174875.0,
+      "current": 1310171.91
     },
     {
       "name": "بنك الاسكندريه",
@@ -258,8 +273,8 @@
       "name": "إجمالي",
       "opening": 4393327.550000001,
       "incoming": 688560.0,
-      "outgoing": 763630.0,
-      "current": 4318257.550000001
+      "outgoing": 939705.0,
+      "current": 4142182.5500000003
     }
   ],
   "transfers": [
