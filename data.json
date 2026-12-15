@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-15",
-  "lastUpdated": "2026-12-15 13:19:58",
+  "lastUpdated": "2026-12-15 13:21:52",
   "transactions": {
     "incoming": [
       {
@@ -43,6 +43,11 @@
         "amount": 10000.0,
         "description": "جمعة محمد عزوز",
         "type": "كاش"
+      },
+      {
+        "amount": 100000.0,
+        "description": "الخيرات",
+        "type": "زراعي"
       }
     ],
     "outgoing": [
@@ -87,7 +92,7 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 198430.0,
+    "totalIncoming": 298430.0,
     "totalOutgoing": 13530.0
   },
   "accounts": [
@@ -164,9 +169,9 @@
     {
       "name": "الزراعي",
       "opening": 1385046.91,
-      "incoming": 0.0,
+      "incoming": 100000.0,
       "outgoing": 0.0,
-      "current": 1385046.91
+      "current": 1485046.91
     },
     {
       "name": "بنك الاسكندريه",
@@ -192,9 +197,9 @@
     {
       "name": "إجمالي",
       "opening": 4393327.550000001,
-      "incoming": 198430.0,
+      "incoming": 298430.0,
       "outgoing": 13530.0,
-      "current": 4578227.550000001
+      "current": 4678227.550000001
     }
   ],
   "transfers": [],
