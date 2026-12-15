@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-15",
-  "lastUpdated": "2026-12-15 12:43:29",
+  "lastUpdated": "2026-12-15 13:19:58",
   "transactions": {
     "incoming": [
       {
@@ -80,18 +80,23 @@
         "amount": 2000.0,
         "description": "أ احمد مصطفي",
         "type": "كاش"
+      },
+      {
+        "amount": 100.0,
+        "description": "بوفيه",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 198430.0,
-    "totalOutgoing": 13430.0
+    "totalOutgoing": 13530.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 13990.0,
       "incoming": 198430.0,
-      "outgoing": 13430.0,
-      "current": 198990.0
+      "outgoing": 13530.0,
+      "current": 198890.0
     },
     {
       "name": "اتصالات كاش",
@@ -188,8 +193,8 @@
       "name": "إجمالي",
       "opening": 4393327.550000001,
       "incoming": 198430.0,
-      "outgoing": 13430.0,
-      "current": 4578327.550000001
+      "outgoing": 13530.0,
+      "current": 4578227.550000001
     }
   ],
   "transfers": [],
