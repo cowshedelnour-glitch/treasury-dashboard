@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-16",
-  "lastUpdated": "2026-12-16 13:55:22",
+  "lastUpdated": "2026-12-16 15:27:11",
   "transactions": {
     "incoming": [
       {
@@ -63,6 +63,16 @@
         "amount": 900.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 100000.0,
+        "description": "ايه بي ديري",
+        "type": "تنمية"
+      },
+      {
+        "amount": 890.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -120,18 +130,28 @@
         "amount": 5000.0,
         "description": "صدقات",
         "type": "زراعي"
+      },
+      {
+        "amount": 1000.0,
+        "description": "1/2 نقل",
+        "type": "كاش"
+      },
+      {
+        "amount": 7200.0,
+        "description": "حكوميه",
+        "type": "زراعي"
       }
     ],
-    "totalIncoming": 261400.0,
-    "totalOutgoing": 105304.6
+    "totalIncoming": 362290.0,
+    "totalOutgoing": 113504.6
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 11565.0,
-      "incoming": 261400.0,
-      "outgoing": 38530.0,
-      "current": 234435.0
+      "incoming": 262290.0,
+      "outgoing": 39530.0,
+      "current": 234325.0
     },
     {
       "name": "اتصالات كاش",
@@ -200,8 +220,8 @@
       "name": "الزراعي",
       "opening": 1040171.9099999999,
       "incoming": 0.0,
-      "outgoing": 26754.6,
-      "current": 1013417.3099999999
+      "outgoing": 33954.6,
+      "current": 1006217.3099999999
     },
     {
       "name": "بنك الاسكندريه",
@@ -213,9 +233,9 @@
     {
       "name": "بنك تنمية الصادرات",
       "opening": 110000.0,
-      "incoming": 0.0,
+      "incoming": 100000.0,
       "outgoing": 0.0,
-      "current": 110000.0
+      "current": 210000.0
     },
     {
       "name": "محفظة ا احمد مصطفى",
@@ -227,9 +247,9 @@
     {
       "name": "إجمالي",
       "opening": 3866027.5500000003,
-      "incoming": 261400.0,
-      "outgoing": 105304.6,
-      "current": 4022122.95
+      "incoming": 362290.0,
+      "outgoing": 113504.6,
+      "current": 4114812.95
     }
   ],
   "transfers": [],
