@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-16",
-  "lastUpdated": "2026-12-16 16:37:53",
+  "lastUpdated": "2026-12-16 16:59:29",
   "transactions": {
     "incoming": [
       {
@@ -205,18 +205,28 @@
         "amount": 200.0,
         "description": "اكراميات",
         "type": "كاش"
+      },
+      {
+        "amount": 10000.0,
+        "description": "مصروف مقدم محمد ابو خضره",
+        "type": "كاش"
+      },
+      {
+        "amount": 90.0,
+        "description": "بوفيه",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 383190.0,
-    "totalOutgoing": 139089.6
+    "totalOutgoing": 149179.6
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 11565.0,
       "incoming": 283190.0,
-      "outgoing": 43425.0,
-      "current": 251330.0
+      "outgoing": 53515.0,
+      "current": 6240.0
     },
     {
       "name": "اتصالات كاش",
@@ -258,7 +268,7 @@
       "opening": 220000.0,
       "incoming": 0.0,
       "outgoing": 0.0,
-      "current": 220000.0
+      "current": 455000.0
     },
     {
       "name": "بنك مصر",
@@ -313,11 +323,18 @@
       "name": "إجمالي",
       "opening": 3866027.5500000003,
       "incoming": 383190.0,
-      "outgoing": 139089.6,
-      "current": 4110127.95
+      "outgoing": 149179.6,
+      "current": 4100037.95
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "amount": 235000.0,
+      "from": "كاش",
+      "to": "م علي منير",
+      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    }
+  ],
   "balanceHistory": [
     {
       "date": "7/25/2026",
