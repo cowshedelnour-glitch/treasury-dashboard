@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-16",
-  "lastUpdated": "2026-12-16 15:31:21",
+  "lastUpdated": "2026-12-16 16:27:37",
   "transactions": {
     "incoming": [
       {
@@ -78,6 +78,16 @@
         "amount": 150.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 750.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 20000.0,
+        "description": "حسبو احمد حسين",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -145,25 +155,60 @@
         "amount": 7200.0,
         "description": "حكوميه",
         "type": "زراعي"
+      },
+      {
+        "amount": 15455.0,
+        "description": "نولونات",
+        "type": "اتصالات كاش"
+      },
+      {
+        "amount": 52.0,
+        "description": "عمولات",
+        "type": "اتصالات كاش"
+      },
+      {
+        "amount": 383.0,
+        "description": "عمولات",
+        "type": "الاهلي"
+      },
+      {
+        "amount": 440.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 1835.0,
+        "description": "عمال عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 1110.0,
+        "description": "عمال مشتريات",
+        "type": "كاش"
+      },
+      {
+        "amount": 140.0,
+        "description": "اكراميات",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 362440.0,
-    "totalOutgoing": 113504.6
+    "totalIncoming": 383190.0,
+    "totalOutgoing": 132919.6
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 11565.0,
-      "incoming": 262440.0,
-      "outgoing": 39530.0,
-      "current": 234475.0
+      "incoming": 283190.0,
+      "outgoing": 43055.0,
+      "current": 251700.0
     },
     {
       "name": "اتصالات كاش",
       "opening": 102805.65,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 102805.65
+      "outgoing": 15507.0,
+      "current": 87298.65
     },
     {
       "name": "عهدة موظف",
@@ -218,8 +263,8 @@
       "name": "بنك الاهلي",
       "opening": 1682436.23,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 1682436.23
+      "outgoing": 383.0,
+      "current": 1682053.23
     },
     {
       "name": "الزراعي",
@@ -252,9 +297,9 @@
     {
       "name": "إجمالي",
       "opening": 3866027.5500000003,
-      "incoming": 362440.0,
-      "outgoing": 113504.6,
-      "current": 4114962.95
+      "incoming": 383190.0,
+      "outgoing": 132919.6,
+      "current": 4116297.95
     }
   ],
   "transfers": [],
