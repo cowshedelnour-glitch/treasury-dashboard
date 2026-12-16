@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-16",
-  "lastUpdated": "2026-12-16 16:27:37",
+  "lastUpdated": "2026-12-16 16:28:03",
   "transactions": {
     "incoming": [
       {
@@ -190,10 +190,15 @@
         "amount": 140.0,
         "description": "اكراميات",
         "type": "كاش"
+      },
+      {
+        "amount": 5800.0,
+        "description": "م ايجار",
+        "type": "فودا"
       }
     ],
     "totalIncoming": 383190.0,
-    "totalOutgoing": 132919.6
+    "totalOutgoing": 138719.6
   },
   "accounts": [
     {
@@ -235,8 +240,8 @@
       "name": "فودافون كاش",
       "opening": 96394.97000000009,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 96394.97000000009
+      "outgoing": 5800.0,
+      "current": 90594.97000000009
     },
     {
       "name": "عهدة م على منير",
@@ -298,8 +303,8 @@
       "name": "إجمالي",
       "opening": 3866027.5500000003,
       "incoming": 383190.0,
-      "outgoing": 132919.6,
-      "current": 4116297.95
+      "outgoing": 138719.6,
+      "current": 4110497.95
     }
   ],
   "transfers": [],
