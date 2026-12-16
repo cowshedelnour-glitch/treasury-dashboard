@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-16",
-  "lastUpdated": "2026-12-16 12:14:03",
+  "lastUpdated": "2026-12-16 12:48:20",
   "transactions": {
     "incoming": [
       {
@@ -32,6 +32,16 @@
       {
         "amount": 6000.0,
         "description": "حماده عبدالجيد",
+        "type": "كاش"
+      },
+      {
+        "amount": 800.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 50000.0,
+        "description": "هاني مبروك",
         "type": "كاش"
       }
     ],
@@ -80,18 +90,23 @@
         "amount": 200.0,
         "description": "نظافه",
         "type": "كاش"
+      },
+      {
+        "amount": 80.0,
+        "description": "اكراميات",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 46160.0,
-    "totalOutgoing": 100224.6
+    "totalIncoming": 96960.0,
+    "totalOutgoing": 100304.6
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 11565.0,
-      "incoming": 46160.0,
-      "outgoing": 38450.0,
-      "current": 19275.0
+      "incoming": 96960.0,
+      "outgoing": 38530.0,
+      "current": 69995.0
     },
     {
       "name": "اتصالات كاش",
@@ -187,9 +202,9 @@
     {
       "name": "إجمالي",
       "opening": 3866027.5500000003,
-      "incoming": 46160.0,
-      "outgoing": 100224.6,
-      "current": 3811962.95
+      "incoming": 96960.0,
+      "outgoing": 100304.6,
+      "current": 3862682.95
     }
   ],
   "transfers": [],
