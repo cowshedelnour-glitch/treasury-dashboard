@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-17",
-  "lastUpdated": "2026-12-17 15:54:13",
+  "lastUpdated": "2026-12-17 16:34:58",
   "transactions": {
     "incoming": [
       {
@@ -155,18 +155,23 @@
         "amount": 750.0,
         "description": "ربع نقل",
         "type": "كاش"
+      },
+      {
+        "amount": 120.0,
+        "description": "بوفيه",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 1029070.0,
-    "totalOutgoing": 1151735.0
+    "totalOutgoing": 1151855.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 6240.0,
       "incoming": 458900.0,
-      "outgoing": 12635.0,
-      "current": 472505.0
+      "outgoing": 12755.0,
+      "current": 537385.0
     },
     {
       "name": "اتصالات كاش",
@@ -215,7 +220,7 @@
       "opening": 423779.1399999999,
       "incoming": 0.0,
       "outgoing": 7500.0,
-      "current": 416279.1399999999
+      "current": 366279.1399999999
     },
     {
       "name": "بنك مصر ( النور )",
@@ -236,7 +241,7 @@
       "opening": 1006217.3099999999,
       "incoming": 200000.0,
       "outgoing": 20000.0,
-      "current": 1090417.31
+      "current": 1075417.31
     },
     {
       "name": "بنك الاسكندريه",
@@ -263,8 +268,8 @@
       "name": "إجمالي",
       "opening": 4100037.95,
       "incoming": 1029070.0,
-      "outgoing": 1151735.0,
-      "current": 3977372.95
+      "outgoing": 1151855.0,
+      "current": 3977252.95
     }
   ],
   "transfers": [
@@ -277,6 +282,18 @@
     {
       "amount": 20000.0,
       "from": "أ احمد",
+      "to": "كاش",
+      "notes": ""
+    },
+    {
+      "amount": 15000.0,
+      "from": "زراعي",
+      "to": "كاش",
+      "notes": ""
+    },
+    {
+      "amount": 50000.0,
+      "from": "ب مصر",
       "to": "كاش",
       "notes": ""
     }
