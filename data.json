@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-17",
-  "lastUpdated": "2026-12-17 11:57:45",
+  "lastUpdated": "2026-12-17 12:00:30",
   "transactions": {
     "incoming": [
       {
@@ -23,10 +23,15 @@
         "amount": 200000.0,
         "description": "الخيرات",
         "type": "زراعي"
+      },
+      {
+        "amount": 200000.0,
+        "description": "هاني محمود",
+        "type": "ع موظف"
       }
     ],
     "outgoing": [],
-    "totalIncoming": 350550.0,
+    "totalIncoming": 550550.0,
     "totalOutgoing": 0
   },
   "accounts": [
@@ -47,9 +52,9 @@
     {
       "name": "عهدة موظف",
       "opening": 0.0,
-      "incoming": 0.0,
+      "incoming": 200000.0,
       "outgoing": 0.0,
-      "current": 0.0
+      "current": 200000.0
     },
     {
       "name": "محفظة الحاج منير ( اتصالات )",
@@ -131,9 +136,9 @@
     {
       "name": "إجمالي",
       "opening": 4100037.95,
-      "incoming": 350550.0,
+      "incoming": 550550.0,
       "outgoing": 0.0,
-      "current": 4450587.950000001
+      "current": 4650587.950000001
     }
   ],
   "transfers": [
