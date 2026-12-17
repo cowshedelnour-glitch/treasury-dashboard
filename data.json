@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-17",
-  "lastUpdated": "2026-12-17 16:34:58",
+  "lastUpdated": "2026-12-17 16:59:37",
   "transactions": {
     "incoming": [
       {
@@ -160,18 +160,48 @@
         "amount": 120.0,
         "description": "بوفيه",
         "type": "كاش"
+      },
+      {
+        "amount": 4220.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 1000.0,
+        "description": "أ عادل مصطفي",
+        "type": "كاش"
+      },
+      {
+        "amount": 300.0,
+        "description": "اكراميات",
+        "type": "كاش"
+      },
+      {
+        "amount": 1000.0,
+        "description": "م مقدم محمد ابو خضره",
+        "type": "كاش"
+      },
+      {
+        "amount": 2800.0,
+        "description": "عمال عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 220.0,
+        "description": "م تصنيع",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 1029070.0,
-    "totalOutgoing": 1151855.0
+    "totalOutgoing": 1161395.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 6240.0,
       "incoming": 458900.0,
-      "outgoing": 12755.0,
-      "current": 537385.0
+      "outgoing": 22295.0,
+      "current": 27915.0
     },
     {
       "name": "اتصالات كاش",
@@ -213,7 +243,7 @@
       "opening": 455000.0,
       "incoming": 99270.0,
       "outgoing": 0.0,
-      "current": 650070.0
+      "current": 1150000.0
     },
     {
       "name": "بنك مصر",
@@ -268,8 +298,8 @@
       "name": "إجمالي",
       "opening": 4100037.95,
       "incoming": 1029070.0,
-      "outgoing": 1151855.0,
-      "current": 3977252.95
+      "outgoing": 1161395.0,
+      "current": 3967712.95
     }
   ],
   "transfers": [
@@ -295,6 +325,12 @@
       "amount": 50000.0,
       "from": "ب مصر",
       "to": "كاش",
+      "notes": ""
+    },
+    {
+      "amount": 499930.0,
+      "from": "كاش",
+      "to": "م علي منير",
       "notes": ""
     }
   ],
