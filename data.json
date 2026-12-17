@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-17",
-  "lastUpdated": "2026-12-17 15:48:28",
+  "lastUpdated": "2026-12-17 15:54:13",
   "transactions": {
     "incoming": [
       {
@@ -150,18 +150,23 @@
         "amount": 25000.0,
         "description": "احمد رمضان",
         "type": "فودا"
+      },
+      {
+        "amount": 750.0,
+        "description": "ربع نقل",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 1029070.0,
-    "totalOutgoing": 1150985.0
+    "totalOutgoing": 1151735.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 6240.0,
       "incoming": 458900.0,
-      "outgoing": 11885.0,
-      "current": 473255.0
+      "outgoing": 12635.0,
+      "current": 472505.0
     },
     {
       "name": "اتصالات كاش",
@@ -258,8 +263,8 @@
       "name": "إجمالي",
       "opening": 4100037.95,
       "incoming": 1029070.0,
-      "outgoing": 1150985.0,
-      "current": 3978122.95
+      "outgoing": 1151735.0,
+      "current": 3977372.95
     }
   ],
   "transfers": [
