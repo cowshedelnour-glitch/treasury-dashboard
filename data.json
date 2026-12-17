@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-17",
-  "lastUpdated": "2026-12-17 14:41:48",
+  "lastUpdated": "2026-12-17 14:46:33",
   "transactions": {
     "incoming": [
       {
@@ -63,6 +63,11 @@
         "amount": 170.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 20000.0,
+        "description": "كرم مسعود",
+        "type": "اتصالات كاش"
       }
     ],
     "outgoing": [
@@ -105,10 +110,30 @@
         "amount": 50.0,
         "description": "اكراميات",
         "type": "كاش"
+      },
+      {
+        "amount": 400000.0,
+        "description": "نيو جرين",
+        "type": "الاهلي"
+      },
+      {
+        "amount": 400000.0,
+        "description": "مؤسسة النجوم",
+        "type": "الاهلي"
+      },
+      {
+        "amount": 220800.0,
+        "description": "نجوم ابو يحي",
+        "type": "الاهلي"
+      },
+      {
+        "amount": 65800.0,
+        "description": "الايمان",
+        "type": "الاهلي"
       }
     ],
-    "totalIncoming": 1009070.0,
-    "totalOutgoing": 30585.0
+    "totalIncoming": 1029070.0,
+    "totalOutgoing": 1117185.0
   },
   "accounts": [
     {
@@ -121,9 +146,9 @@
     {
       "name": "اتصالات كاش",
       "opening": 87298.65,
-      "incoming": 0.0,
+      "incoming": 20000.0,
       "outgoing": 0.0,
-      "current": 87298.65
+      "current": 107298.65
     },
     {
       "name": "عهدة موظف",
@@ -178,8 +203,8 @@
       "name": "بنك الاهلي",
       "opening": 1682053.23,
       "incoming": 50000.0,
-      "outgoing": 0.0,
-      "current": 1732053.23
+      "outgoing": 1086600.0,
+      "current": 645453.23
     },
     {
       "name": "الزراعي",
@@ -212,9 +237,9 @@
     {
       "name": "إجمالي",
       "opening": 4100037.95,
-      "incoming": 1009070.0,
-      "outgoing": 30585.0,
-      "current": 5078522.950000001
+      "incoming": 1029070.0,
+      "outgoing": 1117185.0,
+      "current": 4011922.95
     }
   ],
   "transfers": [
