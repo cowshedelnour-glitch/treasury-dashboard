@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-17",
-  "lastUpdated": "2026-12-17 15:39:37",
+  "lastUpdated": "2026-12-17 15:46:42",
   "transactions": {
     "incoming": [
       {
@@ -145,10 +145,15 @@
         "amount": 7500.0,
         "description": "مورد نقدي",
         "type": "ب مصر"
+      },
+      {
+        "amount": 25000.0,
+        "description": "احمد رمضان",
+        "type": "فودا"
       }
     ],
     "totalIncoming": 1029070.0,
-    "totalOutgoing": 1125985.0
+    "totalOutgoing": 1150985.0
   },
   "accounts": [
     {
@@ -190,8 +195,8 @@
       "name": "فودافون كاش",
       "opening": 90594.97000000009,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 90594.97000000009
+      "outgoing": 25000.0,
+      "current": 65594.97000000009
     },
     {
       "name": "عهدة م على منير",
@@ -253,8 +258,8 @@
       "name": "إجمالي",
       "opening": 4100037.95,
       "incoming": 1029070.0,
-      "outgoing": 1125985.0,
-      "current": 4003122.95
+      "outgoing": 1150985.0,
+      "current": 3978122.95
     }
   ],
   "transfers": [
