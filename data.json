@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-17",
-  "lastUpdated": "2026-12-17 11:57:29",
+  "lastUpdated": "2026-12-17 11:57:45",
   "transactions": {
     "incoming": [
       {
@@ -35,7 +35,7 @@
       "opening": 6240.0,
       "incoming": 1280.0,
       "outgoing": 0.0,
-      "current": 7520.0
+      "current": 27520.0
     },
     {
       "name": "اتصالات كاش",
@@ -126,7 +126,7 @@
       "opening": 36933.65,
       "incoming": 0.0,
       "outgoing": 0.0,
-      "current": 36933.65
+      "current": 16933.65
     },
     {
       "name": "إجمالي",
@@ -142,6 +142,12 @@
       "from": "زراعي",
       "to": "م علي منير",
       "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    },
+    {
+      "amount": 20000.0,
+      "from": "أ احمد",
+      "to": "كاش",
+      "notes": ""
     }
   ],
   "balanceHistory": [
