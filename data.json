@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-17",
-  "lastUpdated": "2026-12-17 10:48:52",
+  "lastUpdated": "2026-12-17 11:57:29",
   "transactions": {
     "incoming": [
       {
@@ -13,10 +13,20 @@
         "amount": 99270.0,
         "description": "نقدي",
         "type": "م علي منير"
+      },
+      {
+        "amount": 50000.0,
+        "description": "ايمن منصور",
+        "type": "الاهلي"
+      },
+      {
+        "amount": 200000.0,
+        "description": "الخيرات",
+        "type": "زراعي"
       }
     ],
     "outgoing": [],
-    "totalIncoming": 100550.0,
+    "totalIncoming": 350550.0,
     "totalOutgoing": 0
   },
   "accounts": [
@@ -86,16 +96,16 @@
     {
       "name": "بنك الاهلي",
       "opening": 1682053.23,
-      "incoming": 0.0,
+      "incoming": 50000.0,
       "outgoing": 0.0,
-      "current": 1682053.23
+      "current": 1732053.23
     },
     {
       "name": "الزراعي",
       "opening": 1006217.3099999999,
-      "incoming": 0.0,
+      "incoming": 200000.0,
       "outgoing": 0.0,
-      "current": 910417.3099999999
+      "current": 1110417.31
     },
     {
       "name": "بنك الاسكندريه",
@@ -121,9 +131,9 @@
     {
       "name": "إجمالي",
       "opening": 4100037.95,
-      "incoming": 100550.0,
+      "incoming": 350550.0,
       "outgoing": 0.0,
-      "current": 4200587.95
+      "current": 4450587.950000001
     }
   ],
   "transfers": [
