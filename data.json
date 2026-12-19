@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-19",
-  "lastUpdated": "2026-12-19 10:43:43",
+  "lastUpdated": "2026-12-19 11:19:19",
   "transactions": {
     "incoming": [
       {
@@ -60,18 +60,23 @@
         "amount": 5000.0,
         "description": "جاري اعباء تجاريه",
         "type": "زراعي"
+      },
+      {
+        "amount": 500.0,
+        "description": "اكرميات",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 126500.0,
-    "totalOutgoing": 127400.0
+    "totalOutgoing": 127900.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 32915.0,
       "incoming": 55000.0,
-      "outgoing": 52400.0,
-      "current": 35515.0
+      "outgoing": 52900.0,
+      "current": 35015.0
     },
     {
       "name": "اتصالات كاش",
@@ -168,8 +173,8 @@
       "name": "إجمالي",
       "opening": 4972712.95,
       "incoming": 126500.0,
-      "outgoing": 127400.0,
-      "current": 4971812.95
+      "outgoing": 127900.0,
+      "current": 4971312.95
     }
   ],
   "transfers": [],
