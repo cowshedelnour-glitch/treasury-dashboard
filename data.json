@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-19",
-  "lastUpdated": "2026-12-19 16:07:25",
+  "lastUpdated": "2026-12-19 16:35:50",
   "transactions": {
     "incoming": [
       {
@@ -68,6 +68,11 @@
         "amount": 24150.0,
         "description": "بدوي حجازي البطل",
         "type": "فودا"
+      },
+      {
+        "amount": 3500.0,
+        "description": "محمد خالد",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -157,16 +162,16 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 199580.0,
+    "totalIncoming": 203080.0,
     "totalOutgoing": 451550.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 32915.0,
-      "incoming": 83930.0,
+      "incoming": 87430.0,
       "outgoing": 55400.0,
-      "current": 61445.0
+      "current": 64945.0
     },
     {
       "name": "اتصالات كاش",
@@ -262,9 +267,9 @@
     {
       "name": "إجمالي",
       "opening": 4972712.95,
-      "incoming": 199580.0,
+      "incoming": 203080.0,
       "outgoing": 451550.0,
-      "current": 4720742.95
+      "current": 4724242.95
     }
   ],
   "transfers": [
