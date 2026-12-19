@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-19",
-  "lastUpdated": "2026-12-19 11:45:24",
+  "lastUpdated": "2026-12-19 12:34:59",
   "transactions": {
     "incoming": [
       {
@@ -85,10 +85,20 @@
         "amount": 16150.0,
         "description": "نولونات",
         "type": "اتصالات كاش"
+      },
+      {
+        "amount": 5000.0,
+        "description": "الدبابه",
+        "type": "ع موظف"
+      },
+      {
+        "amount": 300000.0,
+        "description": "نيو جرين",
+        "type": "ب مصر"
       }
     ],
     "totalIncoming": 126500.0,
-    "totalOutgoing": 144390.0
+    "totalOutgoing": 449390.0
   },
   "accounts": [
     {
@@ -109,8 +119,8 @@
       "name": "عهدة موظف",
       "opening": 200000.0,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 200000.0
+      "outgoing": 5000.0,
+      "current": 0.0
     },
     {
       "name": "محفظة الحاج منير ( اتصالات )",
@@ -138,14 +148,14 @@
       "opening": 1150000.0,
       "incoming": 0.0,
       "outgoing": 0.0,
-      "current": 1150000.0
+      "current": 1345000.0
     },
     {
       "name": "بنك مصر",
       "opening": 1366279.14,
       "incoming": 71500.0,
-      "outgoing": 50000.0,
-      "current": 1387779.14
+      "outgoing": 350000.0,
+      "current": 1087779.14
     },
     {
       "name": "بنك مصر ( النور )",
@@ -193,11 +203,18 @@
       "name": "إجمالي",
       "opening": 4972712.95,
       "incoming": 126500.0,
-      "outgoing": 144390.0,
-      "current": 4954822.95
+      "outgoing": 449390.0,
+      "current": 4649822.95
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "amount": 195000.0,
+      "from": "ع موظف",
+      "to": "م علي منير",
+      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    }
+  ],
   "balanceHistory": [
     {
       "date": "7/25/2026",
