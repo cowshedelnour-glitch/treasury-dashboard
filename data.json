@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-19",
-  "lastUpdated": "2026-12-19 15:38:56",
+  "lastUpdated": "2026-12-19 16:05:40",
   "transactions": {
     "incoming": [
       {
@@ -53,6 +53,21 @@
         "amount": 9000.0,
         "description": "حمدان احمد ابو هوله",
         "type": "كاش"
+      },
+      {
+        "amount": 10000.0,
+        "description": "بدوي حجازي البطل",
+        "type": "اتصالات كاش"
+      },
+      {
+        "amount": 10000.0,
+        "description": "بدوي حجازي البطل",
+        "type": "اتصالات كاش"
+      },
+      {
+        "amount": 24150.0,
+        "description": "بدوي حجازي البطل",
+        "type": "فودا"
       }
     ],
     "outgoing": [
@@ -142,7 +157,7 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 155430.0,
+    "totalIncoming": 199580.0,
     "totalOutgoing": 451550.0
   },
   "accounts": [
@@ -156,9 +171,9 @@
     {
       "name": "اتصالات كاش",
       "opening": 107298.65,
-      "incoming": 0.0,
+      "incoming": 20000.0,
       "outgoing": 16150.0,
-      "current": 91148.65
+      "current": 111148.65
     },
     {
       "name": "عهدة موظف",
@@ -184,9 +199,9 @@
     {
       "name": "فودافون كاش",
       "opening": 65594.97000000009,
-      "incoming": 0.0,
+      "incoming": 24150.0,
       "outgoing": 0.0,
-      "current": 65594.97000000009
+      "current": 89744.97000000009
     },
     {
       "name": "عهدة م على منير",
@@ -247,9 +262,9 @@
     {
       "name": "إجمالي",
       "opening": 4972712.95,
-      "incoming": 155430.0,
+      "incoming": 199580.0,
       "outgoing": 451550.0,
-      "current": 4676592.95
+      "current": 4720742.95
     }
   ],
   "transfers": [
