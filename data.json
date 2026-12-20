@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-20",
-  "lastUpdated": "2026-12-20 18:06:25",
+  "lastUpdated": "2026-12-20 18:07:49",
   "transactions": {
     "incoming": [
       {
@@ -135,18 +135,38 @@
         "amount": 300.0,
         "description": "صيانه",
         "type": "كاش"
+      },
+      {
+        "amount": 200000.0,
+        "description": "مطحن نجوم ابو يحي",
+        "type": "كاش"
+      },
+      {
+        "amount": 1400.0,
+        "description": "م موتوسيكل",
+        "type": "فودا"
+      },
+      {
+        "amount": 40.0,
+        "description": "موتوسيكل",
+        "type": "كاش"
+      },
+      {
+        "amount": 32000.0,
+        "description": "جاري الحاج منير",
+        "type": "فودا"
       }
     ],
     "totalIncoming": 1025750.0,
-    "totalOutgoing": 1429370.0
+    "totalOutgoing": 1662810.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 6515.0,
       "incoming": 484150.0,
-      "outgoing": 6190.0,
-      "current": 484475.0
+      "outgoing": 206230.0,
+      "current": 284435.0
     },
     {
       "name": "اتصالات كاش",
@@ -180,8 +200,8 @@
       "name": "فودافون كاش",
       "opening": 89744.97000000009,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 89744.97000000009
+      "outgoing": 33400.0,
+      "current": 56344.97000000009
     },
     {
       "name": "عهدة م على منير",
@@ -243,8 +263,8 @@
       "name": "إجمالي",
       "opening": 4722312.95,
       "incoming": 1025750.0,
-      "outgoing": 1429370.0,
-      "current": 4318692.95
+      "outgoing": 1662810.0,
+      "current": 4085252.95
     }
   ],
   "transfers": [],
