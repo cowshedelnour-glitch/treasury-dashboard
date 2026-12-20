@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
-  "reportDate": "2026-12-19",
-  "lastUpdated": "2026-12-19 17:08:15",
+  "reportDate": "2026-12-20",
+  "lastUpdated": "2026-12-20 10:22:51",
   "transactions": {
     "incoming": [
       {
@@ -83,6 +83,11 @@
         "amount": 900.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 1500.0,
+        "description": "محمد خالد",
+        "type": "اتصالات كاش"
       }
     ],
     "outgoing": [
@@ -212,7 +217,7 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 204880.0,
+    "totalIncoming": 206380.0,
     "totalOutgoing": 456780.0
   },
   "accounts": [
@@ -226,9 +231,9 @@
     {
       "name": "اتصالات كاش",
       "opening": 107298.65,
-      "incoming": 20000.0,
+      "incoming": 21500.0,
       "outgoing": 16150.0,
-      "current": 111148.65
+      "current": 112648.65
     },
     {
       "name": "عهدة موظف",
@@ -317,9 +322,9 @@
     {
       "name": "إجمالي",
       "opening": 4972712.95,
-      "incoming": 204880.0,
+      "incoming": 206380.0,
       "outgoing": 456780.0,
-      "current": 4720812.95
+      "current": 4722312.95
     }
   ],
   "transfers": [
