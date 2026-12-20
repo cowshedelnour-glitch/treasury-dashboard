@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-20",
-  "lastUpdated": "2026-12-20 18:11:48",
+  "lastUpdated": "2026-12-20 18:30:40",
   "transactions": {
     "incoming": [
       {
@@ -155,18 +155,23 @@
         "amount": 32000.0,
         "description": "جاري الحاج منير",
         "type": "فودا"
+      },
+      {
+        "amount": 7923.0,
+        "description": "خلاط ومدشه",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 1025750.0,
-    "totalOutgoing": 1662810.0
+    "totalOutgoing": 1670733.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 6515.0,
       "incoming": 484150.0,
-      "outgoing": 206230.0,
-      "current": 284435.0
+      "outgoing": 214153.0,
+      "current": 16512.0
     },
     {
       "name": "اتصالات كاش",
@@ -208,7 +213,7 @@
       "opening": 1400000.0,
       "incoming": 0.0,
       "outgoing": 0.0,
-      "current": 1400000.0
+      "current": 1660000.0
     },
     {
       "name": "بنك مصر",
@@ -263,11 +268,18 @@
       "name": "إجمالي",
       "opening": 4722312.95,
       "incoming": 1025750.0,
-      "outgoing": 1662810.0,
-      "current": 4085252.95
+      "outgoing": 1670733.0,
+      "current": 4077329.95
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "amount": 260000.0,
+      "from": "كاش",
+      "to": "م علي منير",
+      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    }
+  ],
   "balanceHistory": [
     {
       "date": "7/25/2026",
