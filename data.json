@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-20",
-  "lastUpdated": "2026-12-20 17:32:05",
+  "lastUpdated": "2026-12-20 17:34:30",
   "transactions": {
     "incoming": [
       {
@@ -37,6 +37,11 @@
       {
         "amount": 41600.0,
         "description": "مجدي ابو المجد",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 400000.0,
+        "description": "المزرعه",
         "type": "ب مصر"
       }
     ],
@@ -105,18 +110,28 @@
         "amount": 3180.0,
         "description": "اكراميات",
         "type": "زراعي"
+      },
+      {
+        "amount": 400000.0,
+        "description": "مؤسسة النجوم",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 300.0,
+        "description": "صيانه",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 175750.0,
-    "totalOutgoing": 1029070.0
+    "totalIncoming": 575750.0,
+    "totalOutgoing": 1429370.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 6515.0,
       "incoming": 34150.0,
-      "outgoing": 5890.0,
-      "current": 34775.0
+      "outgoing": 6190.0,
+      "current": 34475.0
     },
     {
       "name": "اتصالات كاش",
@@ -163,8 +178,8 @@
     {
       "name": "بنك مصر",
       "opening": 1087779.14,
-      "incoming": 41600.0,
-      "outgoing": 1020000.0,
+      "incoming": 441600.0,
+      "outgoing": 1420000.0,
       "current": 109379.1399999999
     },
     {
@@ -212,9 +227,9 @@
     {
       "name": "إجمالي",
       "opening": 4722312.95,
-      "incoming": 175750.0,
-      "outgoing": 1029070.0,
-      "current": 3868992.95
+      "incoming": 575750.0,
+      "outgoing": 1429370.0,
+      "current": 3868692.95
     }
   ],
   "transfers": [],
