@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-20",
-  "lastUpdated": "2026-12-20 16:37:32",
+  "lastUpdated": "2026-12-20 16:49:07",
   "transactions": {
     "incoming": [
       {
@@ -33,6 +33,11 @@
         "amount": 1800.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 41600.0,
+        "description": "مجدي ابو المجد",
+        "type": "ب مصر"
       }
     ],
     "outgoing": [
@@ -82,7 +87,7 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 134150.0,
+    "totalIncoming": 175750.0,
     "totalOutgoing": 1024700.0
   },
   "accounts": [
@@ -138,9 +143,9 @@
     {
       "name": "بنك مصر",
       "opening": 1087779.14,
-      "incoming": 0.0,
+      "incoming": 41600.0,
       "outgoing": 1020000.0,
-      "current": 67779.1399999999
+      "current": 109379.1399999999
     },
     {
       "name": "بنك مصر ( النور )",
@@ -187,9 +192,9 @@
     {
       "name": "إجمالي",
       "opening": 4722312.95,
-      "incoming": 134150.0,
+      "incoming": 175750.0,
       "outgoing": 1024700.0,
-      "current": 3831762.95
+      "current": 3873362.95
     }
   ],
   "transfers": [],
