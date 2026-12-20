@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-20",
-  "lastUpdated": "2026-12-20 12:00:45",
+  "lastUpdated": "2026-12-20 12:02:10",
   "transactions": {
     "incoming": [
       {
@@ -13,6 +13,11 @@
         "amount": 5000.0,
         "description": "ناصر سيد الجبالي",
         "type": "كاش"
+      },
+      {
+        "amount": 100000.0,
+        "description": "الخيرات",
+        "type": "زراعي"
       }
     ],
     "outgoing": [
@@ -32,7 +37,7 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 15800.0,
+    "totalIncoming": 115800.0,
     "totalOutgoing": 1020500.0
   },
   "accounts": [
@@ -109,9 +114,9 @@
     {
       "name": "الزراعي",
       "opening": 1070417.31,
-      "incoming": 0.0,
+      "incoming": 100000.0,
       "outgoing": 0.0,
-      "current": 1070417.31
+      "current": 1170417.31
     },
     {
       "name": "بنك الاسكندريه",
@@ -137,9 +142,9 @@
     {
       "name": "إجمالي",
       "opening": 4722312.95,
-      "incoming": 15800.0,
+      "incoming": 115800.0,
       "outgoing": 1020500.0,
-      "current": 3717612.95
+      "current": 3817612.95
     }
   ],
   "transfers": [],
