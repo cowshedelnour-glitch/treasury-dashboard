@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-21",
-  "lastUpdated": "2026-12-21 14:11:10",
+  "lastUpdated": "2026-12-21 14:35:17",
   "transactions": {
     "incoming": [
       {
@@ -43,6 +43,11 @@
         "amount": 46000.0,
         "description": "ياسر عبدالصمد",
         "type": "ب مصر"
+      },
+      {
+        "amount": 900.0,
+        "description": "عميل نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -55,17 +60,22 @@
         "amount": 400000.0,
         "description": "مكة",
         "type": "زراعي"
+      },
+      {
+        "amount": 900.0,
+        "description": "صنيعية -ا اعادل",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 334900.0,
-    "totalOutgoing": 400100.0
+    "totalIncoming": 335800.0,
+    "totalOutgoing": 401000.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 16512.0,
-      "incoming": 88900.0,
-      "outgoing": 100.0,
+      "incoming": 89800.0,
+      "outgoing": 1000.0,
       "current": 105312.0
     },
     {
@@ -162,8 +172,8 @@
     {
       "name": "إجمالي",
       "opening": 4722312.95,
-      "incoming": 334900.0,
-      "outgoing": 400100.0,
+      "incoming": 335800.0,
+      "outgoing": 401000.0,
       "current": 4012129.9499999997
     }
   ],
