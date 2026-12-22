@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
-  "reportDate": "2026-12-21",
-  "lastUpdated": "2026-12-21 16:26:34",
+  "reportDate": "2026-12-22",
+  "lastUpdated": "2026-12-22 10:41:05",
   "transactions": {
     "incoming": [
       {
@@ -52,7 +52,7 @@
       {
         "amount": 1550.0,
         "description": "عميل نقدي",
-        "type": "كاش"
+        "type": "أ احمد"
       },
       {
         "amount": 10.0,
@@ -99,9 +99,9 @@
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 16512.0,
-      "incoming": 91360.0,
+      "incoming": 89810.0,
       "outgoing": 3200.0,
-      "current": 104672.0
+      "current": 103122.0
     },
     {
       "name": "اتصالات كاش",
@@ -190,9 +190,9 @@
     {
       "name": "محفظة ا احمد مصطفى",
       "opening": 16933.65,
-      "incoming": 0.0,
+      "incoming": 1550.0,
       "outgoing": 0.0,
-      "current": 16933.65
+      "current": 18483.65
     },
     {
       "name": "إجمالي",
