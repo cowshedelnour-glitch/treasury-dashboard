@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-22",
-  "lastUpdated": "2026-12-22 14:25:22",
+  "lastUpdated": "2026-12-22 14:32:57",
   "transactions": {
     "incoming": [
       {
@@ -63,6 +63,16 @@
         "amount": 177800.0,
         "description": "جلوبال",
         "type": "زراعي"
+      },
+      {
+        "amount": 2200.0,
+        "description": "توفيق محمد",
+        "type": "كاش"
+      },
+      {
+        "amount": 1700.0,
+        "description": "سيد خالد",
+        "type": "اتصالات كاش"
       }
     ],
     "outgoing": [
@@ -125,25 +135,35 @@
         "amount": 15.0,
         "description": "عمولات",
         "type": "أ احمد"
+      },
+      {
+        "amount": 5400.0,
+        "description": "نقل عملاء",
+        "type": "اتصالات كاش"
+      },
+      {
+        "amount": 17500.0,
+        "description": "نولونات",
+        "type": "اتصالات كاش"
       }
     ],
-    "totalIncoming": 574740.0,
-    "totalOutgoing": 523105.0
+    "totalIncoming": 578640.0,
+    "totalOutgoing": 546005.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 103122.0,
-      "incoming": 326815.0,
+      "incoming": 329015.0,
       "outgoing": 22190.0,
-      "current": 407747.0
+      "current": 409947.0
     },
     {
       "name": "اتصالات كاش",
       "opening": 112648.65,
-      "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 112648.65
+      "incoming": 1700.0,
+      "outgoing": 22900.0,
+      "current": 91448.65
     },
     {
       "name": "عهدة موظف",
@@ -232,9 +252,9 @@
     {
       "name": "إجمالي",
       "opening": 3996489.9499999997,
-      "incoming": 574740.0,
-      "outgoing": 523105.0,
-      "current": 4048124.9499999997
+      "incoming": 578640.0,
+      "outgoing": 546005.0,
+      "current": 4029124.9499999997
     }
   ],
   "transfers": [],
