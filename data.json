@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-22",
-  "lastUpdated": "2026-12-22 12:24:38",
+  "lastUpdated": "2026-12-22 13:57:33",
   "transactions": {
     "incoming": [
       {
@@ -38,6 +38,26 @@
         "amount": 17725.0,
         "description": "احمد عيد الدوليه",
         "type": "الاهلي"
+      },
+      {
+        "amount": 141335.0,
+        "description": "ابو حمزه",
+        "type": "كاش"
+      },
+      {
+        "amount": 39100.0,
+        "description": "حماصه",
+        "type": "كاش"
+      },
+      {
+        "amount": 37000.0,
+        "description": "ابو بكر كريم",
+        "type": "كاش"
+      },
+      {
+        "amount": 8880.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -60,18 +80,43 @@
         "amount": 2000.0,
         "description": "مشروعات تحت التنفيذ",
         "type": "الحاج منير ف"
+      },
+      {
+        "amount": 3500.0,
+        "description": "نصف نقل",
+        "type": "كاش"
+      },
+      {
+        "amount": 140.0,
+        "description": "اكراميات",
+        "type": "كاش"
+      },
+      {
+        "amount": 18150.0,
+        "description": "النور نقديه",
+        "type": "كاش"
+      },
+      {
+        "amount": 300.0,
+        "description": "موتوسيكل",
+        "type": "كاش"
+      },
+      {
+        "amount": 100.0,
+        "description": "صدقات",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 170625.0,
-    "totalOutgoing": 85500.0
+    "totalIncoming": 396940.0,
+    "totalOutgoing": 107690.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 103122.0,
-      "incoming": 100500.0,
-      "outgoing": 0.0,
-      "current": 203622.0
+      "incoming": 326815.0,
+      "outgoing": 22190.0,
+      "current": 407747.0
     },
     {
       "name": "اتصالات كاش",
@@ -167,9 +212,9 @@
     {
       "name": "إجمالي",
       "opening": 3996489.9499999997,
-      "incoming": 170625.0,
-      "outgoing": 85500.0,
-      "current": 4081614.9499999997
+      "incoming": 396940.0,
+      "outgoing": 107690.0,
+      "current": 4285739.95
     }
   ],
   "transfers": [],
