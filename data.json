@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-22",
-  "lastUpdated": "2026-12-22 14:32:57",
+  "lastUpdated": "2026-12-22 14:46:22",
   "transactions": {
     "incoming": [
       {
@@ -31,7 +31,7 @@
       },
       {
         "amount": 50000.0,
-        "description": "سامي ابو غزاله",
+        "description": "الخيرات",
         "type": "كاش"
       },
       {
@@ -145,18 +145,28 @@
         "amount": 17500.0,
         "description": "نولونات",
         "type": "اتصالات كاش"
+      },
+      {
+        "amount": 1650.0,
+        "description": "عمال عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 400.0,
+        "description": "عمال مشتريات",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 578640.0,
-    "totalOutgoing": 546005.0
+    "totalOutgoing": 548055.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 103122.0,
       "incoming": 329015.0,
-      "outgoing": 22190.0,
-      "current": 409947.0
+      "outgoing": 24240.0,
+      "current": 407897.0
     },
     {
       "name": "اتصالات كاش",
@@ -253,8 +263,8 @@
       "name": "إجمالي",
       "opening": 3996489.9499999997,
       "incoming": 578640.0,
-      "outgoing": 546005.0,
-      "current": 4029124.9499999997
+      "outgoing": 548055.0,
+      "current": 4027074.9499999997
     }
   ],
   "transfers": [],
