@@ -1,13 +1,18 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-22",
-  "lastUpdated": "2026-12-22 11:05:13",
+  "lastUpdated": "2026-12-22 11:18:38",
   "transactions": {
     "incoming": [
       {
         "amount": 48000.0,
         "description": "هاني مبروك",
         "type": "ب مصر"
+      },
+      {
+        "amount": 4000.0,
+        "description": "عمرو حسن عابد",
+        "type": "فودا"
       }
     ],
     "outgoing": [
@@ -27,7 +32,7 @@
         "type": "ب مصر"
       }
     ],
-    "totalIncoming": 48000.0,
+    "totalIncoming": 52000.0,
     "totalOutgoing": 83500.0
   },
   "accounts": [
@@ -69,9 +74,9 @@
     {
       "name": "فودافون كاش",
       "opening": 41344.97000000009,
-      "incoming": 0.0,
+      "incoming": 4000.0,
       "outgoing": 0.0,
-      "current": 41344.97000000009
+      "current": 45344.97000000009
     },
     {
       "name": "عهدة م على منير",
@@ -132,9 +137,9 @@
     {
       "name": "إجمالي",
       "opening": 3996489.9499999997,
-      "incoming": 48000.0,
+      "incoming": 52000.0,
       "outgoing": 83500.0,
-      "current": 3960989.9499999997
+      "current": 3964989.9499999997
     }
   ],
   "transfers": [],
