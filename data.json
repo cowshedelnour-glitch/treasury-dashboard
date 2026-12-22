@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-22",
-  "lastUpdated": "2026-12-22 11:18:38",
+  "lastUpdated": "2026-12-22 11:44:23",
   "transactions": {
     "incoming": [
       {
@@ -30,10 +30,15 @@
         "amount": 11500.0,
         "description": "جاري الحاج منير",
         "type": "ب مصر"
+      },
+      {
+        "amount": 2000.0,
+        "description": "مشروعات تحت التنفيذ",
+        "type": "الحاج منير ف"
       }
     ],
     "totalIncoming": 52000.0,
-    "totalOutgoing": 83500.0
+    "totalOutgoing": 85500.0
   },
   "accounts": [
     {
@@ -68,8 +73,8 @@
       "name": "محفظة الحاج منير ( فودافون )",
       "opening": 42946.0,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 42946.0
+      "outgoing": 2000.0,
+      "current": 40946.0
     },
     {
       "name": "فودافون كاش",
@@ -138,8 +143,8 @@
       "name": "إجمالي",
       "opening": 3996489.9499999997,
       "incoming": 52000.0,
-      "outgoing": 83500.0,
-      "current": 3964989.9499999997
+      "outgoing": 85500.0,
+      "current": 3962989.9499999997
     }
   ],
   "transfers": [],
