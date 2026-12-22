@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-22",
-  "lastUpdated": "2026-12-22 15:51:52",
+  "lastUpdated": "2026-12-22 15:53:49",
   "transactions": {
     "incoming": [
       {
@@ -78,6 +78,11 @@
         "amount": 900.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 100000.0,
+        "description": "عبدالفتاح ربيع",
+        "type": "ب مصر"
       }
     ],
     "outgoing": [
@@ -172,7 +177,7 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 579530.0,
+    "totalIncoming": 679530.0,
     "totalOutgoing": 550975.0
   },
   "accounts": [
@@ -228,9 +233,9 @@
     {
       "name": "بنك مصر",
       "opening": 1355379.14,
-      "incoming": 48000.0,
+      "incoming": 148000.0,
       "outgoing": 483500.0,
-      "current": 919879.1399999999
+      "current": 1019879.1399999999
     },
     {
       "name": "بنك مصر ( النور )",
@@ -277,9 +282,9 @@
     {
       "name": "إجمالي",
       "opening": 3996489.9499999997,
-      "incoming": 579530.0,
+      "incoming": 679530.0,
       "outgoing": 550975.0,
-      "current": 4025044.9499999997
+      "current": 4125044.9499999997
     }
   ],
   "transfers": [],
