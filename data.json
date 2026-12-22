@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-22",
-  "lastUpdated": "2026-12-22 11:44:23",
+  "lastUpdated": "2026-12-22 12:20:29",
   "transactions": {
     "incoming": [
       {
@@ -13,6 +13,21 @@
         "amount": 4000.0,
         "description": "عمرو حسن عابد",
         "type": "فودا"
+      },
+      {
+        "amount": 500.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 400.0,
+        "description": "نقدي",
+        "type": "أ احمد"
+      },
+      {
+        "amount": 50000.0,
+        "description": "عيد احمد عبدالفتاح",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -37,16 +52,16 @@
         "type": "الحاج منير ف"
       }
     ],
-    "totalIncoming": 52000.0,
+    "totalIncoming": 102900.0,
     "totalOutgoing": 85500.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 103122.0,
-      "incoming": 0.0,
+      "incoming": 50500.0,
       "outgoing": 0.0,
-      "current": 103122.0
+      "current": 153622.0
     },
     {
       "name": "اتصالات كاش",
@@ -135,16 +150,16 @@
     {
       "name": "محفظة ا احمد مصطفى",
       "opening": 18483.65,
-      "incoming": 0.0,
+      "incoming": 400.0,
       "outgoing": 0.0,
-      "current": 18483.65
+      "current": 18883.65
     },
     {
       "name": "إجمالي",
       "opening": 3996489.9499999997,
-      "incoming": 52000.0,
+      "incoming": 102900.0,
       "outgoing": 85500.0,
-      "current": 3962989.9499999997
+      "current": 4013889.9499999997
     }
   ],
   "transfers": [],
