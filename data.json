@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-22",
-  "lastUpdated": "2026-12-22 16:11:09",
+  "lastUpdated": "2026-12-22 16:23:14",
   "transactions": {
     "incoming": [
       {
@@ -215,18 +215,28 @@
         "amount": 160.0,
         "description": "نولونات",
         "type": "كاش"
+      },
+      {
+        "amount": 210.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 195.0,
+        "description": "بوفيه",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 702725.0,
-    "totalOutgoing": 804915.0
+    "totalOutgoing": 805320.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 103122.0,
       "incoming": 340335.0,
-      "outgoing": 31100.0,
-      "current": 412357.0
+      "outgoing": 31505.0,
+      "current": 424402.0
     },
     {
       "name": "اتصالات كاش",
@@ -296,7 +306,7 @@
       "opening": 767237.31,
       "incoming": 177800.0,
       "outgoing": 0.0,
-      "current": 945037.31
+      "current": 932587.31
     },
     {
       "name": "بنك الاسكندريه",
@@ -323,11 +333,18 @@
       "name": "إجمالي",
       "opening": 3996489.9499999997,
       "incoming": 702725.0,
-      "outgoing": 804915.0,
-      "current": 3894299.95
+      "outgoing": 805320.0,
+      "current": 3893894.95
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "amount": 12450.0,
+      "from": "زراعي",
+      "to": "كاش",
+      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    }
+  ],
   "balanceHistory": [
     {
       "date": "7/25/2026",
