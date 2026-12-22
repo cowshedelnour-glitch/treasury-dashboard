@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-22",
-  "lastUpdated": "2026-12-22 18:57:12",
+  "lastUpdated": "2026-12-22 19:07:38",
   "transactions": {
     "incoming": [
       {
@@ -28,6 +28,11 @@
         "amount": 30000.0,
         "description": "هاني مبروك",
         "type": "ب مصر"
+      },
+      {
+        "amount": 880.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -47,16 +52,16 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 90350.0,
+    "totalIncoming": 91230.0,
     "totalOutgoing": 4885.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 25182.0,
-      "incoming": 45350.0,
+      "incoming": 46230.0,
       "outgoing": 3000.0,
-      "current": 67532.0
+      "current": 68412.0
     },
     {
       "name": "اتصالات كاش",
@@ -152,9 +157,9 @@
     {
       "name": "إجمالي",
       "opening": 3843816.27,
-      "incoming": 90350.0,
+      "incoming": 91230.0,
       "outgoing": 4885.0,
-      "current": 3929281.27
+      "current": 3930161.27
     }
   ],
   "transfers": [],
