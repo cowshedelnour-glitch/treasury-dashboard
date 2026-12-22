@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-22",
-  "lastUpdated": "2026-12-22 15:53:49",
+  "lastUpdated": "2026-12-22 16:10:34",
   "transactions": {
     "incoming": [
       {
@@ -80,9 +80,24 @@
         "type": "كاش"
       },
       {
+        "amount": 9250.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 1180.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
         "amount": 100000.0,
         "description": "عبدالفتاح ربيع",
         "type": "ب مصر"
+      },
+      {
+        "amount": 12765.0,
+        "description": "كرم مسعود",
+        "type": "اتصالات كاش"
       }
     ],
     "outgoing": [
@@ -175,25 +190,50 @@
         "amount": 1250.0,
         "description": "نقل عملاء",
         "type": "كاش"
+      },
+      {
+        "amount": 3150.0,
+        "description": "عمال عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 200.0,
+        "description": "عمال مشتريات",
+        "type": "كاش"
+      },
+      {
+        "amount": 250000.0,
+        "description": "مؤسسة النجوم",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 430.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 160.0,
+        "description": "نولونات",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 679530.0,
-    "totalOutgoing": 550975.0
+    "totalIncoming": 702725.0,
+    "totalOutgoing": 804915.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 103122.0,
-      "incoming": 329905.0,
-      "outgoing": 27160.0,
-      "current": 405867.0
+      "incoming": 340335.0,
+      "outgoing": 31100.0,
+      "current": 412357.0
     },
     {
       "name": "اتصالات كاش",
       "opening": 112648.65,
-      "incoming": 1700.0,
+      "incoming": 14465.0,
       "outgoing": 22900.0,
-      "current": 91448.65
+      "current": 104213.65
     },
     {
       "name": "عهدة موظف",
@@ -234,8 +274,8 @@
       "name": "بنك مصر",
       "opening": 1355379.14,
       "incoming": 148000.0,
-      "outgoing": 483500.0,
-      "current": 1019879.1399999999
+      "outgoing": 733500.0,
+      "current": 769879.1399999999
     },
     {
       "name": "بنك مصر ( النور )",
@@ -282,9 +322,9 @@
     {
       "name": "إجمالي",
       "opening": 3996489.9499999997,
-      "incoming": 679530.0,
-      "outgoing": 550975.0,
-      "current": 4125044.9499999997
+      "incoming": 702725.0,
+      "outgoing": 804915.0,
+      "current": 3894299.95
     }
   ],
   "transfers": [],
