@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-22",
-  "lastUpdated": "2026-12-22 13:57:33",
+  "lastUpdated": "2026-12-22 14:00:41",
   "transactions": {
     "incoming": [
       {
@@ -58,6 +58,11 @@
         "amount": 8880.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 177800.0,
+        "description": "جلوبال",
+        "type": "زراعي"
       }
     ],
     "outgoing": [
@@ -105,10 +110,15 @@
         "amount": 100.0,
         "description": "صدقات",
         "type": "كاش"
+      },
+      {
+        "amount": 400000.0,
+        "description": "نيو جرين",
+        "type": "ب مصر"
       }
     ],
-    "totalIncoming": 396940.0,
-    "totalOutgoing": 107690.0
+    "totalIncoming": 574740.0,
+    "totalOutgoing": 507690.0
   },
   "accounts": [
     {
@@ -164,8 +174,8 @@
       "name": "بنك مصر",
       "opening": 1355379.14,
       "incoming": 48000.0,
-      "outgoing": 83500.0,
-      "current": 1319879.14
+      "outgoing": 483500.0,
+      "current": 919879.1399999999
     },
     {
       "name": "بنك مصر ( النور )",
@@ -184,9 +194,9 @@
     {
       "name": "الزراعي",
       "opening": 767237.31,
-      "incoming": 0.0,
+      "incoming": 177800.0,
       "outgoing": 0.0,
-      "current": 767237.31
+      "current": 945037.31
     },
     {
       "name": "بنك الاسكندريه",
@@ -212,9 +222,9 @@
     {
       "name": "إجمالي",
       "opening": 3996489.9499999997,
-      "incoming": 396940.0,
-      "outgoing": 107690.0,
-      "current": 4285739.95
+      "incoming": 574740.0,
+      "outgoing": 507690.0,
+      "current": 4063539.9499999997
     }
   ],
   "transfers": [],
