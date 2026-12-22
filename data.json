@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-22",
-  "lastUpdated": "2026-12-22 14:46:22",
+  "lastUpdated": "2026-12-22 15:00:26",
   "transactions": {
     "incoming": [
       {
@@ -40,7 +40,7 @@
         "type": "الاهلي"
       },
       {
-        "amount": 141335.0,
+        "amount": 141325.0,
         "description": "ابو حمزه",
         "type": "كاش"
       },
@@ -157,16 +157,16 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 578640.0,
+    "totalIncoming": 578630.0,
     "totalOutgoing": 548055.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 103122.0,
-      "incoming": 329015.0,
+      "incoming": 329005.0,
       "outgoing": 24240.0,
-      "current": 407897.0
+      "current": 407887.0
     },
     {
       "name": "اتصالات كاش",
@@ -262,9 +262,9 @@
     {
       "name": "إجمالي",
       "opening": 3996489.9499999997,
-      "incoming": 578640.0,
+      "incoming": 578630.0,
       "outgoing": 548055.0,
-      "current": 4027074.9499999997
+      "current": 4027064.9499999997
     }
   ],
   "transfers": [],
