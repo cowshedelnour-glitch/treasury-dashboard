@@ -1,106 +1,19 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-22",
-  "lastUpdated": "2026-12-22 10:41:05",
+  "lastUpdated": "2026-12-22 10:42:23",
   "transactions": {
-    "incoming": [
-      {
-        "amount": 70000.0,
-        "description": "خالد عبدالوهاب",
-        "type": "كاش"
-      },
-      {
-        "amount": 10000.0,
-        "description": "محمود ابو زيد",
-        "type": "كاش"
-      },
-      {
-        "amount": 6000.0,
-        "description": "سمحي ابو زيد",
-        "type": "كاش"
-      },
-      {
-        "amount": 2000.0,
-        "description": "عميل نقدي",
-        "type": "كاش"
-      },
-      {
-        "amount": 900.0,
-        "description": "عميل نقدي",
-        "type": "كاش"
-      },
-      {
-        "amount": 100000.0,
-        "description": "حازم برغوت",
-        "type": "ب مصر"
-      },
-      {
-        "amount": 100000.0,
-        "description": "د.محمد العسكري",
-        "type": "ب مصر"
-      },
-      {
-        "amount": 46000.0,
-        "description": "ياسر عبدالصمد",
-        "type": "ب مصر"
-      },
-      {
-        "amount": 900.0,
-        "description": "عميل نقدي",
-        "type": "كاش"
-      },
-      {
-        "amount": 1550.0,
-        "description": "عميل نقدي",
-        "type": "أ احمد"
-      },
-      {
-        "amount": 10.0,
-        "description": "عميل نقدي",
-        "type": "كاش"
-      }
-    ],
-    "outgoing": [
-      {
-        "amount": 100.0,
-        "description": "صدقات",
-        "type": "كاش"
-      },
-      {
-        "amount": 400000.0,
-        "description": "مكة",
-        "type": "زراعي"
-      },
-      {
-        "amount": 900.0,
-        "description": "خلاط ومدشة",
-        "type": "كاش"
-      },
-      {
-        "amount": 15000.0,
-        "description": "صيانة وقطع غيار",
-        "type": "فودا"
-      },
-      {
-        "amount": 1000.0,
-        "description": "اكراميات _عيد",
-        "type": "كاش"
-      },
-      {
-        "amount": 1200.0,
-        "description": "عهدة ربع نقل",
-        "type": "كاش"
-      }
-    ],
-    "totalIncoming": 337360.0,
-    "totalOutgoing": 418200.0
+    "incoming": [],
+    "outgoing": [],
+    "totalIncoming": 0,
+    "totalOutgoing": 0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
-      "opening": 16512.0,
-      "incoming": 89810.0,
-      "outgoing": 3200.0,
+      "opening": 103122.0,
+      "incoming": 0.0,
+      "outgoing": 0.0,
       "current": 103122.0
     },
     {
@@ -133,22 +46,22 @@
     },
     {
       "name": "فودافون كاش",
-      "opening": 56344.97000000009,
+      "opening": 41344.97000000009,
       "incoming": 0.0,
-      "outgoing": 15000.0,
+      "outgoing": 0.0,
       "current": 41344.97000000009
     },
     {
       "name": "عهدة م على منير",
-      "opening": 1660000.0,
+      "opening": 660000.0,
       "incoming": 0.0,
       "outgoing": 0.0,
       "current": 660000.0
     },
     {
       "name": "بنك مصر",
-      "opening": 109379.1399999999,
-      "incoming": 246000.0,
+      "opening": 1355379.14,
+      "incoming": 0.0,
       "outgoing": 0.0,
       "current": 1355379.14
     },
@@ -168,9 +81,9 @@
     },
     {
       "name": "الزراعي",
-      "opening": 1167237.31,
+      "opening": 767237.31,
       "incoming": 0.0,
-      "outgoing": 400000.0,
+      "outgoing": 0.0,
       "current": 767237.31
     },
     {
@@ -189,27 +102,20 @@
     },
     {
       "name": "محفظة ا احمد مصطفى",
-      "opening": 16933.65,
-      "incoming": 1550.0,
+      "opening": 18483.65,
+      "incoming": 0.0,
       "outgoing": 0.0,
       "current": 18483.65
     },
     {
       "name": "إجمالي",
-      "opening": 4722312.95,
-      "incoming": 337360.0,
-      "outgoing": 418200.0,
+      "opening": 3996489.9499999997,
+      "incoming": 0.0,
+      "outgoing": 0.0,
       "current": 3996489.9499999997
     }
   ],
-  "transfers": [
-    {
-      "amount": 1000000.0,
-      "from": "م علي منير",
-      "to": "ب مصر",
-      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
-    }
-  ],
+  "transfers": [],
   "balanceHistory": [
     {
       "date": "7/25/2026",
