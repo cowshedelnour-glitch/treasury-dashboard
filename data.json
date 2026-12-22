@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-22",
-  "lastUpdated": "2026-12-22 12:20:59",
+  "lastUpdated": "2026-12-22 12:22:43",
   "transactions": {
     "incoming": [
       {
@@ -33,6 +33,11 @@
         "amount": 50000.0,
         "description": "سامي",
         "type": "كاش"
+      },
+      {
+        "amount": 17725.0,
+        "description": "احمد عيد الدوليه",
+        "type": "الاهلي"
       }
     ],
     "outgoing": [
@@ -57,7 +62,7 @@
         "type": "الحاج منير ف"
       }
     ],
-    "totalIncoming": 152900.0,
+    "totalIncoming": 170625.0,
     "totalOutgoing": 85500.0
   },
   "accounts": [
@@ -127,9 +132,9 @@
     {
       "name": "بنك الاهلي",
       "opening": 645453.23,
-      "incoming": 0.0,
+      "incoming": 17725.0,
       "outgoing": 0.0,
-      "current": 645453.23
+      "current": 663178.23
     },
     {
       "name": "الزراعي",
@@ -162,9 +167,9 @@
     {
       "name": "إجمالي",
       "opening": 3996489.9499999997,
-      "incoming": 152900.0,
+      "incoming": 170625.0,
       "outgoing": 85500.0,
-      "current": 4063889.9499999997
+      "current": 4081614.9499999997
     }
   ],
   "transfers": [],
