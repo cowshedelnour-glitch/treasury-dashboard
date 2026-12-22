@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-22",
-  "lastUpdated": "2026-12-22 14:24:27",
+  "lastUpdated": "2026-12-22 14:25:22",
   "transactions": {
     "incoming": [
       {
@@ -115,10 +115,20 @@
         "amount": 400000.0,
         "description": "نيو جرين",
         "type": "ب مصر"
+      },
+      {
+        "amount": 15400.0,
+        "description": "مورد نقدي",
+        "type": "أ احمد"
+      },
+      {
+        "amount": 15.0,
+        "description": "عمولات",
+        "type": "أ احمد"
       }
     ],
     "totalIncoming": 574740.0,
-    "totalOutgoing": 507690.0
+    "totalOutgoing": 523105.0
   },
   "accounts": [
     {
@@ -216,15 +226,15 @@
       "name": "محفظة ا احمد مصطفى",
       "opening": 18483.65,
       "incoming": 400.0,
-      "outgoing": 0.0,
-      "current": 18883.65
+      "outgoing": 15415.0,
+      "current": 3468.6500000000015
     },
     {
       "name": "إجمالي",
       "opening": 3996489.9499999997,
       "incoming": 574740.0,
-      "outgoing": 507690.0,
-      "current": 4063539.9499999997
+      "outgoing": 523105.0,
+      "current": 4048124.9499999997
     }
   ],
   "transfers": [],
