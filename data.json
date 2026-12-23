@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-23",
-  "lastUpdated": "2026-12-23 16:49:38",
+  "lastUpdated": "2026-12-23 16:59:06",
   "transactions": {
     "incoming": [
       {
@@ -145,18 +145,28 @@
         "amount": 2250.0,
         "description": "عمال عملاء",
         "type": "كاش"
+      },
+      {
+        "amount": 1000.0,
+        "description": "أ عادل مطفي",
+        "type": "كاش"
+      },
+      {
+        "amount": 700.0,
+        "description": "صيانه وقطع غيار",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 388430.0,
-    "totalOutgoing": 28345.0
+    "totalOutgoing": 30045.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 25182.0,
       "incoming": 282430.0,
-      "outgoing": 16410.0,
-      "current": 311202.0
+      "outgoing": 18110.0,
+      "current": 309502.0
     },
     {
       "name": "اتصالات كاش",
@@ -253,8 +263,8 @@
       "name": "إجمالي",
       "opening": 3843816.27,
       "incoming": 388430.0,
-      "outgoing": 28345.0,
-      "current": 4203901.2700000005
+      "outgoing": 30045.0,
+      "current": 4202201.2700000005
     }
   ],
   "transfers": [
