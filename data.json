@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-24",
-  "lastUpdated": "2026-12-24 15:49:13",
+  "lastUpdated": "2026-12-24 15:49:30",
   "transactions": {
     "incoming": [
       {
@@ -58,6 +58,11 @@
         "amount": 200.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 200000.0,
+        "description": "محمد يونس",
+        "type": "م علي منير"
       }
     ],
     "outgoing": [
@@ -107,7 +112,7 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 611250.0,
+    "totalIncoming": 811250.0,
     "totalOutgoing": 14010.0
   },
   "accounts": [
@@ -156,9 +161,9 @@
     {
       "name": "عهدة م على منير",
       "opening": 1139650.0,
-      "incoming": 0.0,
+      "incoming": 200000.0,
       "outgoing": 0.0,
-      "current": 1139650.0
+      "current": 1339650.0
     },
     {
       "name": "بنك مصر",
@@ -212,9 +217,9 @@
     {
       "name": "إجمالي",
       "opening": 4202201.2700000005,
-      "incoming": 611250.0,
+      "incoming": 811250.0,
       "outgoing": 14010.0,
-      "current": 4799441.2700000005
+      "current": 4999441.2700000005
     }
   ],
   "transfers": [],
