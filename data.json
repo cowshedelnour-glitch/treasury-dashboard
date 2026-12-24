@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-24",
-  "lastUpdated": "2026-12-24 17:02:20",
+  "lastUpdated": "2026-12-24 17:06:14",
   "transactions": {
     "incoming": [
       {
@@ -235,18 +235,23 @@
         "amount": 5000.0,
         "description": "اتعاب استشارات",
         "type": "الحاج منير ف"
+      },
+      {
+        "amount": 340.0,
+        "description": "عمال عملاء",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 1092270.0,
-    "totalOutgoing": 1071430.0
+    "totalOutgoing": 1071770.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 309502.0,
       "incoming": 299170.0,
-      "outgoing": 27620.0,
-      "current": 31052.0
+      "outgoing": 27960.0,
+      "current": 30712.0
     },
     {
       "name": "اتصالات كاش",
@@ -343,8 +348,8 @@
       "name": "إجمالي",
       "opening": 4202201.2700000005,
       "incoming": 1092270.0,
-      "outgoing": 1071430.0,
-      "current": 4223041.2700000005
+      "outgoing": 1071770.0,
+      "current": 4222701.2700000005
     }
   ],
   "transfers": [
