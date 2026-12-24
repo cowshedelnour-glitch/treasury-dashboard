@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-24",
-  "lastUpdated": "2026-12-24 15:49:44",
+  "lastUpdated": "2026-12-24 15:49:59",
   "transactions": {
     "incoming": [
       {
@@ -68,6 +68,11 @@
         "amount": 223600.0,
         "description": "ايه بي ديري",
         "type": "تنمية"
+      },
+      {
+        "amount": 620.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -117,16 +122,16 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 1034850.0,
+    "totalIncoming": 1035470.0,
     "totalOutgoing": 14010.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 309502.0,
-      "incoming": 271750.0,
+      "incoming": 272370.0,
       "outgoing": 4000.0,
-      "current": 577252.0
+      "current": 577872.0
     },
     {
       "name": "اتصالات كاش",
@@ -222,9 +227,9 @@
     {
       "name": "إجمالي",
       "opening": 4202201.2700000005,
-      "incoming": 1034850.0,
+      "incoming": 1035470.0,
       "outgoing": 14010.0,
-      "current": 5223041.2700000005
+      "current": 5223661.2700000005
     }
   ],
   "transfers": [],
