@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-24",
-  "lastUpdated": "2026-12-24 15:49:59",
+  "lastUpdated": "2026-12-24 15:50:14",
   "transactions": {
     "incoming": [
       {
@@ -73,6 +73,11 @@
         "amount": 620.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 20000.0,
+        "description": "مزرعة الصفا",
+        "type": "ب مصر"
       }
     ],
     "outgoing": [
@@ -122,7 +127,7 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 1035470.0,
+    "totalIncoming": 1055470.0,
     "totalOutgoing": 14010.0
   },
   "accounts": [
@@ -178,9 +183,9 @@
     {
       "name": "بنك مصر",
       "opening": 1176094.46,
-      "incoming": 139500.0,
+      "incoming": 159500.0,
       "outgoing": 0.0,
-      "current": 1315594.46
+      "current": 1335594.46
     },
     {
       "name": "بنك مصر ( النور )",
@@ -227,9 +232,9 @@
     {
       "name": "إجمالي",
       "opening": 4202201.2700000005,
-      "incoming": 1035470.0,
+      "incoming": 1055470.0,
       "outgoing": 14010.0,
-      "current": 5223661.2700000005
+      "current": 5243661.2700000005
     }
   ],
   "transfers": [],
