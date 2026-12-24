@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-24",
-  "lastUpdated": "2026-12-24 13:57:49",
+  "lastUpdated": "2026-12-24 15:49:13",
   "transactions": {
     "incoming": [
       {
@@ -53,6 +53,11 @@
         "amount": 200000.0,
         "description": "الخيرات",
         "type": "زراعي"
+      },
+      {
+        "amount": 200.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -102,16 +107,16 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 611050.0,
+    "totalIncoming": 611250.0,
     "totalOutgoing": 14010.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 309502.0,
-      "incoming": 271550.0,
+      "incoming": 271750.0,
       "outgoing": 4000.0,
-      "current": 577052.0
+      "current": 577252.0
     },
     {
       "name": "اتصالات كاش",
@@ -207,9 +212,9 @@
     {
       "name": "إجمالي",
       "opening": 4202201.2700000005,
-      "incoming": 611050.0,
+      "incoming": 611250.0,
       "outgoing": 14010.0,
-      "current": 4799241.2700000005
+      "current": 4799441.2700000005
     }
   ],
   "transfers": [],
@@ -217,102 +222,107 @@
     {
       "date": "1",
       "balance": 0,
-      "change": 2000.0
+      "change": 2200.0
     },
     {
       "date": "2",
       "balance": 0,
-      "change": 2000.0
+      "change": 2300.0
     },
     {
       "date": "3",
       "balance": 0,
-      "change": 1300.0
+      "change": 1450.0
     },
     {
       "date": "4",
       "balance": 0,
-      "change": 1200.0
+      "change": 1350.0
     },
     {
       "date": "5",
       "balance": 0,
-      "change": 1800.0
+      "change": 1850.0
     },
     {
       "date": "6",
       "balance": 0,
-      "change": 1200.0
+      "change": 1350.0
     },
     {
       "date": "7",
       "balance": 0,
-      "change": 2000.0
+      "change": 2100.0
     },
     {
       "date": "8",
       "balance": 0,
-      "change": 1100.0
+      "change": 1250.0
     },
     {
       "date": "9",
       "balance": 0,
-      "change": 1500.0
+      "change": 1650.0
     },
     {
       "date": "10",
       "balance": 0,
-      "change": 1500.0
+      "change": 1650.0
     },
     {
       "date": "11",
       "balance": 0,
-      "change": 2500.0
+      "change": 2750.0
     },
     {
       "date": "12",
       "balance": 0,
-      "change": 1700.0
+      "change": 1750.0
     },
     {
       "date": "13",
       "balance": 0,
-      "change": 6000.0
+      "change": 6600.0
     },
     {
       "date": "14",
       "balance": 0,
-      "change": 2000.0
+      "change": 2200.0
     },
     {
       "date": "15",
       "balance": 0,
-      "change": 2000.0
+      "change": 2200.0
     },
     {
       "date": "16",
       "balance": 0,
-      "change": 3000.0
+      "change": 3500.0
     },
     {
       "date": "15",
       "balance": 0,
-      "change": 1630.0
+      "change": 1800.0
     },
     {
       "date": "16",
       "balance": 0,
-      "change": 1500.0
+      "change": 1650.0
     },
     {
       "date": "17",
       "balance": 0,
-      "change": 2000.0
+      "change": 2200.0
     },
     {
       "date": "18",
       "balance": 0,
-      "change": 2000.0
+      "change": 2200.0
+    },
+    {
+      "date": "19",
+      "balance": 0,
+      "change": 2200.0
     }
   ],
   "projects": [
