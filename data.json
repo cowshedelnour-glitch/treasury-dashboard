@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-24",
-  "lastUpdated": "2026-12-24 15:49:30",
+  "lastUpdated": "2026-12-24 15:49:44",
   "transactions": {
     "incoming": [
       {
@@ -63,6 +63,11 @@
         "amount": 200000.0,
         "description": "محمد يونس",
         "type": "م علي منير"
+      },
+      {
+        "amount": 223600.0,
+        "description": "ايه بي ديري",
+        "type": "تنمية"
       }
     ],
     "outgoing": [
@@ -112,7 +117,7 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 811250.0,
+    "totalIncoming": 1034850.0,
     "totalOutgoing": 14010.0
   },
   "accounts": [
@@ -203,9 +208,9 @@
     {
       "name": "بنك تنمية الصادرات",
       "opening": 210000.0,
-      "incoming": 0.0,
+      "incoming": 223600.0,
       "outgoing": 0.0,
-      "current": 210000.0
+      "current": 433600.0
     },
     {
       "name": "محفظة ا احمد مصطفى",
@@ -217,9 +222,9 @@
     {
       "name": "إجمالي",
       "opening": 4202201.2700000005,
-      "incoming": 811250.0,
+      "incoming": 1034850.0,
       "outgoing": 14010.0,
-      "current": 4999441.2700000005
+      "current": 5223041.2700000005
     }
   ],
   "transfers": [],
