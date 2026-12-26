@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-26",
-  "lastUpdated": "2026-12-26 15:34:39",
+  "lastUpdated": "2026-12-26 15:40:30",
   "transactions": {
     "incoming": [
       {
@@ -83,6 +83,11 @@
         "amount": 1250.0,
         "description": "عميل نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 900.0,
+        "description": "عميل نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -115,18 +120,23 @@
         "amount": 950000.0,
         "description": "مؤسسة النجوم للاعلاف",
         "type": "ب مصر"
+      },
+      {
+        "amount": 7600.0,
+        "description": "مورد نقدي",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 417520.0,
-    "totalOutgoing": 953900.0
+    "totalIncoming": 418420.0,
+    "totalOutgoing": 961500.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 30712.0,
-      "incoming": 229020.0,
-      "outgoing": 3900.0,
-      "current": 255832.0
+      "incoming": 229920.0,
+      "outgoing": 11500.0,
+      "current": 249132.0
     },
     {
       "name": "اتصالات كاش",
@@ -222,9 +232,9 @@
     {
       "name": "إجمالي",
       "opening": 4222701.2700000005,
-      "incoming": 417520.0,
-      "outgoing": 953900.0,
-      "current": 3686321.27
+      "incoming": 418420.0,
+      "outgoing": 961500.0,
+      "current": 3679621.27
     }
   ],
   "transfers": [
