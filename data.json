@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-26",
-  "lastUpdated": "2026-12-26 12:15:46",
+  "lastUpdated": "2026-12-26 14:10:34",
   "transactions": {
     "incoming": [
       {
@@ -33,6 +33,26 @@
         "amount": 1240.0,
         "description": "عميل نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 800.0,
+        "description": "محمود سامي ابراهيم",
+        "type": "كاش"
+      },
+      {
+        "amount": 50000.0,
+        "description": "عيد احمد عبد الفتاح",
+        "type": "الحاج منير ف"
+      },
+      {
+        "amount": 80700.0,
+        "description": "عيد احمد عبد الفتاح",
+        "type": "فودا"
+      },
+      {
+        "amount": 900.0,
+        "description": "عميل نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -55,18 +75,28 @@
         "amount": 750.0,
         "description": "1/4 نقل",
         "type": "كاش"
+      },
+      {
+        "amount": 1000.0,
+        "description": "سلف ا عادل",
+        "type": "كاش"
+      },
+      {
+        "amount": 950000.0,
+        "description": "مؤسسة النجوم للاعلاف",
+        "type": "ب مصر"
       }
     ],
-    "totalIncoming": 63820.0,
-    "totalOutgoing": 2900.0
+    "totalIncoming": 196220.0,
+    "totalOutgoing": 953900.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 30712.0,
-      "incoming": 6020.0,
-      "outgoing": 2900.0,
-      "current": 33832.0
+      "incoming": 7720.0,
+      "outgoing": 3900.0,
+      "current": 34532.0
     },
     {
       "name": "اتصالات كاش",
@@ -92,30 +122,30 @@
     {
       "name": "محفظة الحاج منير ( فودافون )",
       "opening": 8056.0,
-      "incoming": 0.0,
+      "incoming": 50000.0,
       "outgoing": 0.0,
-      "current": 8056.0
+      "current": 58056.0
     },
     {
       "name": "فودافون كاش",
       "opening": 43844.97000000009,
-      "incoming": 0.0,
+      "incoming": 80700.0,
       "outgoing": 0.0,
-      "current": 43844.97000000009
+      "current": 124544.97000000009
     },
     {
       "name": "عهدة م على منير",
       "opening": 639650.0,
       "incoming": 0.0,
       "outgoing": 0.0,
-      "current": 639650.0
+      "current": 89650.0
     },
     {
       "name": "بنك مصر",
       "opening": 1685594.46,
       "incoming": 57800.0,
-      "outgoing": 0.0,
-      "current": 1743394.46
+      "outgoing": 950000.0,
+      "current": 1343394.46
     },
     {
       "name": "بنك مصر ( النور )",
@@ -162,12 +192,19 @@
     {
       "name": "إجمالي",
       "opening": 4222701.2700000005,
-      "incoming": 63820.0,
-      "outgoing": 2900.0,
-      "current": 4283621.2700000005
+      "incoming": 196220.0,
+      "outgoing": 953900.0,
+      "current": 3465021.27
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "amount": 550000.0,
+      "from": "م علي منير",
+      "to": "ب مصر",
+      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    }
+  ],
   "balanceHistory": [
     {
       "date": "1",
