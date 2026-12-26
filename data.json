@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-26",
-  "lastUpdated": "2026-12-26 14:29:31",
+  "lastUpdated": "2026-12-26 14:32:10",
   "transactions": {
     "incoming": [
       {
@@ -58,6 +58,21 @@
         "amount": 350.0,
         "description": "مشوار الجمعية الزراعية",
         "type": "كاش"
+      },
+      {
+        "amount": 50000.0,
+        "description": "عيد احمد عبد الفتاح",
+        "type": "كاش"
+      },
+      {
+        "amount": 150000.0,
+        "description": "ابراهيم عيد الخواجات",
+        "type": "كاش"
+      },
+      {
+        "amount": 9900.0,
+        "description": "رفعت ابراهيم ابو النور",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -92,16 +107,16 @@
         "type": "ب مصر"
       }
     ],
-    "totalIncoming": 196570.0,
+    "totalIncoming": 406470.0,
     "totalOutgoing": 953900.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 30712.0,
-      "incoming": 8070.0,
+      "incoming": 217970.0,
       "outgoing": 3900.0,
-      "current": 34882.0
+      "current": 244782.0
     },
     {
       "name": "اتصالات كاش",
@@ -197,9 +212,9 @@
     {
       "name": "إجمالي",
       "opening": 4222701.2700000005,
-      "incoming": 196570.0,
+      "incoming": 406470.0,
       "outgoing": 953900.0,
-      "current": 3465371.27
+      "current": 3675271.27
     }
   ],
   "transfers": [
