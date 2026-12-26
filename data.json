@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-26",
-  "lastUpdated": "2026-12-26 15:33:43",
+  "lastUpdated": "2026-12-26 15:34:39",
   "transactions": {
     "incoming": [
       {
@@ -78,6 +78,11 @@
         "amount": 9800.0,
         "description": "جمعه محمود رضوان",
         "type": "كاش"
+      },
+      {
+        "amount": 1250.0,
+        "description": "عميل نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -112,16 +117,16 @@
         "type": "ب مصر"
       }
     ],
-    "totalIncoming": 416270.0,
+    "totalIncoming": 417520.0,
     "totalOutgoing": 953900.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 30712.0,
-      "incoming": 227770.0,
+      "incoming": 229020.0,
       "outgoing": 3900.0,
-      "current": 254582.0
+      "current": 255832.0
     },
     {
       "name": "اتصالات كاش",
@@ -217,9 +222,9 @@
     {
       "name": "إجمالي",
       "opening": 4222701.2700000005,
-      "incoming": 416270.0,
+      "incoming": 417520.0,
       "outgoing": 953900.0,
-      "current": 3685071.27
+      "current": 3686321.27
     }
   ],
   "transfers": [
