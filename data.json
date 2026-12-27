@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-27",
-  "lastUpdated": "2026-12-27 16:21:11",
+  "lastUpdated": "2026-12-27 16:44:36",
   "transactions": {
     "incoming": [
       {
@@ -85,9 +85,29 @@
         "type": "كاش"
       },
       {
+        "amount": 7000.0,
+        "description": "النور نقديه",
+        "type": "ب مصر"
+      },
+      {
         "amount": 50000.0,
         "description": "شريف الديب",
         "type": "ب مصر"
+      },
+      {
+        "amount": 7000.0,
+        "description": "النور نقديه",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 40100.0,
+        "description": "خالد الشيمي",
+        "type": "كاش"
+      },
+      {
+        "amount": 4750.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -167,26 +187,41 @@
         "type": "كاش"
       },
       {
+        "amount": 125.0,
+        "description": "بوفيه",
+        "type": "كاش"
+      },
+      {
+        "amount": 200.0,
+        "description": "عمولات",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 15.0,
+        "description": "عمولات",
+        "type": "أ احمد"
+      },
+      {
         "amount": 10000.0,
         "description": "جاري الحاج منير",
         "type": "م علي منير"
       },
       {
         "amount": 200.0,
-        "description": "عمولات",
-        "type": "ب مصر"
+        "description": "اكراميات",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 531205.0,
-    "totalOutgoing": 219533.0
+    "totalIncoming": 590055.0,
+    "totalOutgoing": 219873.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 254157.0,
-      "incoming": 216555.0,
-      "outgoing": 11210.0,
-      "current": 219502.0
+      "incoming": 261405.0,
+      "outgoing": 11535.0,
+      "current": 1077117.0
     },
     {
       "name": "اتصالات كاش",
@@ -228,14 +263,14 @@
       "opening": 89650.0,
       "incoming": 0.0,
       "outgoing": 35000.0,
-      "current": 652300.0
+      "current": 0.0
     },
     {
       "name": "بنك مصر",
       "opening": 1343394.46,
-      "incoming": 252950.0,
+      "incoming": 266950.0,
       "outgoing": 128453.0,
-      "current": 1110241.46
+      "current": 1124241.46
     },
     {
       "name": "بنك مصر ( النور )",
@@ -256,7 +291,7 @@
       "opening": 1043383.31,
       "incoming": 0.0,
       "outgoing": 6870.0,
-      "current": 1036513.31
+      "current": 875723.31
     },
     {
       "name": "بنك الاسكندريه",
@@ -276,15 +311,15 @@
       "name": "محفظة ا احمد مصطفى",
       "opening": 8518.650000000001,
       "incoming": 56700.0,
-      "outgoing": 8000.0,
-      "current": 57218.65
+      "outgoing": 8015.0,
+      "current": 57203.65
     },
     {
       "name": "إجمالي",
       "opening": 3684646.27,
-      "incoming": 531205.0,
-      "outgoing": 244183.0,
-      "current": 3971668.27
+      "incoming": 590055.0,
+      "outgoing": 244523.0,
+      "current": 4030178.27
     }
   ],
   "transfers": [
@@ -299,6 +334,18 @@
       "from": "ب مصر",
       "to": "م علي منير",
       "notes": "يوجد 801,850 تخص مزرعة جلوبال"
+    },
+    {
+      "amount": 652300.0,
+      "from": "م علي منير",
+      "to": "كاش",
+      "notes": ""
+    },
+    {
+      "amount": 160790.0,
+      "from": "زراعي",
+      "to": "كاش",
+      "notes": ""
     }
   ],
   "balanceHistory": [
