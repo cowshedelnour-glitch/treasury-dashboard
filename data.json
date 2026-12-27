@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-27",
-  "lastUpdated": "2026-12-27 16:12:44",
+  "lastUpdated": "2026-12-27 16:21:11",
   "transactions": {
     "incoming": [
       {
@@ -83,6 +83,11 @@
         "amount": 35000.0,
         "description": "احمد شعبان",
         "type": "كاش"
+      },
+      {
+        "amount": 50000.0,
+        "description": "شريف الديب",
+        "type": "ب مصر"
       }
     ],
     "outgoing": [
@@ -167,13 +172,13 @@
         "type": "م علي منير"
       },
       {
-        "amount": 357650.0,
-        "description": "م علي منير",
+        "amount": 200.0,
+        "description": "عمولات",
         "type": "ب مصر"
       }
     ],
-    "totalIncoming": 481205.0,
-    "totalOutgoing": 576983.0
+    "totalIncoming": 531205.0,
+    "totalOutgoing": 219533.0
   },
   "accounts": [
     {
@@ -223,14 +228,14 @@
       "opening": 89650.0,
       "incoming": 0.0,
       "outgoing": 35000.0,
-      "current": 294650.0
+      "current": 652300.0
     },
     {
       "name": "بنك مصر",
       "opening": 1343394.46,
-      "incoming": 202950.0,
-      "outgoing": 485903.0,
-      "current": 1060441.46
+      "incoming": 252950.0,
+      "outgoing": 128453.0,
+      "current": 1110241.46
     },
     {
       "name": "بنك مصر ( النور )",
@@ -277,9 +282,9 @@
     {
       "name": "إجمالي",
       "opening": 3684646.27,
-      "incoming": 481205.0,
-      "outgoing": 601633.0,
-      "current": 3564218.27
+      "incoming": 531205.0,
+      "outgoing": 244183.0,
+      "current": 3971668.27
     }
   ],
   "transfers": [
@@ -288,6 +293,12 @@
       "from": "كاش",
       "to": "م علي منير",
       "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    },
+    {
+      "amount": 357650.0,
+      "from": "ب مصر",
+      "to": "م علي منير",
+      "notes": "يوجد 801,850 تخص مزرعة جلوبال"
     }
   ],
   "balanceHistory": [
