@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-27",
-  "lastUpdated": "2026-12-27 17:14:23",
+  "lastUpdated": "2026-12-27 17:56:58",
   "transactions": {
     "incoming": [
       {
@@ -92,11 +92,6 @@
       {
         "amount": 50000.0,
         "description": "شريف الديب",
-        "type": "ب مصر"
-      },
-      {
-        "amount": 7000.0,
-        "description": "النور نقديه",
         "type": "ب مصر"
       },
       {
@@ -230,18 +225,28 @@
         "amount": 255.0,
         "description": "عمولات",
         "type": "تنمية"
+      },
+      {
+        "amount": 1000.0,
+        "description": "سلفه محمد سلامه",
+        "type": "كاش"
+      },
+      {
+        "amount": 400.0,
+        "description": "اكراميات",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 795055.0,
-    "totalOutgoing": 352078.0
+    "totalIncoming": 788055.0,
+    "totalOutgoing": 353478.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 254157.0,
       "incoming": 266405.0,
-      "outgoing": 11535.0,
-      "current": 47117.0
+      "outgoing": 12935.0,
+      "current": 45717.0
     },
     {
       "name": "اتصالات كاش",
@@ -288,9 +293,9 @@
     {
       "name": "بنك مصر",
       "opening": 1343394.46,
-      "incoming": 266950.0,
+      "incoming": 259950.0,
       "outgoing": 128453.0,
-      "current": 1124241.46
+      "current": 1117241.46
     },
     {
       "name": "بنك مصر ( النور )",
@@ -337,9 +342,9 @@
     {
       "name": "إجمالي",
       "opening": 3684646.27,
-      "incoming": 795055.0,
-      "outgoing": 376728.0,
-      "current": 4102973.27
+      "incoming": 788055.0,
+      "outgoing": 378128.0,
+      "current": 4094573.27
     }
   ],
   "transfers": [
