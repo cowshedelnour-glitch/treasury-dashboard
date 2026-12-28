@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-28",
-  "lastUpdated": "2026-12-28 13:07:11",
+  "lastUpdated": "2026-12-28 13:23:30",
   "transactions": {
     "incoming": [
       {
@@ -45,10 +45,15 @@
         "amount": 200.0,
         "description": "صدقات",
         "type": "كاش"
+      },
+      {
+        "amount": 366.9,
+        "description": "نت واتصالات",
+        "type": "ب مصر"
       }
     ],
     "totalIncoming": 44160.0,
-    "totalOutgoing": 20200.0
+    "totalOutgoing": 20566.9
   },
   "accounts": [
     {
