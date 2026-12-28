@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-28",
-  "lastUpdated": "2026-12-28 14:12:56",
+  "lastUpdated": "2026-12-28 14:28:17",
   "transactions": {
     "incoming": [
       {
@@ -75,10 +75,15 @@
         "amount": 30.0,
         "description": "اكراميات",
         "type": "كاش"
+      },
+      {
+        "amount": 216000.0,
+        "description": "نجوم ابو يحي",
+        "type": "ب مصر"
       }
     ],
     "totalIncoming": 47310.0,
-    "totalOutgoing": 20896.9
+    "totalOutgoing": 236896.9
   },
   "accounts": [
     {
@@ -134,8 +139,8 @@
       "name": "بنك مصر",
       "opening": 1117241.46,
       "incoming": 0.0,
-      "outgoing": 366.9,
-      "current": 1116874.56
+      "outgoing": 216366.9,
+      "current": 900874.5599999999
     },
     {
       "name": "بنك مصر ( النور )",
@@ -183,8 +188,8 @@
       "name": "إجمالي",
       "opening": 4094573.27,
       "incoming": 47310.0,
-      "outgoing": 20896.9,
-      "current": 4120986.37
+      "outgoing": 236896.9,
+      "current": 3904986.37
     }
   ],
   "transfers": [],
