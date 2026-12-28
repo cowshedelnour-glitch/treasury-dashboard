@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-28",
-  "lastUpdated": "2026-12-28 11:00:19",
+  "lastUpdated": "2026-12-28 11:00:34",
   "transactions": {
     "incoming": [
       {
@@ -20,9 +20,15 @@
         "type": "كاش"
       }
     ],
-    "outgoing": [],
+    "outgoing": [
+      {
+        "amount": 20000.0,
+        "description": "أ احمد مصطفي",
+        "type": "م علي منير"
+      }
+    ],
     "totalIncoming": 30860.0,
-    "totalOutgoing": 0
+    "totalOutgoing": 20000.0
   },
   "accounts": [
     {
@@ -71,8 +77,8 @@
       "name": "عهدة م على منير",
       "opening": 1035000.0,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 1035000.0
+      "outgoing": 20000.0,
+      "current": 1015000.0
     },
     {
       "name": "بنك مصر",
@@ -127,8 +133,8 @@
       "name": "إجمالي",
       "opening": 4094573.27,
       "incoming": 30860.0,
-      "outgoing": 0.0,
-      "current": 4125433.27
+      "outgoing": 20000.0,
+      "current": 4105433.27
     }
   ],
   "transfers": [],
