@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-28",
-  "lastUpdated": "2026-12-28 14:28:17",
+  "lastUpdated": "2026-12-28 14:32:44",
   "transactions": {
     "incoming": [
       {
@@ -48,6 +48,11 @@
         "amount": 250.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 51750.0,
+        "description": "الحمد",
+        "type": "زراعي"
       }
     ],
     "outgoing": [
@@ -82,7 +87,7 @@
         "type": "ب مصر"
       }
     ],
-    "totalIncoming": 47310.0,
+    "totalIncoming": 99060.0,
     "totalOutgoing": 236896.9
   },
   "accounts": [
@@ -159,9 +164,9 @@
     {
       "name": "الزراعي",
       "opening": 902723.31,
-      "incoming": 0.0,
+      "incoming": 51750.0,
       "outgoing": 0.0,
-      "current": 902723.31
+      "current": 954473.31
     },
     {
       "name": "بنك الاسكندريه",
@@ -187,9 +192,9 @@
     {
       "name": "إجمالي",
       "opening": 4094573.27,
-      "incoming": 47310.0,
+      "incoming": 99060.0,
       "outgoing": 236896.9,
-      "current": 3904986.37
+      "current": 3956736.37
     }
   ],
   "transfers": [],
