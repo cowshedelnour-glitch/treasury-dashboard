@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-28",
-  "lastUpdated": "2026-12-28 13:23:30",
+  "lastUpdated": "2026-12-28 14:12:56",
   "transactions": {
     "incoming": [
       {
@@ -33,6 +33,21 @@
         "amount": 3000.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 1100.0,
+        "description": "محمود سامي",
+        "type": "كاش"
+      },
+      {
+        "amount": 1800.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 250.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -50,18 +65,28 @@
         "amount": 366.9,
         "description": "نت واتصالات",
         "type": "ب مصر"
+      },
+      {
+        "amount": 300.0,
+        "description": "موتوسيكل",
+        "type": "كاش"
+      },
+      {
+        "amount": 30.0,
+        "description": "اكراميات",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 44160.0,
-    "totalOutgoing": 20566.9
+    "totalIncoming": 47310.0,
+    "totalOutgoing": 20896.9
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 18717.0,
-      "incoming": 40160.0,
-      "outgoing": 200.0,
-      "current": 58677.0
+      "incoming": 43310.0,
+      "outgoing": 530.0,
+      "current": 61497.0
     },
     {
       "name": "اتصالات كاش",
@@ -157,9 +182,9 @@
     {
       "name": "إجمالي",
       "opening": 4094573.27,
-      "incoming": 44160.0,
-      "outgoing": 20566.9,
-      "current": 4118166.37
+      "incoming": 47310.0,
+      "outgoing": 20896.9,
+      "current": 4120986.37
     }
   ],
   "transfers": [],
@@ -315,6 +340,7 @@
   "notes": [
     "تم مطابقة الخزنه الساعه 16 : 03",
     "في 200 الف تخص م علي منير عند عبدالتواب",
-    "يوجد 801,850 تخص مزرعة جلوبال"
+    "يوجد 801,850 تخص مزرعة جلوبال",
+    "في 1260 اخدهم الحاج بيد محمد شعبان"
   ]
 }
