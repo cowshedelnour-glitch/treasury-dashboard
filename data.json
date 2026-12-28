@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-28",
-  "lastUpdated": "2026-12-28 01:02:40",
+  "lastUpdated": "2026-12-28 02:01:25",
   "transactions": {
     "incoming": [
       {
@@ -40,13 +40,28 @@
         "type": "كاش"
       },
       {
+        "amount": 2000.0,
+        "description": "عمر مدحت",
+        "type": "كاش"
+      },
+      {
         "amount": 55000.0,
         "description": "عيد احمد عبدالفتاح",
         "type": "أ احمد"
       },
       {
-        "amount": 2000.0,
-        "description": "عمر مدحت",
+        "amount": 143255.0,
+        "description": "ابو حمزه",
+        "type": "كاش"
+      },
+      {
+        "amount": 700.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 3600.0,
+        "description": "نقدي",
         "type": "كاش"
       }
     ],
@@ -90,18 +105,43 @@
         "amount": 660.0,
         "description": "صيانه",
         "type": "كاش"
+      },
+      {
+        "amount": 2000.0,
+        "description": "1/2 نقل",
+        "type": "كاش"
+      },
+      {
+        "amount": 8000.0,
+        "description": "مورد نقدي",
+        "type": "أ احمد"
+      },
+      {
+        "amount": 3950.0,
+        "description": "مورد نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 450.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 2000.0,
+        "description": "أ احمد مصطفي",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 274150.0,
-    "totalOutgoing": 182783.0
+    "totalIncoming": 421705.0,
+    "totalOutgoing": 199183.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 254157.0,
-      "incoming": 14500.0,
-      "outgoing": 2660.0,
-      "current": 25997.0
+      "incoming": 162055.0,
+      "outgoing": 11060.0,
+      "current": 165152.0
     },
     {
       "name": "اتصالات كاش",
@@ -191,15 +231,15 @@
       "name": "محفظة ا احمد مصطفى",
       "opening": 8518.650000000001,
       "incoming": 56700.0,
-      "outgoing": 0.0,
-      "current": 65218.65
+      "outgoing": 8000.0,
+      "current": 57218.65
     },
     {
       "name": "إجمالي",
       "opening": 3684646.27,
-      "incoming": 274150.0,
-      "outgoing": 182783.0,
-      "current": 3776013.27
+      "incoming": 421705.0,
+      "outgoing": 199183.0,
+      "current": 3907168.27
     }
   ],
   "transfers": [
