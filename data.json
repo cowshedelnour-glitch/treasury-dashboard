@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
-  "reportDate": "2026-12-27",
-  "lastUpdated": "2026-12-27 17:56:58",
+  "reportDate": "2026-12-28",
+  "lastUpdated": "2026-12-28 10:41:14",
   "transactions": {
     "incoming": [
       {
@@ -246,7 +246,7 @@
       "opening": 254157.0,
       "incoming": 266405.0,
       "outgoing": 12935.0,
-      "current": 45717.0
+      "current": 18717.0
     },
     {
       "name": "اتصالات كاش",
@@ -316,7 +316,7 @@
       "opening": 1043383.31,
       "incoming": 0.0,
       "outgoing": 6870.0,
-      "current": 875723.31
+      "current": 902723.31
     },
     {
       "name": "بنك الاسكندريه",
@@ -367,7 +367,7 @@
       "notes": ""
     },
     {
-      "amount": 160790.0,
+      "amount": 133790.0,
       "from": "زراعي",
       "to": "كاش",
       "notes": ""
