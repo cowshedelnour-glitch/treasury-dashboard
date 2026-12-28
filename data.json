@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-28",
-  "lastUpdated": "2026-12-28 14:33:33",
+  "lastUpdated": "2026-12-28 15:25:36",
   "transactions": {
     "incoming": [
       {
@@ -85,18 +85,38 @@
         "amount": 216000.0,
         "description": "نجوم ابو يحي",
         "type": "ب مصر"
+      },
+      {
+        "amount": 1500.0,
+        "description": "نصف نقل",
+        "type": "كاش"
+      },
+      {
+        "amount": 140.0,
+        "description": "اكراميات",
+        "type": "كاش"
+      },
+      {
+        "amount": 20000.0,
+        "description": "أ احمد مصطفي",
+        "type": "أ احمد"
+      },
+      {
+        "amount": 15.0,
+        "description": "عمولات",
+        "type": "أ احمد"
       }
     ],
     "totalIncoming": 99060.0,
-    "totalOutgoing": 236896.9
+    "totalOutgoing": 258551.9
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 18717.0,
       "incoming": 43310.0,
-      "outgoing": 530.0,
-      "current": 61497.0
+      "outgoing": 2170.0,
+      "current": 59857.0
     },
     {
       "name": "اتصالات كاش",
@@ -186,15 +206,15 @@
       "name": "محفظة ا احمد مصطفى",
       "opening": 57203.65,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 57203.65
+      "outgoing": 20015.0,
+      "current": 37188.65
     },
     {
       "name": "إجمالي",
       "opening": 4094573.27,
       "incoming": 99060.0,
-      "outgoing": 236896.9,
-      "current": 3956736.37
+      "outgoing": 258551.9,
+      "current": 3935081.37
     }
   ],
   "transfers": [],
