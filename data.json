@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-29",
-  "lastUpdated": "2026-12-29 12:19:16",
+  "lastUpdated": "2026-12-29 12:38:03",
   "transactions": {
     "incoming": [
       {
@@ -31,7 +31,7 @@
       },
       {
         "amount": 900.0,
-        "description": "نقدي",
+        "description": "عميل نقدي",
         "type": "كاش"
       }
     ],
