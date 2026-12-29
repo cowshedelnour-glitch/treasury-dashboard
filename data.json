@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-29",
-  "lastUpdated": "2026-12-29 11:36:24",
+  "lastUpdated": "2026-12-29 12:17:30",
   "transactions": {
     "incoming": [
       {
@@ -27,6 +27,11 @@
       {
         "amount": 37900.0,
         "description": "بدوي حجازي",
+        "type": "كاش"
+      },
+      {
+        "amount": 900.0,
+        "description": "نقدي",
         "type": "كاش"
       }
     ],
@@ -65,18 +70,28 @@
         "amount": 13000.0,
         "description": "نولونات",
         "type": "اتصالات كاش"
+      },
+      {
+        "amount": 9125.0,
+        "description": "أ احمد مصطفي",
+        "type": "أ احمد"
+      },
+      {
+        "amount": 150.0,
+        "description": "عمولات وتحويلات",
+        "type": "أ احمد"
       }
     ],
-    "totalIncoming": 338095.0,
-    "totalOutgoing": 816355.0
+    "totalIncoming": 338995.0,
+    "totalOutgoing": 825630.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 11442.0,
-      "incoming": 152095.0,
+      "incoming": 152995.0,
       "outgoing": 3100.0,
-      "current": 160437.0
+      "current": 161337.0
     },
     {
       "name": "اتصالات كاش",
@@ -166,15 +181,15 @@
       "name": "محفظة ا احمد مصطفى",
       "opening": 37188.65,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 37188.65
+      "outgoing": 9275.0,
+      "current": 27913.65
     },
     {
       "name": "إجمالي",
       "opening": 4086666.37,
-      "incoming": 338095.0,
-      "outgoing": 816355.0,
-      "current": 3608406.37
+      "incoming": 338995.0,
+      "outgoing": 825630.0,
+      "current": 3600031.37
     }
   ],
   "transfers": [
