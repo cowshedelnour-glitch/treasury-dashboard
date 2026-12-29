@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-29",
-  "lastUpdated": "2026-12-29 11:01:21",
+  "lastUpdated": "2026-12-29 11:30:28",
   "transactions": {
     "incoming": [
       {
@@ -23,6 +23,11 @@
         "amount": 1000.0,
         "description": "عبدالفتاح ربيع",
         "type": "فودا"
+      },
+      {
+        "amount": 37900.0,
+        "description": "بدوي حجازي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -45,18 +50,28 @@
         "amount": 255.0,
         "description": "عمولات وتحويلات",
         "type": "تنمية"
+      },
+      {
+        "amount": 1900.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 200.0,
+        "description": "اكراميات",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 300195.0,
-    "totalOutgoing": 801255.0
+    "totalIncoming": 338095.0,
+    "totalOutgoing": 803355.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 11442.0,
-      "incoming": 114195.0,
-      "outgoing": 1000.0,
-      "current": 124637.0
+      "incoming": 152095.0,
+      "outgoing": 3100.0,
+      "current": 160437.0
     },
     {
       "name": "اتصالات كاش",
@@ -152,9 +167,9 @@
     {
       "name": "إجمالي",
       "opening": 4086666.37,
-      "incoming": 300195.0,
-      "outgoing": 801255.0,
-      "current": 3585606.37
+      "incoming": 338095.0,
+      "outgoing": 803355.0,
+      "current": 3621406.37
     }
   ],
   "transfers": [
