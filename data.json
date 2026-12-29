@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-29",
-  "lastUpdated": "2026-12-29 12:38:03",
+  "lastUpdated": "2026-12-29 13:16:58",
   "transactions": {
     "incoming": [
       {
@@ -33,6 +33,11 @@
         "amount": 900.0,
         "description": "عميل نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 28900.0,
+        "description": "عمر صلاح الكومي",
+        "type": "ب مصر"
       }
     ],
     "outgoing": [
@@ -87,7 +92,7 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 338995.0,
+    "totalIncoming": 367895.0,
     "totalOutgoing": 825680.0
   },
   "accounts": [
@@ -143,9 +148,9 @@
     {
       "name": "بنك مصر",
       "opening": 900874.5599999999,
-      "incoming": 185000.0,
+      "incoming": 213900.0,
       "outgoing": 500000.0,
-      "current": 585874.56
+      "current": 614774.56
     },
     {
       "name": "بنك مصر ( النور )",
@@ -192,9 +197,9 @@
     {
       "name": "إجمالي",
       "opening": 4086666.37,
-      "incoming": 338995.0,
+      "incoming": 367895.0,
       "outgoing": 825680.0,
-      "current": 3599981.37
+      "current": 3628881.37
     }
   ],
   "transfers": [
