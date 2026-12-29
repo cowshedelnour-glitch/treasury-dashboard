@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-29",
-  "lastUpdated": "2026-12-29 14:43:01",
+  "lastUpdated": "2026-12-29 16:19:08",
   "transactions": {
     "incoming": [
       {
@@ -40,7 +40,7 @@
         "type": "كاش"
       },
       {
-        "amount": 41950.0,
+        "amount": 42950.0,
         "description": "محمود اسماعيل",
         "type": "كاش"
       },
@@ -52,6 +52,16 @@
       {
         "amount": 2650.0,
         "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 5100.0,
+        "description": "نقدي",
+        "type": "أ احمد"
+      },
+      {
+        "amount": 143200.0,
+        "description": "ابو حمزه",
         "type": "كاش"
       }
     ],
@@ -110,18 +120,33 @@
         "amount": 1090.0,
         "description": "نقل عملاء",
         "type": "كاش"
+      },
+      {
+        "amount": 1500.0,
+        "description": "1/2 نقل",
+        "type": "كاش"
+      },
+      {
+        "amount": 220.0,
+        "description": "بوفيه",
+        "type": "كاش"
+      },
+      {
+        "amount": 700.0,
+        "description": "ربع نقل",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 462495.0,
-    "totalOutgoing": 826635.0
+    "totalIncoming": 611795.0,
+    "totalOutgoing": 829055.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 11442.0,
-      "incoming": 247595.0,
-      "outgoing": 4240.0,
-      "current": 254797.0
+      "incoming": 391795.0,
+      "outgoing": 6660.0,
+      "current": 396577.0
     },
     {
       "name": "اتصالات كاش",
@@ -210,16 +235,16 @@
     {
       "name": "محفظة ا احمد مصطفى",
       "opening": 37188.65,
-      "incoming": 0.0,
+      "incoming": 5100.0,
       "outgoing": 9140.0,
-      "current": 28048.65
+      "current": 33148.65
     },
     {
       "name": "إجمالي",
       "opening": 4086666.37,
-      "incoming": 462495.0,
-      "outgoing": 826635.0,
-      "current": 3722526.37
+      "incoming": 611795.0,
+      "outgoing": 829055.0,
+      "current": 3869406.37
     }
   ],
   "transfers": [
