@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-29",
-  "lastUpdated": "2026-12-29 11:30:28",
+  "lastUpdated": "2026-12-29 11:36:24",
   "transactions": {
     "incoming": [
       {
@@ -60,10 +60,15 @@
         "amount": 200.0,
         "description": "اكراميات",
         "type": "كاش"
+      },
+      {
+        "amount": 13000.0,
+        "description": "نولونات",
+        "type": "اتصالات كاش"
       }
     ],
     "totalIncoming": 338095.0,
-    "totalOutgoing": 803355.0
+    "totalOutgoing": 816355.0
   },
   "accounts": [
     {
@@ -77,8 +82,8 @@
       "name": "اتصالات كاش",
       "opening": 79563.65,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 79563.65
+      "outgoing": 13000.0,
+      "current": 66563.65
     },
     {
       "name": "عهدة موظف",
@@ -168,8 +173,8 @@
       "name": "إجمالي",
       "opening": 4086666.37,
       "incoming": 338095.0,
-      "outgoing": 803355.0,
-      "current": 3621406.37
+      "outgoing": 816355.0,
+      "current": 3608406.37
     }
   ],
   "transfers": [
