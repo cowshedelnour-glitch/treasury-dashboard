@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-29",
-  "lastUpdated": "2026-12-29 13:36:57",
+  "lastUpdated": "2026-12-29 14:00:24",
   "transactions": {
     "incoming": [
       {
@@ -35,8 +35,18 @@
         "type": "كاش"
       },
       {
+        "amount": 50000.0,
+        "description": "راضي عبدالفتاح",
+        "type": "كاش"
+      },
+      {
+        "amount": 41950.0,
+        "description": "محمود اسماعيل",
+        "type": "كاش"
+      },
+      {
         "amount": 28900.0,
-        "description": "عمر صلاح الكومي",
+        "description": "عمرو صلاح الكومي",
         "type": "ب مصر"
       }
     ],
@@ -97,16 +107,16 @@
         "type": "كاش"
       }
     ],
-    "totalIncoming": 367895.0,
+    "totalIncoming": 459845.0,
     "totalOutgoing": 826770.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 11442.0,
-      "incoming": 152995.0,
+      "incoming": 244945.0,
       "outgoing": 4240.0,
-      "current": 160197.0
+      "current": 252147.0
     },
     {
       "name": "اتصالات كاش",
@@ -202,9 +212,9 @@
     {
       "name": "إجمالي",
       "opening": 4086666.37,
-      "incoming": 367895.0,
+      "incoming": 459845.0,
       "outgoing": 826770.0,
-      "current": 3627791.37
+      "current": 3719741.37
     }
   ],
   "transfers": [
