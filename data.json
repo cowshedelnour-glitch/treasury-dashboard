@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-29",
-  "lastUpdated": "2026-12-29 14:03:19",
+  "lastUpdated": "2026-12-29 14:33:04",
   "transactions": {
     "incoming": [
       {
@@ -92,7 +92,7 @@
         "type": "أ احمد"
       },
       {
-        "amount": 150.0,
+        "amount": 15.0,
         "description": "عمولات وتحويلات",
         "type": "أ احمد"
       },
@@ -108,7 +108,7 @@
       }
     ],
     "totalIncoming": 459845.0,
-    "totalOutgoing": 826770.0
+    "totalOutgoing": 826635.0
   },
   "accounts": [
     {
@@ -206,15 +206,15 @@
       "name": "محفظة ا احمد مصطفى",
       "opening": 37188.65,
       "incoming": 0.0,
-      "outgoing": 9275.0,
-      "current": 27913.65
+      "outgoing": 9140.0,
+      "current": 28048.65
     },
     {
       "name": "إجمالي",
       "opening": 4086666.37,
       "incoming": 459845.0,
-      "outgoing": 826770.0,
-      "current": 3719741.37
+      "outgoing": 826635.0,
+      "current": 3719876.37
     }
   ],
   "transfers": [
