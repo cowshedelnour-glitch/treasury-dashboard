@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-30",
-  "lastUpdated": "2026-12-30 15:12:04",
+  "lastUpdated": "2026-12-30 17:42:16",
   "transactions": {
     "incoming": [
       {
@@ -72,6 +72,26 @@
       {
         "amount": 30100.0,
         "description": "نقدي",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 900.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 1300.0,
+        "description": "مرسي مدشة",
+        "type": "كاش"
+      },
+      {
+        "amount": 3050.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 900.0,
+        "description": "نقدي",
         "type": "كاش"
       },
       {
@@ -120,18 +140,58 @@
         "amount": 3000.0,
         "description": "صيانه وقطع غيار",
         "type": "فودا"
+      },
+      {
+        "amount": 500.0,
+        "description": "عمال مشتريات",
+        "type": "كاش"
+      },
+      {
+        "amount": 220.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 50.0,
+        "description": "اكراميات الخيرات",
+        "type": "كاش"
+      },
+      {
+        "amount": 50.0,
+        "description": "اكراميات بادية",
+        "type": "كاش"
+      },
+      {
+        "amount": 65.0,
+        "description": "بوفيه",
+        "type": "كاش"
+      },
+      {
+        "amount": 60.0,
+        "description": "اكراميات",
+        "type": "كاش"
+      },
+      {
+        "amount": 1740.0,
+        "description": "عمال مبيعات",
+        "type": "كاش"
+      },
+      {
+        "amount": 71560.0,
+        "description": "البركة",
+        "type": "ب مصر"
       }
     ],
-    "totalIncoming": 568680.0,
-    "totalOutgoing": 823250.0
+    "totalIncoming": 574830.0,
+    "totalOutgoing": 897495.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 2317.0,
-      "incoming": 128980.0,
-      "outgoing": 2750.0,
-      "current": 113847.0
+      "incoming": 105030.0,
+      "outgoing": 5435.0,
+      "current": 87212.0
     },
     {
       "name": "اتصالات كاش",
@@ -178,9 +238,9 @@
     {
       "name": "بنك مصر",
       "opening": 614774.56,
-      "incoming": 200000.0,
-      "outgoing": 400000.0,
-      "current": 1669774.56
+      "incoming": 230100.0,
+      "outgoing": 471560.0,
+      "current": 1628314.56
     },
     {
       "name": "بنك مصر ( النور )",
@@ -227,9 +287,9 @@
     {
       "name": "إجمالي",
       "opening": 3856496.37,
-      "incoming": 568680.0,
-      "outgoing": 823250.0,
-      "current": 3601926.37
+      "incoming": 574830.0,
+      "outgoing": 897495.0,
+      "current": 3533831.37
     }
   ],
   "transfers": [
@@ -259,12 +319,6 @@
     },
     {
       "amount": 5400.0,
-      "from": "م علي منير",
-      "to": "ب مصر",
-      "notes": ""
-    },
-    {
-      "amount": 495000.0,
       "from": "م علي منير",
       "to": "ب مصر",
       "notes": ""
