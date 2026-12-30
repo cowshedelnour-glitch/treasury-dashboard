@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-30",
-  "lastUpdated": "2026-12-30 18:24:12",
+  "lastUpdated": "2026-12-30 18:32:17",
   "transactions": {
     "incoming": [
       {
@@ -46,7 +46,7 @@
       },
       {
         "amount": 18120.0,
-        "description": "احمد عيد",
+        "description": "احمد عيد الدوليه",
         "type": "كاش"
       },
       {
