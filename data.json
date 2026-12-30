@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-30",
-  "lastUpdated": "2026-12-30 14:46:29",
+  "lastUpdated": "2026-12-30 15:11:14",
   "transactions": {
     "incoming": [
       {
@@ -58,6 +58,26 @@
         "amount": 1000.0,
         "description": "عمرو حسن عابد",
         "type": "اتصالات كاش"
+      },
+      {
+        "amount": 25000.0,
+        "description": "رجب الدريني",
+        "type": "كاش"
+      },
+      {
+        "amount": 1800.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 30100.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 900.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -90,25 +110,35 @@
         "amount": 2500.0,
         "description": "مشروعات",
         "type": "فودا"
+      },
+      {
+        "amount": 15000.0,
+        "description": "صيانه وقطع غيار",
+        "type": "اتصالات كاش"
+      },
+      {
+        "amount": 3000.0,
+        "description": "صيانه وقطع غيار",
+        "type": "فودا"
       }
     ],
-    "totalIncoming": 510880.0,
-    "totalOutgoing": 805250.0
+    "totalIncoming": 568680.0,
+    "totalOutgoing": 823250.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 2317.0,
-      "incoming": 71180.0,
+      "incoming": 128980.0,
       "outgoing": 2750.0,
-      "current": 56047.0
+      "current": 113847.0
     },
     {
       "name": "اتصالات كاش",
       "opening": 66563.65,
       "incoming": 19700.0,
-      "outgoing": 0.0,
-      "current": 86263.65
+      "outgoing": 15000.0,
+      "current": 71263.65
     },
     {
       "name": "عهدة موظف",
@@ -135,8 +165,8 @@
       "name": "فودافون كاش",
       "opening": 129544.97000000009,
       "incoming": 0.0,
-      "outgoing": 2500.0,
-      "current": 127044.97000000009
+      "outgoing": 5500.0,
+      "current": 124044.97000000009
     },
     {
       "name": "عهدة م على منير",
@@ -197,9 +227,9 @@
     {
       "name": "إجمالي",
       "opening": 3856496.37,
-      "incoming": 510880.0,
-      "outgoing": 805250.0,
-      "current": 3562126.37
+      "incoming": 568680.0,
+      "outgoing": 823250.0,
+      "current": 3601926.37
     }
   ],
   "transfers": [
