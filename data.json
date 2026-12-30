@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-30",
-  "lastUpdated": "2026-12-30 15:11:14",
+  "lastUpdated": "2026-12-30 15:12:04",
   "transactions": {
     "incoming": [
       {
@@ -61,7 +61,7 @@
       },
       {
         "amount": 25000.0,
-        "description": "رجب الدريني",
+        "description": "رجب الدريني سيلا",
         "type": "كاش"
       },
       {
