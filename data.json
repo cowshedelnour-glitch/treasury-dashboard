@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-30",
-  "lastUpdated": "2026-12-30 10:59:30",
+  "lastUpdated": "2026-12-30 11:53:48",
   "transactions": {
     "incoming": [
       {
@@ -23,6 +23,26 @@
         "amount": 360.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 21500.0,
+        "description": "محمد حنفي",
+        "type": "كاش"
+      },
+      {
+        "amount": 200000.0,
+        "description": "محمد يونس",
+        "type": "م علي منير"
+      },
+      {
+        "amount": 200.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 200000.0,
+        "description": "هليل عبدالحميد",
+        "type": "ب مصر"
       }
     ],
     "outgoing": [
@@ -35,18 +55,38 @@
         "amount": 400000.0,
         "description": "مؤسسة النجوم",
         "type": "ب مصر"
+      },
+      {
+        "amount": 2000.0,
+        "description": "الدبابه",
+        "type": "كاش"
+      },
+      {
+        "amount": 400000.0,
+        "description": "نيو جرين",
+        "type": "م علي منير"
+      },
+      {
+        "amount": 600.0,
+        "description": "صيانه وقطع غيار",
+        "type": "كاش"
+      },
+      {
+        "amount": 2500.0,
+        "description": "مشروعات",
+        "type": "فودا"
       }
     ],
-    "totalIncoming": 39060.0,
-    "totalOutgoing": 400150.0
+    "totalIncoming": 460760.0,
+    "totalOutgoing": 805250.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 2317.0,
-      "incoming": 360.0,
-      "outgoing": 150.0,
-      "current": 2527.0
+      "incoming": 22060.0,
+      "outgoing": 2750.0,
+      "current": 21627.0
     },
     {
       "name": "اتصالات كاش",
@@ -80,22 +120,22 @@
       "name": "فودافون كاش",
       "opening": 129544.97000000009,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 129544.97000000009
+      "outgoing": 2500.0,
+      "current": 127044.97000000009
     },
     {
       "name": "عهدة م على منير",
       "opening": 1200000.0,
-      "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 1200000.0
+      "incoming": 200000.0,
+      "outgoing": 400000.0,
+      "current": 750000.0
     },
     {
       "name": "بنك مصر",
       "opening": 614774.56,
-      "incoming": 0.0,
+      "incoming": 200000.0,
       "outgoing": 400000.0,
-      "current": 214774.56000000006
+      "current": 414774.56000000006
     },
     {
       "name": "بنك مصر ( النور )",
@@ -109,7 +149,7 @@
       "opening": 377138.23,
       "incoming": 0.0,
       "outgoing": 0.0,
-      "current": 377138.23
+      "current": 627138.23
     },
     {
       "name": "الزراعي",
@@ -142,12 +182,19 @@
     {
       "name": "إجمالي",
       "opening": 3856496.37,
-      "incoming": 39060.0,
-      "outgoing": 400150.0,
-      "current": 3495406.37
+      "incoming": 460760.0,
+      "outgoing": 805250.0,
+      "current": 3512006.37
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "amount": 250000.0,
+      "from": "م علي منير",
+      "to": "الاهلي",
+      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    }
+  ],
   "balanceHistory": [
     {
       "date": "1",
