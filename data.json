@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-30",
-  "lastUpdated": "2026-12-30 11:53:48",
+  "lastUpdated": "2026-12-30 13:13:18",
   "transactions": {
     "incoming": [
       {
@@ -43,6 +43,16 @@
         "amount": 200000.0,
         "description": "هليل عبدالحميد",
         "type": "ب مصر"
+      },
+      {
+        "amount": 18120.0,
+        "description": "احمد عيد",
+        "type": "كاش"
+      },
+      {
+        "amount": 31000.0,
+        "description": "طارق ايوب",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -77,16 +87,16 @@
         "type": "فودا"
       }
     ],
-    "totalIncoming": 460760.0,
+    "totalIncoming": 509880.0,
     "totalOutgoing": 805250.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 2317.0,
-      "incoming": 22060.0,
+      "incoming": 71180.0,
       "outgoing": 2750.0,
-      "current": 21627.0
+      "current": 61047.0
     },
     {
       "name": "اتصالات كاش",
@@ -100,7 +110,7 @@
       "opening": 0.0,
       "incoming": 0.0,
       "outgoing": 0.0,
-      "current": 0.0
+      "current": 9700.0
     },
     {
       "name": "محفظة الحاج منير ( اتصالات )",
@@ -128,14 +138,14 @@
       "opening": 1200000.0,
       "incoming": 200000.0,
       "outgoing": 400000.0,
-      "current": 750000.0
+      "current": 400.0
     },
     {
       "name": "بنك مصر",
       "opening": 614774.56,
       "incoming": 200000.0,
       "outgoing": 400000.0,
-      "current": 414774.56000000006
+      "current": 1164374.56
     },
     {
       "name": "بنك مصر ( النور )",
@@ -182,9 +192,9 @@
     {
       "name": "إجمالي",
       "opening": 3856496.37,
-      "incoming": 460760.0,
+      "incoming": 509880.0,
       "outgoing": 805250.0,
-      "current": 3512006.37
+      "current": 3561126.37
     }
   ],
   "transfers": [
@@ -193,6 +203,18 @@
       "from": "م علي منير",
       "to": "الاهلي",
       "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    },
+    {
+      "amount": 749600.0,
+      "from": "م علي منير",
+      "to": "ب مصر",
+      "notes": "في 100 عجز من يوم السبت"
+    },
+    {
+      "amount": 9700.0,
+      "from": "كاش",
+      "to": "ع موظف",
+      "notes": ""
     }
   ],
   "balanceHistory": [
