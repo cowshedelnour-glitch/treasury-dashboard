@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-31",
-  "lastUpdated": "2026-12-31 14:43:02",
+  "lastUpdated": "2026-12-31 15:18:29",
   "transactions": {
     "incoming": [
       {
@@ -48,6 +48,11 @@
         "amount": 69800.0,
         "description": "باديه فارم",
         "type": "كاش"
+      },
+      {
+        "amount": 750.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -85,18 +90,23 @@
         "amount": 200000.0,
         "description": "مؤسسة النجوم",
         "type": "كاش"
+      },
+      {
+        "amount": 160.0,
+        "description": "وجبات",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 587960.0,
-    "totalOutgoing": 343019.0
+    "totalIncoming": 588710.0,
+    "totalOutgoing": 343179.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 98912.0,
-      "incoming": 286960.0,
-      "outgoing": 234990.0,
-      "current": 150882.0
+      "incoming": 287710.0,
+      "outgoing": 235150.0,
+      "current": 151472.0
     },
     {
       "name": "اتصالات كاش",
@@ -192,9 +202,9 @@
     {
       "name": "إجمالي",
       "opening": 3533831.37,
-      "incoming": 587960.0,
-      "outgoing": 343019.0,
-      "current": 3778772.37
+      "incoming": 588710.0,
+      "outgoing": 343179.0,
+      "current": 3779362.37
     }
   ],
   "transfers": [],
