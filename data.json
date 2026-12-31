@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-31",
-  "lastUpdated": "2026-12-31 16:59:21",
+  "lastUpdated": "2026-12-31 17:22:46",
   "transactions": {
     "incoming": [
       {
@@ -73,6 +73,26 @@
         "amount": 3500.0,
         "description": "سيد خالد",
         "type": "كاش"
+      },
+      {
+        "amount": 200.0,
+        "description": "جمال موسي",
+        "type": "كاش"
+      },
+      {
+        "amount": 2000.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 120000.0,
+        "description": "هاني مبروك",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 3000.0,
+        "description": "محمد رمضان",
+        "type": "ب مصر"
       }
     ],
     "outgoing": [
@@ -155,18 +175,38 @@
         "amount": 400.0,
         "description": "اكراميات",
         "type": "كاش"
+      },
+      {
+        "amount": 200.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 800000.0,
+        "description": "الاعظميه",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 4.0,
+        "description": "عمولات",
+        "type": "أ احمد"
+      },
+      {
+        "amount": 14800.0,
+        "description": "اعباء تجاريه",
+        "type": "الحاج منير ف"
       }
     ],
-    "totalIncoming": 623300.0,
-    "totalOutgoing": 360404.0
+    "totalIncoming": 748500.0,
+    "totalOutgoing": 1175408.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 98912.0,
-      "incoming": 322300.0,
-      "outgoing": 252375.0,
-      "current": 168837.0
+      "incoming": 324500.0,
+      "outgoing": 252575.0,
+      "current": 170837.0
     },
     {
       "name": "اتصالات كاش",
@@ -193,8 +233,8 @@
       "name": "محفظة الحاج منير ( فودافون )",
       "opening": 38056.0,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 38056.0
+      "outgoing": 14800.0,
+      "current": 23256.0
     },
     {
       "name": "فودافون كاش",
@@ -213,9 +253,9 @@
     {
       "name": "بنك مصر",
       "opening": 1626314.56,
-      "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 1626314.56
+      "incoming": 123000.0,
+      "outgoing": 800000.0,
+      "current": 949314.56
     },
     {
       "name": "بنك مصر ( النور )",
@@ -256,15 +296,15 @@
       "name": "محفظة ا احمد مصطفى",
       "opening": 53148.65,
       "incoming": 6000.0,
-      "outgoing": 0.0,
-      "current": 59148.65
+      "outgoing": 4.0,
+      "current": 59144.65
     },
     {
       "name": "إجمالي",
       "opening": 3533831.37,
-      "incoming": 623300.0,
-      "outgoing": 360404.0,
-      "current": 3796727.37
+      "incoming": 748500.0,
+      "outgoing": 1175408.0,
+      "current": 3106923.37
     }
   ],
   "transfers": [],
