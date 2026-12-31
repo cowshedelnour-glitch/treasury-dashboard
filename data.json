@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-31",
-  "lastUpdated": "2026-12-31 14:36:16",
+  "lastUpdated": "2026-12-31 14:43:02",
   "transactions": {
     "incoming": [
       {
@@ -28,6 +28,26 @@
         "amount": 95000.0,
         "description": "ايه بي دير س",
         "type": "تنمية"
+      },
+      {
+        "amount": 200000.0,
+        "description": "محمد يونس",
+        "type": "كاش"
+      },
+      {
+        "amount": 200000.0,
+        "description": "الخيرات",
+        "type": "زراعي"
+      },
+      {
+        "amount": 1520.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 69800.0,
+        "description": "باديه فارم",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -55,18 +75,28 @@
         "amount": 1000.0,
         "description": "نصف نقل",
         "type": "كاش"
+      },
+      {
+        "amount": 108000.0,
+        "description": "نجوم ابو يحي",
+        "type": "الاهلي"
+      },
+      {
+        "amount": 200000.0,
+        "description": "مؤسسة النجوم",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 116640.0,
-    "totalOutgoing": 35019.0
+    "totalIncoming": 587960.0,
+    "totalOutgoing": 343019.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 98912.0,
-      "incoming": 15640.0,
-      "outgoing": 34990.0,
-      "current": 79562.0
+      "incoming": 286960.0,
+      "outgoing": 234990.0,
+      "current": 150882.0
     },
     {
       "name": "اتصالات كاش",
@@ -128,15 +158,15 @@
       "name": "بنك الاهلي",
       "opening": 127138.22999999998,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 127138.22999999998
+      "outgoing": 108000.0,
+      "current": 19138.22999999998
     },
     {
       "name": "الزراعي",
       "opening": 1350823.31,
-      "incoming": 0.0,
+      "incoming": 200000.0,
       "outgoing": 0.0,
-      "current": 1350823.31
+      "current": 1550823.31
     },
     {
       "name": "بنك الاسكندريه",
@@ -162,9 +192,9 @@
     {
       "name": "إجمالي",
       "opening": 3533831.37,
-      "incoming": 116640.0,
-      "outgoing": 35019.0,
-      "current": 3615452.37
+      "incoming": 587960.0,
+      "outgoing": 343019.0,
+      "current": 3778772.37
     }
   ],
   "transfers": [],
