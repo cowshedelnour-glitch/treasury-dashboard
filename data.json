@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-31",
-  "lastUpdated": "2026-12-31 18:30:40",
+  "lastUpdated": "2026-12-31 19:03:24",
   "transactions": {
     "incoming": [
       {
@@ -240,10 +240,15 @@
         "amount": 2000.0,
         "description": "عمولات",
         "type": "فودا"
+      },
+      {
+        "amount": 980.0,
+        "description": "وجبات",
+        "type": "الحاج منير ف"
       }
     ],
     "totalIncoming": 748500.0,
-    "totalOutgoing": 1212854.0
+    "totalOutgoing": 1213834.0
   },
   "accounts": [
     {
@@ -251,7 +256,7 @@
       "opening": 98912.0,
       "incoming": 324500.0,
       "outgoing": 257705.0,
-      "current": 165707.0
+      "current": 165727.0
     },
     {
       "name": "اتصالات كاش",
@@ -278,8 +283,8 @@
       "name": "محفظة الحاج منير ( فودافون )",
       "opening": 38056.0,
       "incoming": 0.0,
-      "outgoing": 14800.0,
-      "current": 23256.0
+      "outgoing": 15780.0,
+      "current": 22256.0
     },
     {
       "name": "فودافون كاش",
@@ -348,11 +353,18 @@
       "name": "إجمالي",
       "opening": 3533831.37,
       "incoming": 748500.0,
-      "outgoing": 1212854.0,
-      "current": 3069477.37
+      "outgoing": 1213834.0,
+      "current": 3068497.37
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "amount": 20.0,
+      "from": "الحاج منير ف",
+      "to": "كاش",
+      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
+    }
+  ],
   "balanceHistory": [
     {
       "date": "1",
