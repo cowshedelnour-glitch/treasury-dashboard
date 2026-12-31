@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2026-12-31",
-  "lastUpdated": "2026-12-31 17:22:46",
+  "lastUpdated": "2026-12-31 18:26:45",
   "transactions": {
     "incoming": [
       {
@@ -187,7 +187,7 @@
         "type": "ب مصر"
       },
       {
-        "amount": 4.0,
+        "amount": 20.0,
         "description": "عمولات",
         "type": "أ احمد"
       },
@@ -195,18 +195,58 @@
         "amount": 14800.0,
         "description": "اعباء تجاريه",
         "type": "الحاج منير ف"
+      },
+      {
+        "amount": 2880.0,
+        "description": "عمال عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 650.0,
+        "description": "عمال مشتريات",
+        "type": "كاش"
+      },
+      {
+        "amount": 850.0,
+        "description": "م تصنيع",
+        "type": "كاش"
+      },
+      {
+        "amount": 200.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 500.0,
+        "description": "صيانه",
+        "type": "كاش"
+      },
+      {
+        "amount": 30150.0,
+        "description": "دعايه واعلان",
+        "type": "أ احمد"
+      },
+      {
+        "amount": 150.0,
+        "description": "عمولات",
+        "type": "ب مصر"
+      },
+      {
+        "amount": 50.0,
+        "description": "اكراميات",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 748500.0,
-    "totalOutgoing": 1175408.0
+    "totalOutgoing": 1210854.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 98912.0,
       "incoming": 324500.0,
-      "outgoing": 252575.0,
-      "current": 170837.0
+      "outgoing": 257705.0,
+      "current": 165707.0
     },
     {
       "name": "اتصالات كاش",
@@ -254,8 +294,8 @@
       "name": "بنك مصر",
       "opening": 1626314.56,
       "incoming": 123000.0,
-      "outgoing": 800000.0,
-      "current": 949314.56
+      "outgoing": 800150.0,
+      "current": 949164.56
     },
     {
       "name": "بنك مصر ( النور )",
@@ -296,15 +336,15 @@
       "name": "محفظة ا احمد مصطفى",
       "opening": 53148.65,
       "incoming": 6000.0,
-      "outgoing": 4.0,
-      "current": 59144.65
+      "outgoing": 30170.0,
+      "current": 28978.65
     },
     {
       "name": "إجمالي",
       "opening": 3533831.37,
       "incoming": 748500.0,
-      "outgoing": 1175408.0,
-      "current": 3106923.37
+      "outgoing": 1210854.0,
+      "current": 3071477.37
     }
   ],
   "transfers": [],
