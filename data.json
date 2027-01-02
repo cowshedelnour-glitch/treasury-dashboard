@@ -1,11 +1,17 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2027-01-02",
-  "lastUpdated": "2027-01-02 11:27:12",
+  "lastUpdated": "2027-01-02 12:21:27",
   "transactions": {
-    "incoming": [],
+    "incoming": [
+      {
+        "amount": 100000.0,
+        "description": "عبد التواب احمد",
+        "type": "ب مصر"
+      }
+    ],
     "outgoing": [],
-    "totalIncoming": 0,
+    "totalIncoming": 100000.0,
     "totalOutgoing": 0
   },
   "accounts": [
@@ -61,9 +67,9 @@
     {
       "name": "بنك مصر",
       "opening": 947558.56,
-      "incoming": 0.0,
+      "incoming": 100000.0,
       "outgoing": 0.0,
-      "current": 947558.56
+      "current": 1047558.56
     },
     {
       "name": "بنك مصر ( النور )",
@@ -110,9 +116,9 @@
     {
       "name": "إجمالي",
       "opening": 3199971.37,
-      "incoming": 0.0,
+      "incoming": 100000.0,
       "outgoing": 0.0,
-      "current": 3199971.37
+      "current": 3299971.37
     }
   ],
   "transfers": [],
