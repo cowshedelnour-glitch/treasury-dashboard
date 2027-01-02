@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2027-01-02",
-  "lastUpdated": "2027-01-02 12:30:32",
+  "lastUpdated": "2027-01-02 12:30:47",
   "transactions": {
     "incoming": [
       {
@@ -80,10 +80,15 @@
         "amount": 108000.0,
         "description": "نجوم ابو يحي",
         "type": "ب مصر"
+      },
+      {
+        "amount": 30000.0,
+        "description": "احمد رمضان",
+        "type": "اتصالات كاش"
       }
     ],
     "totalIncoming": 486005.0,
-    "totalOutgoing": 111240.0
+    "totalOutgoing": 141240.0
   },
   "accounts": [
     {
@@ -97,8 +102,8 @@
       "name": "اتصالات كاش",
       "opening": 71263.65,
       "incoming": 30000.0,
-      "outgoing": 0.0,
-      "current": 101263.65
+      "outgoing": 30000.0,
+      "current": 71263.65
     },
     {
       "name": "عهدة موظف",
@@ -188,8 +193,8 @@
       "name": "إجمالي",
       "opening": 3199971.37,
       "incoming": 486005.0,
-      "outgoing": 111240.0,
-      "current": 3574736.37
+      "outgoing": 141240.0,
+      "current": 3544736.37
     }
   ],
   "transfers": [
