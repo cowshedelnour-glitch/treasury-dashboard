@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2027-01-02",
-  "lastUpdated": "2027-01-02 12:28:22",
+  "lastUpdated": "2027-01-02 12:28:36",
   "transactions": {
     "incoming": [
       {
@@ -38,10 +38,15 @@
         "amount": 64450.0,
         "description": "محمود يوسيف",
         "type": "م علي منير"
+      },
+      {
+        "amount": 30000.0,
+        "description": "هاني مبروك",
+        "type": "اتصالات كاش"
       }
     ],
     "outgoing": [],
-    "totalIncoming": 424495.0,
+    "totalIncoming": 454495.0,
     "totalOutgoing": 0
   },
   "accounts": [
@@ -55,9 +60,9 @@
     {
       "name": "اتصالات كاش",
       "opening": 71263.65,
-      "incoming": 0.0,
+      "incoming": 30000.0,
       "outgoing": 0.0,
-      "current": 71263.65
+      "current": 101263.65
     },
     {
       "name": "عهدة موظف",
@@ -146,9 +151,9 @@
     {
       "name": "إجمالي",
       "opening": 3199971.37,
-      "incoming": 424495.0,
+      "incoming": 454495.0,
       "outgoing": 0.0,
-      "current": 3624466.37
+      "current": 3654466.37
     }
   ],
   "transfers": [],
