@@ -1,296 +1,19 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2027-01-02",
-  "lastUpdated": "2027-01-02 11:26:56",
+  "lastUpdated": "2027-01-02 11:27:12",
   "transactions": {
-    "incoming": [
-      {
-        "amount": 11000.0,
-        "description": "قرني احمد",
-        "type": "كاش"
-      },
-      {
-        "amount": 2000.0,
-        "description": "شعبان فتحي",
-        "type": "كاش"
-      },
-      {
-        "amount": 6000.0,
-        "description": "عبدالرحمن محمد فرج",
-        "type": "أ احمد"
-      },
-      {
-        "amount": 2640.0,
-        "description": "نقدي",
-        "type": "كاش"
-      },
-      {
-        "amount": 95000.0,
-        "description": "ايه بي دير س",
-        "type": "تنمية"
-      },
-      {
-        "amount": 200000.0,
-        "description": "محمد يونس",
-        "type": "كاش"
-      },
-      {
-        "amount": 200000.0,
-        "description": "الخيرات",
-        "type": "زراعي"
-      },
-      {
-        "amount": 1520.0,
-        "description": "نقدي",
-        "type": "كاش"
-      },
-      {
-        "amount": 69800.0,
-        "description": "باديه فارم",
-        "type": "كاش"
-      },
-      {
-        "amount": 750.0,
-        "description": "نقدي",
-        "type": "كاش"
-      },
-      {
-        "amount": 640.0,
-        "description": "نقدي",
-        "type": "كاش"
-      },
-      {
-        "amount": 30000.0,
-        "description": "حمدي عبد الحميد",
-        "type": "كاش"
-      },
-      {
-        "amount": 450.0,
-        "description": "جمال موسي",
-        "type": "كاش"
-      },
-      {
-        "amount": 3500.0,
-        "description": "سيد خالد",
-        "type": "كاش"
-      },
-      {
-        "amount": 200.0,
-        "description": "جمال موسي",
-        "type": "كاش"
-      },
-      {
-        "amount": 2000.0,
-        "description": "نقدي",
-        "type": "كاش"
-      },
-      {
-        "amount": 120000.0,
-        "description": "هاني مبروك",
-        "type": "ب مصر"
-      },
-      {
-        "amount": 3000.0,
-        "description": "محمد رمضان",
-        "type": "ب مصر"
-      },
-      {
-        "amount": 150000.0,
-        "description": "حماده ابو خضره",
-        "type": "كاش"
-      }
-    ],
-    "outgoing": [
-      {
-        "amount": 150.0,
-        "description": "صدقات",
-        "type": "كاش"
-      },
-      {
-        "amount": 33100.0,
-        "description": "النور نقديه",
-        "type": "كاش"
-      },
-      {
-        "amount": 740.0,
-        "description": "نت واتصالات",
-        "type": "كاش"
-      },
-      {
-        "amount": 29.0,
-        "description": "نت واتصالات",
-        "type": "فودا"
-      },
-      {
-        "amount": 1000.0,
-        "description": "نصف نقل",
-        "type": "كاش"
-      },
-      {
-        "amount": 108000.0,
-        "description": "نجوم ابو يحي",
-        "type": "الاهلي"
-      },
-      {
-        "amount": 200000.0,
-        "description": "مؤسسة النجوم",
-        "type": "كاش"
-      },
-      {
-        "amount": 160.0,
-        "description": "وجبات",
-        "type": "كاش"
-      },
-      {
-        "amount": 100.0,
-        "description": "صدقات",
-        "type": "كاش"
-      },
-      {
-        "amount": 450.0,
-        "description": "نقل عملاء",
-        "type": "كاش"
-      },
-      {
-        "amount": 3500.0,
-        "description": "نولونات",
-        "type": "كاش"
-      },
-      {
-        "amount": 1900.0,
-        "description": "نقل عملاء",
-        "type": "كاش"
-      },
-      {
-        "amount": 200.0,
-        "description": "اكراميات",
-        "type": "كاش"
-      },
-      {
-        "amount": 175.0,
-        "description": "بوفيه",
-        "type": "كاش"
-      },
-      {
-        "amount": 10500.0,
-        "description": "نولونات",
-        "type": "كاش"
-      },
-      {
-        "amount": 400.0,
-        "description": "اكراميات",
-        "type": "كاش"
-      },
-      {
-        "amount": 200.0,
-        "description": "نقل عملاء",
-        "type": "كاش"
-      },
-      {
-        "amount": 800000.0,
-        "description": "الاعظميه",
-        "type": "ب مصر"
-      },
-      {
-        "amount": 20.0,
-        "description": "عمولات",
-        "type": "أ احمد"
-      },
-      {
-        "amount": 14800.0,
-        "description": "اعباء تجاريه",
-        "type": "الحاج منير ف"
-      },
-      {
-        "amount": 2880.0,
-        "description": "عمال عملاء",
-        "type": "كاش"
-      },
-      {
-        "amount": 650.0,
-        "description": "عمال مشتريات",
-        "type": "كاش"
-      },
-      {
-        "amount": 850.0,
-        "description": "م تصنيع",
-        "type": "كاش"
-      },
-      {
-        "amount": 200.0,
-        "description": "نقل عملاء",
-        "type": "كاش"
-      },
-      {
-        "amount": 500.0,
-        "description": "صيانه",
-        "type": "كاش"
-      },
-      {
-        "amount": 30150.0,
-        "description": "دعايه واعلان",
-        "type": "أ احمد"
-      },
-      {
-        "amount": 150.0,
-        "description": "عمولات",
-        "type": "ب مصر"
-      },
-      {
-        "amount": 50.0,
-        "description": "اكراميات",
-        "type": "كاش"
-      },
-      {
-        "amount": 2000.0,
-        "description": "عمولات",
-        "type": "فودا"
-      },
-      {
-        "amount": 980.0,
-        "description": "وجبات",
-        "type": "الحاج منير ف"
-      },
-      {
-        "amount": 3500.0,
-        "description": "اعباء تجاريه",
-        "type": "الحاج منير ف"
-      },
-      {
-        "amount": 220.0,
-        "description": "نقل عملاء",
-        "type": "كاش"
-      },
-      {
-        "amount": 1606.0,
-        "description": "نقل عملاء",
-        "type": "ب مصر"
-      },
-      {
-        "amount": 10000.0,
-        "description": "اعباء تجاريه",
-        "type": "كاش"
-      },
-      {
-        "amount": 1700.0,
-        "description": "جاري محمد احمد عيسي",
-        "type": "الحاج منير ف"
-      },
-      {
-        "amount": 1500.0,
-        "description": "جاري خالد عبدالمنعم",
-        "type": "الحاج منير ف"
-      }
-    ],
-    "totalIncoming": 898500.0,
-    "totalOutgoing": 1232360.0
+    "incoming": [],
+    "outgoing": [],
+    "totalIncoming": 0,
+    "totalOutgoing": 0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
-      "opening": 98912.0,
-      "incoming": 474500.0,
-      "outgoing": 267925.0,
+      "opening": 5507.0,
+      "incoming": 0.0,
+      "outgoing": 0.0,
       "current": 5507.0
     },
     {
@@ -316,30 +39,30 @@
     },
     {
       "name": "محفظة الحاج منير ( فودافون )",
-      "opening": 38056.0,
+      "opening": 15556.0,
       "incoming": 0.0,
-      "outgoing": 22480.0,
+      "outgoing": 0.0,
       "current": 15556.0
     },
     {
       "name": "فودافون كاش",
-      "opening": 124044.97000000009,
+      "opening": 122015.97000000009,
       "incoming": 0.0,
-      "outgoing": 2029.0,
+      "outgoing": 0.0,
       "current": 122015.97000000009
     },
     {
       "name": "عهدة م على منير",
-      "opening": 0.0,
+      "opening": 300000.0,
       "incoming": 0.0,
       "outgoing": 0.0,
       "current": 300000.0
     },
     {
       "name": "بنك مصر",
-      "opening": 1626314.56,
-      "incoming": 123000.0,
-      "outgoing": 801756.0,
+      "opening": 947558.56,
+      "incoming": 0.0,
+      "outgoing": 0.0,
       "current": 947558.56
     },
     {
@@ -351,15 +74,15 @@
     },
     {
       "name": "بنك الاهلي",
-      "opening": 127138.22999999998,
+      "opening": 19138.22999999998,
       "incoming": 0.0,
-      "outgoing": 108000.0,
+      "outgoing": 0.0,
       "current": 19138.22999999998
     },
     {
       "name": "الزراعي",
-      "opening": 1350823.31,
-      "incoming": 200000.0,
+      "opening": 1550823.31,
+      "incoming": 0.0,
       "outgoing": 0.0,
       "current": 1550823.31
     },
@@ -372,40 +95,27 @@
     },
     {
       "name": "بنك تنمية الصادرات",
-      "opening": 1140.0,
-      "incoming": 95000.0,
+      "opening": 96140.0,
+      "incoming": 0.0,
       "outgoing": 0.0,
       "current": 96140.0
     },
     {
       "name": "محفظة ا احمد مصطفى",
-      "opening": 53148.65,
-      "incoming": 6000.0,
-      "outgoing": 30170.0,
+      "opening": 28978.65,
+      "incoming": 0.0,
+      "outgoing": 0.0,
       "current": 28978.65
     },
     {
       "name": "إجمالي",
-      "opening": 3533831.37,
-      "incoming": 898500.0,
-      "outgoing": 1232360.0,
+      "opening": 3199971.37,
+      "incoming": 0.0,
+      "outgoing": 0.0,
       "current": 3199971.37
     }
   ],
-  "transfers": [
-    {
-      "amount": 20.0,
-      "from": "الحاج منير ف",
-      "to": "كاش",
-      "notes": "في 200 الف تخص م علي منير عند عبدالتواب"
-    },
-    {
-      "amount": 300000.0,
-      "from": "كاش",
-      "to": "م علي منير",
-      "notes": "في 100 عجز من يوم السبت"
-    }
-  ],
+  "transfers": [],
   "balanceHistory": [
     {
       "date": "1",
