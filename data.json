@@ -1,17 +1,22 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2027-01-02",
-  "lastUpdated": "2027-01-02 12:21:27",
+  "lastUpdated": "2027-01-02 12:27:07",
   "transactions": {
     "incoming": [
       {
         "amount": 100000.0,
         "description": "عبد التواب احمد",
         "type": "ب مصر"
+      },
+      {
+        "amount": 55000.0,
+        "description": "سلطان غزال",
+        "type": "أ احمد"
       }
     ],
     "outgoing": [],
-    "totalIncoming": 100000.0,
+    "totalIncoming": 155000.0,
     "totalOutgoing": 0
   },
   "accounts": [
@@ -109,16 +114,16 @@
     {
       "name": "محفظة ا احمد مصطفى",
       "opening": 28978.65,
-      "incoming": 0.0,
+      "incoming": 55000.0,
       "outgoing": 0.0,
-      "current": 28978.65
+      "current": 83978.65
     },
     {
       "name": "إجمالي",
       "opening": 3199971.37,
-      "incoming": 100000.0,
+      "incoming": 155000.0,
       "outgoing": 0.0,
-      "current": 3299971.37
+      "current": 3354971.37
     }
   ],
   "transfers": [],
