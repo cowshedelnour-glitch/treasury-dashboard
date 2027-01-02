@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2027-01-02",
-  "lastUpdated": "2027-01-02 12:27:53",
+  "lastUpdated": "2027-01-02 12:28:07",
   "transactions": {
     "incoming": [
       {
@@ -28,10 +28,15 @@
         "amount": 10000.0,
         "description": "احمد سويلم",
         "type": "ب مصر"
+      },
+      {
+        "amount": 50000.0,
+        "description": "جمال مختار",
+        "type": "م علي منير"
       }
     ],
     "outgoing": [],
-    "totalIncoming": 310045.0,
+    "totalIncoming": 360045.0,
     "totalOutgoing": 0
   },
   "accounts": [
@@ -80,9 +85,9 @@
     {
       "name": "عهدة م على منير",
       "opening": 300000.0,
-      "incoming": 0.0,
+      "incoming": 50000.0,
       "outgoing": 0.0,
-      "current": 300000.0
+      "current": 350000.0
     },
     {
       "name": "بنك مصر",
@@ -136,9 +141,9 @@
     {
       "name": "إجمالي",
       "opening": 3199971.37,
-      "incoming": 310045.0,
+      "incoming": 360045.0,
       "outgoing": 0.0,
-      "current": 3510016.37
+      "current": 3560016.37
     }
   ],
   "transfers": [],
