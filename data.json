@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2027-01-02",
-  "lastUpdated": "2027-01-02 14:31:15",
+  "lastUpdated": "2027-01-02 15:12:42",
   "transactions": {
     "incoming": [
       {
@@ -68,6 +68,21 @@
         "amount": 400.0,
         "description": "نقدي",
         "type": "كاش"
+      },
+      {
+        "amount": 200000.0,
+        "description": "هاني محمود يوسف",
+        "type": "كاش"
+      },
+      {
+        "amount": 5400.0,
+        "description": "نقدي",
+        "type": "كاش"
+      },
+      {
+        "amount": 900.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [
@@ -84,7 +99,7 @@
       {
         "amount": 2000.0,
         "description": "1/2 نقل",
-        "type": "كاش"
+        "type": "م علي منير"
       },
       {
         "amount": 108000.0,
@@ -120,18 +135,38 @@
         "amount": 34400.0,
         "description": "1/2 نقل",
         "type": "ب مصر"
+      },
+      {
+        "amount": 200.0,
+        "description": "موتوسيكل",
+        "type": "كاش"
+      },
+      {
+        "amount": 17500.0,
+        "description": "نولونات",
+        "type": "فودا"
+      },
+      {
+        "amount": 2000.0,
+        "description": "ربع نقل",
+        "type": "كاش"
+      },
+      {
+        "amount": 5000.0,
+        "description": "رواتب مستحقه",
+        "type": "كاش"
       }
     ],
-    "totalIncoming": 489405.0,
-    "totalOutgoing": 1004040.0
+    "totalIncoming": 695705.0,
+    "totalOutgoing": 1028740.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 5507.0,
-      "incoming": 179955.0,
-      "outgoing": 5240.0,
-      "current": 180222.0
+      "incoming": 386255.0,
+      "outgoing": 10440.0,
+      "current": 381322.0
     },
     {
       "name": "اتصالات كاش",
@@ -165,15 +200,15 @@
       "name": "فودافون كاش",
       "opening": 122015.97000000009,
       "incoming": 0.0,
-      "outgoing": 0.0,
-      "current": 122015.97000000009
+      "outgoing": 17500.0,
+      "current": 104515.97000000009
     },
     {
       "name": "عهدة م على منير",
       "opening": 300000.0,
       "incoming": 114450.0,
-      "outgoing": 0.0,
-      "current": 414450.0
+      "outgoing": 2000.0,
+      "current": 412450.0
     },
     {
       "name": "بنك مصر",
@@ -227,9 +262,9 @@
     {
       "name": "إجمالي",
       "opening": 3199971.37,
-      "incoming": 489405.0,
-      "outgoing": 1004040.0,
-      "current": 2685336.37
+      "incoming": 695705.0,
+      "outgoing": 1028740.0,
+      "current": 2866936.37
     }
   ],
   "transfers": [
