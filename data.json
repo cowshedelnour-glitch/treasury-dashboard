@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2027-01-02",
-  "lastUpdated": "2027-01-02 12:27:07",
+  "lastUpdated": "2027-01-02 12:27:23",
   "transactions": {
     "incoming": [
       {
@@ -13,19 +13,24 @@
         "amount": 55000.0,
         "description": "سلطان غزال",
         "type": "أ احمد"
+      },
+      {
+        "amount": 1800.0,
+        "description": "احمد ثابت",
+        "type": "كاش"
       }
     ],
     "outgoing": [],
-    "totalIncoming": 155000.0,
+    "totalIncoming": 156800.0,
     "totalOutgoing": 0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 5507.0,
-      "incoming": 0.0,
+      "incoming": 1800.0,
       "outgoing": 0.0,
-      "current": 5507.0
+      "current": 7307.0
     },
     {
       "name": "اتصالات كاش",
@@ -121,9 +126,9 @@
     {
       "name": "إجمالي",
       "opening": 3199971.37,
-      "incoming": 155000.0,
+      "incoming": 156800.0,
       "outgoing": 0.0,
-      "current": 3354971.37
+      "current": 3356771.37
     }
   ],
   "transfers": [],
