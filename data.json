@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2027-01-02",
-  "lastUpdated": "2027-01-02 12:30:47",
+  "lastUpdated": "2027-01-02 12:31:02",
   "transactions": {
     "incoming": [
       {
@@ -85,18 +85,23 @@
         "amount": 30000.0,
         "description": "احمد رمضان",
         "type": "اتصالات كاش"
+      },
+      {
+        "amount": 2000.0,
+        "description": "دبابه",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 486005.0,
-    "totalOutgoing": 141240.0
+    "totalOutgoing": 143240.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 5507.0,
       "incoming": 176555.0,
-      "outgoing": 3240.0,
-      "current": 178822.0
+      "outgoing": 5240.0,
+      "current": 176822.0
     },
     {
       "name": "اتصالات كاش",
@@ -193,8 +198,8 @@
       "name": "إجمالي",
       "opening": 3199971.37,
       "incoming": 486005.0,
-      "outgoing": 141240.0,
-      "current": 3544736.37
+      "outgoing": 143240.0,
+      "current": 3542736.37
     }
   ],
   "transfers": [
