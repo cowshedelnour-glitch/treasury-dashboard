@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2027-01-02",
-  "lastUpdated": "2027-01-02 12:28:36",
+  "lastUpdated": "2027-01-02 12:28:51",
   "transactions": {
     "incoming": [
       {
@@ -43,19 +43,24 @@
         "amount": 30000.0,
         "description": "هاني مبروك",
         "type": "اتصالات كاش"
+      },
+      {
+        "amount": 700.0,
+        "description": "نقدي",
+        "type": "كاش"
       }
     ],
     "outgoing": [],
-    "totalIncoming": 454495.0,
+    "totalIncoming": 455195.0,
     "totalOutgoing": 0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 5507.0,
-      "incoming": 145045.0,
+      "incoming": 145745.0,
       "outgoing": 0.0,
-      "current": 150552.0
+      "current": 151252.0
     },
     {
       "name": "اتصالات كاش",
@@ -151,9 +156,9 @@
     {
       "name": "إجمالي",
       "opening": 3199971.37,
-      "incoming": 454495.0,
+      "incoming": 455195.0,
       "outgoing": 0.0,
-      "current": 3654466.37
+      "current": 3655166.37
     }
   ],
   "transfers": [],
