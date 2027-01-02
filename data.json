@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2027-01-02",
-  "lastUpdated": "2027-01-02 15:50:38",
+  "lastUpdated": "2027-01-02 15:51:33",
   "transactions": {
     "incoming": [
       {
@@ -170,18 +170,38 @@
         "amount": 14190.0,
         "description": "دبابه",
         "type": "كاش"
+      },
+      {
+        "amount": 220.0,
+        "description": "نقل عملاء",
+        "type": "كاش"
+      },
+      {
+        "amount": 130.0,
+        "description": "نولونات",
+        "type": "كاش"
+      },
+      {
+        "amount": 195.0,
+        "description": "بوفيه",
+        "type": "كاش"
+      },
+      {
+        "amount": 45.0,
+        "description": "بوفيه",
+        "type": "كاش"
       }
     ],
     "totalIncoming": 696605.0,
-    "totalOutgoing": 1061130.0
+    "totalOutgoing": 1061720.0
   },
   "accounts": [
     {
       "name": "كاش (الخزينة الرئيسية)",
       "opening": 5507.0,
       "incoming": 387155.0,
-      "outgoing": 42830.0,
-      "current": 349832.0
+      "outgoing": 43420.0,
+      "current": 349242.0
     },
     {
       "name": "اتصالات كاش",
@@ -278,8 +298,8 @@
       "name": "إجمالي",
       "opening": 3199971.37,
       "incoming": 696605.0,
-      "outgoing": 1061130.0,
-      "current": 2835446.37
+      "outgoing": 1061720.0,
+      "current": 2834856.37
     }
   ],
   "transfers": [
