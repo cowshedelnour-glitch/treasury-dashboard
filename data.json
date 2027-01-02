@@ -1,7 +1,7 @@
 {
   "reportTitle": "تقرير حركة الخزنه",
   "reportDate": "2027-01-02",
-  "lastUpdated": "2027-01-02 12:27:38",
+  "lastUpdated": "2027-01-02 12:27:53",
   "transactions": {
     "incoming": [
       {
@@ -23,10 +23,15 @@
         "amount": 143245.0,
         "description": "ابو حمزه",
         "type": "كاش"
+      },
+      {
+        "amount": 10000.0,
+        "description": "احمد سويلم",
+        "type": "ب مصر"
       }
     ],
     "outgoing": [],
-    "totalIncoming": 300045.0,
+    "totalIncoming": 310045.0,
     "totalOutgoing": 0
   },
   "accounts": [
@@ -82,9 +87,9 @@
     {
       "name": "بنك مصر",
       "opening": 947558.56,
-      "incoming": 100000.0,
+      "incoming": 110000.0,
       "outgoing": 0.0,
-      "current": 1047558.56
+      "current": 1057558.56
     },
     {
       "name": "بنك مصر ( النور )",
@@ -131,9 +136,9 @@
     {
       "name": "إجمالي",
       "opening": 3199971.37,
-      "incoming": 300045.0,
+      "incoming": 310045.0,
       "outgoing": 0.0,
-      "current": 3500016.37
+      "current": 3510016.37
     }
   ],
   "transfers": [],
